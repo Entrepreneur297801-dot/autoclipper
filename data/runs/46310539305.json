@@ -1,0 +1,180 @@
+{
+ "run_id": "46310539305",
+ "kind": "session",
+ "started": 1795986631.7973554,
+ "ended": 1795989091.1464136,
+ "live": [
+  "HutchMF",
+  "JasonTheWeen",
+  "Lacy",
+  "StableRonaldo",
+  "ohnePixel"
+ ],
+ "recorded": [
+  "HutchMF",
+  "JasonTheWeen",
+  "Lacy",
+  "StableRonaldo",
+  "ohnePixel"
+ ],
+ "clips": [
+  602970318,
+  602970319,
+  602970321,
+  602970326,
+  602970329,
+  602970333
+ ],
+ "skipped_candidates": 15,
+ "streamers": {
+  "Alanzoka": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "AuronPlay": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Squeezie": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "KaiCenat": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "IShowSpeed": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "JasonTheWeen": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🔴BIGGEST VAL CREATOR TOURNAMENT🔴GAME DAY🔴TIME TO WIN🔴BACK TO MY ROOTS🔴",
+   "viewers": 6256,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "StableRonaldo": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🟥 GAME DAY 🟥 WINNING IT ALL 🟥 IM A GAMER 🟥 PROVING EVERYONE WRONG 🟥 JOIN ASAP 🟥 NICE 🟥  [twitter/insta stableronaldo] !po !com !sub",
+   "viewers": 22889,
+   "error": null,
+   "chunks": 6,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Agent00": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Zerkaa": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Syndicate": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CohhCarnage": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "TheBurntPeanut": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "xQc": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CaseOh": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "ohnePixel": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🔴[DROPS] GTA 6 FULL PLAYTHROUGH🔴",
+   "viewers": 23048,
+   "error": null,
+   "chunks": 9,
+   "highlight_chunks": 7,
+   "recorded": true
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🏅 IM ALWAYS LIVE 🏅 TONZ TAKES OVER VALORANT TOURNEY 🏅 $100K ON THE LINE 🏅 PRO PLAYER POV 🏅 1ST PLACE INCOMING 🏅 IRL LATER?🏅 !CLIPPING",
+   "viewers": 12980,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "HutchMF": {
+   "live": true,
+   "platform": "twitch",
+   "title": "FATTEST T-REX | EATING EVERYTHING | FATMAXXING DINO RUN",
+   "viewers": 9008,
+   "error": null,
+   "chunks": 9,
+   "highlight_chunks": 4,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": [
+  "recorder for Lacy keeps failing; pausing 30 min"
+ ]
+}

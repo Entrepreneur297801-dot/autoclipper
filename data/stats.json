@@ -1,0 +1,378 @@
+{
+ "generated": 1795989093.0117016,
+ "counts": {
+  "rejected": 6
+ },
+ "rejections": [
+  {
+   "reason": "visual:awrah_immodesty",
+   "n": 4
+  },
+  {
+   "reason": "audio:mostly_muted",
+   "n": 2
+  }
+ ],
+ "streamers": [
+  {
+   "name": "Agent00",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "Alanzoka",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "AuronPlay",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "CaseOh",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "Cinna",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "CohhCarnage",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "emiru",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "hasanabi",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "HutchMF",
+   "enabled": true,
+   "chunks": 9,
+   "highlight_chunks": 4,
+   "approved": 0,
+   "rejected": 2,
+   "sessions_live": 1,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "IShowSpeed",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "JasonTheWeen",
+   "enabled": true,
+   "chunks": 2,
+   "highlight_chunks": 1,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 1,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "joebartolozzi",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "KaiCenat",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "Lacy",
+   "enabled": true,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 1,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "Marlon",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "NickEh30",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "ohnePixel",
+   "enabled": true,
+   "chunks": 9,
+   "highlight_chunks": 7,
+   "approved": 0,
+   "rejected": 4,
+   "sessions_live": 1,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "sodapoppin",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "Squeezie",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "StableRonaldo",
+   "enabled": true,
+   "chunks": 6,
+   "highlight_chunks": 1,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 1,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "Syndicate",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "Tfue",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "TheBurntPeanut",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "xQc",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "zackrawrr",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  },
+  {
+   "name": "Zerkaa",
+   "enabled": true,
+   "chunks": 0,
+   "highlight_chunks": 0,
+   "approved": 0,
+   "rejected": 0,
+   "sessions_live": 0,
+   "weight": 1.0,
+   "hit_rate": 0.0
+  }
+ ],
+ "daily": [
+  {
+   "day": "2026-11-29",
+   "approved": 0,
+   "rejected": 6
+  }
+ ],
+ "social": [],
+ "last_run": {
+  "run_id": "46310539305",
+  "started": 1795986631.7973554,
+  "ended": 1795989091.1464136,
+  "live": [
+   "HutchMF",
+   "JasonTheWeen",
+   "Lacy",
+   "StableRonaldo",
+   "ohnePixel"
+  ],
+  "recorded": [
+   "HutchMF",
+   "JasonTheWeen",
+   "Lacy",
+   "StableRonaldo",
+   "ohnePixel"
+  ],
+  "clips": [
+   602970318,
+   602970319,
+   602970321,
+   602970326,
+   602970329,
+   602970333
+  ],
+  "errors": [
+   "recorder for Lacy keeps failing; pausing 30 min"
+  ],
+  "tool_versions": {
+   "yt-dlp": "2026.11.23",
+   "streamlink": "streamlink 8.6.3",
+   "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+  },
+  "kind": "session"
+ },
+ "runs": [
+  {
+   "run_id": "46310539305",
+   "started": 1795986631.7973554,
+   "ended": 1795989091.1464136,
+   "kind": "session",
+   "live": [
+    "HutchMF",
+    "JasonTheWeen",
+    "Lacy",
+    "StableRonaldo",
+    "ohnePixel"
+   ],
+   "recorded": [
+    "HutchMF",
+    "JasonTheWeen",
+    "Lacy",
+    "StableRonaldo",
+    "ohnePixel"
+   ],
+   "clips": [
+    602970318,
+    602970319,
+    602970321,
+    602970326,
+    602970329,
+    602970333
+   ]
+  }
+ ]
+}

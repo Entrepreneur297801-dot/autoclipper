@@ -1,0 +1,59 @@
+{
+ "id": 602970333,
+ "parent_id": null,
+ "streamer": "ohnePixel",
+ "platform": "twitch",
+ "session_id": "20261129211039",
+ "start_ts": 1795988505.0,
+ "end_ts": 1795988545.0,
+ "peak_ts": 1795988527.0,
+ "score": 7.680726172911447,
+ "audio_z": 0.3907739818096161,
+ "chat_z": 6.493893166952728,
+ "peak_type": "chat",
+ "status": "rejected",
+ "reject_reason": "audio:mostly_muted",
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 265.6,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "muted_fraction": 0.7,
+  "music_windows": 56,
+  "music_fraction": 0.691,
+  "muted_words": 3,
+  "elapsed_s": 288.4
+ },
+ "transcript": null,
+ "mutes": null,
+ "traits": {
+  "streamer": "ohnePixel",
+  "platform": "twitch",
+  "score": 7.681,
+  "peak_type": "chat",
+  "hour_utc": 21,
+  "duration": 40.0
+ },
+ "render_spec": null,
+ "language": null,
+ "retries": 0,
+ "created": 1795988743.4987514,
+ "updated": 1795989075.5110333,
+ "posted": 0,
+ "source_url": null,
+ "source_start": null,
+ "source_end": null,
+ "final_url": null,
+ "thumb_url": null,
+ "run_id": "46310539305"
+}

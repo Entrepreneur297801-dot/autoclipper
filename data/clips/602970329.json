@@ -1,0 +1,59 @@
+{
+ "id": 602970329,
+ "parent_id": null,
+ "streamer": "HutchMF",
+ "platform": "twitch",
+ "session_id": "20261129211039",
+ "start_ts": 1795988097.0,
+ "end_ts": 1795988137.0,
+ "peak_ts": 1795988119.0,
+ "score": 14.503088132194852,
+ "audio_z": 1.0785513520240784,
+ "chat_z": 12.700578650876817,
+ "peak_type": "chat",
+ "status": "rejected",
+ "reject_reason": "audio:mostly_muted",
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 298.6,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "muted_fraction": 0.65,
+  "music_windows": 52,
+  "music_fraction": 0.642,
+  "muted_words": 0,
+  "elapsed_s": 334.8
+ },
+ "transcript": null,
+ "mutes": null,
+ "traits": {
+  "streamer": "HutchMF",
+  "platform": "twitch",
+  "score": 14.503,
+  "peak_type": "chat",
+  "hour_utc": 21,
+  "duration": 40.0
+ },
+ "render_spec": null,
+ "language": null,
+ "retries": 0,
+ "created": 1795988141.7886846,
+ "updated": 1795988774.5464559,
+ "posted": 0,
+ "source_url": null,
+ "source_start": null,
+ "source_end": null,
+ "final_url": null,
+ "thumb_url": null,
+ "run_id": "46310539305"
+}
