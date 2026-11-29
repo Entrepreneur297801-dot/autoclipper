@@ -124,5 +124,61 @@
   "kick": "",
   "youtube": "@caseoh",
   "enabled": true
+ },
+ {
+  "name": "joebartolozzi",
+  "twitch": "joe_bartolozzi",
+  "kick": "",
+  "youtube": "@JoeBartolozzi",
+  "enabled": true
+ },
+ {
+  "name": "NickEh30",
+  "twitch": "NickEh30",
+  "kick": "nickEh30",
+  "youtube": "@NickEh30",
+  "enabled": true
+ },
+ {
+  "name": "zackrawrr",
+  "twitch": "zackrawrr",
+  "kick": "asmongold",
+  "youtube": "@ZackRawrr",
+  "enabled": true
+ },
+ {
+  "name": "hasanabi",
+  "twitch": "hasanabi",
+  "kick": "",
+  "youtube": "@HasanAbi",
+  "enabled": true
+ },
+ {
+  "name": "sodapoppin",
+  "twitch": "sodapoppin",
+  "kick": "",
+  "youtube": "@sodapoppin",
+  "enabled": true
+ },
+ {
+  "name": "Tfue",
+  "twitch": "Tfue",
+  "kick": "Tfue",
+  "youtube": "@TTfue",
+  "enabled": true
+ },
+ {
+  "name": "emiru",
+  "twitch": "emiru",
+  "kick": "",
+  "youtube": "@emiru",
+  "enabled": true
+ },
+ {
+  "name": "Cinna",
+  "twitch": "cinna",
+  "kick": "",
+  "youtube": "@Cinnabrit",
+  "enabled": true
  }
 ]
