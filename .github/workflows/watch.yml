@@ -1,0 +1,85 @@
+# Records live streamers in time-boxed sessions, finds highlights, runs the Halal gate, renders and uploads clips.
+# Schedule chosen by deploy_hf.py for your repo visibility (public = frequent, private = once a day to stay in the
+# free 2,000 minutes/month). Exits in about a minute when nobody is live.
+name: Watch streams
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Recording minutes for this session (empty = rules.json session.minutes)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: autoclipper-watch
+  cancel-in-progress: false
+jobs:
+  session:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      AC_HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      AC_DATASET_REPO: ${{ vars.AC_DATASET_REPO }}
+      GPU_SPACE_ID: ${{ vars.GPU_SPACE_ID }}
+      AC_GH_PAT: ${{ secrets.AC_GH_PAT }}
+      PYTHONUNBUFFERED: "1"
+      AC_YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      AC_YOUTUBE_CHANNEL_ID: ${{ secrets.YOUTUBE_CHANNEL_ID }}
+      AC_YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      AC_YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      AC_YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      AC_TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+      AC_TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+      AC_TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+      AC_TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+      AC_INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+      AC_TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+      AC_TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+      AC_KICK_CLIENT_ID: ${{ secrets.KICK_CLIENT_ID }}
+      AC_KICK_CLIENT_SECRET: ${{ secrets.KICK_CLIENT_SECRET }}
+      AC_GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      AC_GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements-*.txt
+      - name: Install system packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+      - name: Install light Python packages
+        run: pip install -q --upgrade -r requirements-light.txt
+      - name: Who is live?
+        id: pre
+        run: python autoclipper/precheck.py
+      - name: Restore model cache (Qwen3-VL-2B, Whisper, Demucs)
+        if: steps.pre.outputs.live == 'true'
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/torch
+            ~/.cache/autoclipper-models
+          key: models-v1-${{ hashFiles('data/rules.json') }}
+          restore-keys: models-v1-
+      - name: Install heavy packages (PyTorch CPU, Whisper, Demucs, Qwen3-VL)
+        if: steps.pre.outputs.live == 'true'
+        run: |
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -q --upgrade -r requirements-heavy.txt
+      - name: Record, detect, filter, render
+        if: steps.pre.outputs.live == 'true'
+        env:
+          MINUTES: ${{ inputs.minutes }}
+        run: python autoclipper/main.py session ${MINUTES:+--minutes "$MINUTES"}
+      - name: Save state to the repo
+        if: always() && steps.pre.outputs.live == 'true'
+        run: python autoclipper/main.py commit --message "session ${{ github.run_id }}"

@@ -1,0 +1,5 @@
+faster-whisper
+demucs==4.1.0
+transformers==5.24.1
+accelerate
+pillow

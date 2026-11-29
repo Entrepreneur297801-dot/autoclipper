@@ -1,0 +1,128 @@
+[
+ {
+  "name": "Alanzoka",
+  "twitch": "alanzoka",
+  "kick": "",
+  "youtube": "@alanzoka",
+  "enabled": true
+ },
+ {
+  "name": "AuronPlay",
+  "twitch": "auronplay",
+  "kick": "",
+  "youtube": "@auronplay",
+  "enabled": true
+ },
+ {
+  "name": "ohnePixel",
+  "twitch": "ohnepixel",
+  "kick": "",
+  "youtube": "@ohnePixel",
+  "enabled": true
+ },
+ {
+  "name": "Squeezie",
+  "twitch": "squeezie",
+  "kick": "",
+  "youtube": "@Squeezie",
+  "enabled": true
+ },
+ {
+  "name": "KaiCenat",
+  "twitch": "kaicenat",
+  "kick": "",
+  "youtube": "@KaiCenat",
+  "enabled": true
+ },
+ {
+  "name": "IShowSpeed",
+  "twitch": "",
+  "kick": "",
+  "youtube": "@IShowSpeed",
+  "enabled": true
+ },
+ {
+  "name": "JasonTheWeen",
+  "twitch": "jasontheween",
+  "kick": "",
+  "youtube": "@JasonTheWeen",
+  "enabled": true
+ },
+ {
+  "name": "Lacy",
+  "twitch": "lacy",
+  "kick": "",
+  "youtube": "@lacy",
+  "enabled": true
+ },
+ {
+  "name": "StableRonaldo",
+  "twitch": "stableronaldo",
+  "kick": "",
+  "youtube": "@StableRonaldo",
+  "enabled": true
+ },
+ {
+  "name": "Marlon",
+  "twitch": "marlon",
+  "kick": "",
+  "youtube": "@marlon",
+  "enabled": true
+ },
+ {
+  "name": "Agent00",
+  "twitch": "agent00",
+  "kick": "",
+  "youtube": "@Agent00",
+  "enabled": true
+ },
+ {
+  "name": "Zerkaa",
+  "twitch": "zerkaa",
+  "kick": "",
+  "youtube": "@ZerkaaPlays",
+  "enabled": true
+ },
+ {
+  "name": "Syndicate",
+  "twitch": "syndicate",
+  "kick": "",
+  "youtube": "@Syndicate",
+  "enabled": true
+ },
+ {
+  "name": "CohhCarnage",
+  "twitch": "cohhcarnage",
+  "kick": "",
+  "youtube": "@CohhCarnage",
+  "enabled": true
+ },
+ {
+  "name": "HutchMF",
+  "twitch": "hutchmf",
+  "kick": "hutchmf",
+  "youtube": "@HutchMF",
+  "enabled": true
+ },
+ {
+  "name": "TheBurntPeanut",
+  "twitch": "theburntpeanut",
+  "kick": "",
+  "youtube": "@TheBurntPeanut",
+  "enabled": true
+ },
+ {
+  "name": "xQc",
+  "twitch": "xqc",
+  "kick": "xqc",
+  "youtube": "@xQcOW",
+  "enabled": true
+ },
+ {
+  "name": "CaseOh",
+  "twitch": "caseoh_",
+  "kick": "",
+  "youtube": "@caseoh",
+  "enabled": true
+ }
+]

@@ -1,0 +1,7 @@
+requests
+numpy
+huggingface_hub
+gradio_client
+pynacl
+yt-dlp
+streamlink
