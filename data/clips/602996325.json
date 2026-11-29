@@ -1,0 +1,85 @@
+{
+ "id": 602996325,
+ "parent_id": null,
+ "streamer": "ohnePixel",
+ "platform": "twitch",
+ "session_id": "20261129215358",
+ "start_ts": 1795989453.0,
+ "end_ts": 1795989493.0,
+ "peak_ts": 1795989475.0,
+ "score": 11.686945360017969,
+ "audio_z": 0.4712112545967102,
+ "chat_z": 9.975981468787657,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 392.0,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "muted_fraction": 0.24,
+  "music_windows": 18,
+  "music_fraction": 0.222,
+  "muted_words": 1,
+  "elapsed_s": 483.7
+ },
+ "transcript": "Hahahah. Almost our wrist. Oh my god! What the **** was that? Nope. That's it! That's it! That's it! That's it! That's it! No. Get back in there, Jason! Get back in there! 3, 2, 1! HUT! So close! Does it work with this car? Because like, man, it's on the back, right? HUTS! Ooh. Am I inside? No. 3, 2, 1! HUTS! What happens? I think you need to be closer to me.",
+ "mutes": [
+  {
+   "s": 5.06,
+   "e": 5.66,
+   "text": "***"
+  }
+ ],
+ "traits": {
+  "streamer": "ohnePixel",
+  "platform": "twitch",
+  "score": 11.687,
+  "peak_type": "chat",
+  "hour_utc": 21,
+  "duration": 40.0,
+  "final_duration": 40.0,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 1,
+  "muted_fraction": 0.24
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1795989542.9226947,
+ "updated": 1795990107.398114,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/602996325.mp4",
+ "source_start": 1795989423.0,
+ "source_end": 1795989523.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/602996325.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/602996325.jpg",
+ "run_id": "46311194216"
+}

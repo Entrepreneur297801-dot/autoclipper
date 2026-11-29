@@ -1,7 +1,8 @@
 {
- "generated": 1795989093.0117016,
+ "generated": 1795992533.6311927,
  "counts": {
-  "rejected": 6
+  "rejected": 6,
+  "approved": 6
  },
  "rejections": [
   {
@@ -105,13 +106,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 9,
-   "highlight_chunks": 4,
-   "approved": 0,
+   "chunks": 18,
+   "highlight_chunks": 10,
+   "approved": 4,
    "rejected": 2,
-   "sessions_live": 1,
+   "sessions_live": 2,
    "weight": 1.0,
-   "hit_rate": 0.0
+   "hit_rate": 22.2
   },
   {
    "name": "IShowSpeed",
@@ -127,11 +128,11 @@
   {
    "name": "JasonTheWeen",
    "enabled": true,
-   "chunks": 2,
-   "highlight_chunks": 1,
+   "chunks": 11,
+   "highlight_chunks": 6,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 1,
+   "sessions_live": 2,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -160,11 +161,11 @@
   {
    "name": "Lacy",
    "enabled": true,
-   "chunks": 1,
-   "highlight_chunks": 0,
+   "chunks": 10,
+   "highlight_chunks": 3,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 1,
+   "sessions_live": 2,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -193,13 +194,13 @@
   {
    "name": "ohnePixel",
    "enabled": true,
-   "chunks": 9,
-   "highlight_chunks": 7,
-   "approved": 0,
+   "chunks": 15,
+   "highlight_chunks": 12,
+   "approved": 1,
    "rejected": 4,
-   "sessions_live": 1,
+   "sessions_live": 2,
    "weight": 1.0,
-   "hit_rate": 0.0
+   "hit_rate": 6.7
   },
   {
    "name": "sodapoppin",
@@ -226,13 +227,13 @@
   {
    "name": "StableRonaldo",
    "enabled": true,
-   "chunks": 6,
-   "highlight_chunks": 1,
-   "approved": 0,
+   "chunks": 15,
+   "highlight_chunks": 5,
+   "approved": 1,
    "rejected": 0,
-   "sessions_live": 1,
+   "sessions_live": 2,
    "weight": 1.0,
-   "hit_rate": 0.0
+   "hit_rate": 6.7
   },
   {
    "name": "Syndicate",
@@ -304,15 +305,15 @@
  "daily": [
   {
    "day": "2026-11-29",
-   "approved": 0,
+   "approved": 6,
    "rejected": 6
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "46310539305",
-  "started": 1795986631.7973554,
-  "ended": 1795989091.1464136,
+  "run_id": "46311194216",
+  "started": 1795989232.425656,
+  "ended": 1795992530.208015,
   "live": [
    "HutchMF",
    "JasonTheWeen",
@@ -328,16 +329,14 @@
    "ohnePixel"
   ],
   "clips": [
-   602970318,
-   602970319,
-   602970321,
-   602970326,
-   602970329,
-   602970333
+   602996325,
+   602996330,
+   602996345,
+   602996338,
+   602996346,
+   602996349
   ],
-  "errors": [
-   "recorder for Lacy keeps failing; pausing 30 min"
-  ],
+  "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.11.23",
    "streamlink": "streamlink 8.6.3",
@@ -372,6 +371,34 @@
     602970326,
     602970329,
     602970333
+   ]
+  },
+  {
+   "run_id": "46311194216",
+   "started": 1795989232.425656,
+   "ended": 1795992530.208015,
+   "kind": "session",
+   "live": [
+    "HutchMF",
+    "JasonTheWeen",
+    "Lacy",
+    "StableRonaldo",
+    "ohnePixel"
+   ],
+   "recorded": [
+    "HutchMF",
+    "JasonTheWeen",
+    "Lacy",
+    "StableRonaldo",
+    "ohnePixel"
+   ],
+   "clips": [
+    602996325,
+    602996330,
+    602996345,
+    602996338,
+    602996346,
+    602996349
    ]
   }
  ]
