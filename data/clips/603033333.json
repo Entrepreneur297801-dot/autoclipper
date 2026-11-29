@@ -1,0 +1,95 @@
+{
+ "id": 603033333,
+ "parent_id": null,
+ "streamer": "HutchMF",
+ "platform": "twitch",
+ "session_id": "20261129225542",
+ "start_ts": 1795992985.0,
+ "end_ts": 1795993025.0,
+ "peak_ts": 1795993007.0,
+ "score": 3.667781724743666,
+ "audio_z": 0.9970533847808838,
+ "chat_z": 2.4776119989802554,
+ "peak_type": "both",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 383.6,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "muted_fraction": 0.102,
+  "music_windows": 4,
+  "music_fraction": 0.049,
+  "muted_words": 3,
+  "elapsed_s": 432.1
+ },
+ "transcript": "Fantastic. It's always good to be able to be like, I want to go fight. Boom, fight, you know? It's always good. I appreciate you guys, man. I hope all of you have a wonderful rest of your night and a wonderful rest of your day. And a wonderful rest of your day. Shut up, Putch. Shut up, Putch. And thank you guys so much for chilling today, dudes. Awesome stream. Awesome day. I love you, ******** I love you, ****** I love you, ****** I'll see you beautiful people tomorrow. Thank y 'all again for hanging out They always clip streaming right now. Is he? Let me look",
+ "mutes": [
+  {
+   "s": 23.22,
+   "e": 23.84,
+   "text": "***"
+  },
+  {
+   "s": 24.98,
+   "e": 25.66,
+   "text": "***"
+  },
+  {
+   "s": 26.82,
+   "e": 27.58,
+   "text": "***"
+  }
+ ],
+ "traits": {
+  "streamer": "HutchMF",
+  "platform": "twitch",
+  "score": 3.668,
+  "peak_type": "both",
+  "hour_utc": 22,
+  "duration": 40.0,
+  "final_duration": 40.0,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 3,
+  "muted_fraction": 0.102
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1795993073.496098,
+ "updated": 1795993558.258594,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/603033333.mp4",
+ "source_start": 1795992955.0,
+ "source_end": 1795993055.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603033333.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603033333.jpg",
+ "run_id": "46320281654"
+}

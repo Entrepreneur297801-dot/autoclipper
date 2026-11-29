@@ -1,0 +1,76 @@
+{
+ "id": 603033334,
+ "parent_id": null,
+ "streamer": "NickEh30",
+ "platform": "twitch",
+ "session_id": "20261129225542",
+ "start_ts": 1795992944.0,
+ "end_ts": 1795992965.0,
+ "peak_ts": 1795992947.0,
+ "score": 9.638799251853557,
+ "audio_z": 0.5221191396315893,
+ "chat_z": 8.125,
+ "peak_type": "chat",
+ "status": "rejected",
+ "reject_reason": "visual:awrah_immodesty",
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 9,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 192.2,
+   "hits": {
+    "awrah_immodesty": [
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0
+    ]
+   }
+  },
+  "flagged_at_seconds": [
+   0.0,
+   1.0,
+   2.0,
+   3.0,
+   4.0,
+   5.0,
+   6.0,
+   7.0,
+   8.0
+  ]
+ },
+ "transcript": null,
+ "mutes": null,
+ "traits": {
+  "streamer": "NickEh30",
+  "platform": "twitch",
+  "score": 9.639,
+  "peak_type": "chat",
+  "hour_utc": 22,
+  "duration": 40.0
+ },
+ "render_spec": null,
+ "language": null,
+ "retries": 0,
+ "created": 1795993247.0879211,
+ "updated": 1795993763.0813794,
+ "posted": 0,
+ "source_url": null,
+ "source_start": null,
+ "source_end": null,
+ "final_url": null,
+ "thumb_url": null,
+ "run_id": "46320281654"
+}

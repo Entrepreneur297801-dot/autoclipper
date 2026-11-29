@@ -1,0 +1,252 @@
+{
+ "run_id": "46320281654",
+ "kind": "session",
+ "started": 1795992933.226538,
+ "ended": 1795995502.9377759,
+ "live": [
+  "HutchMF",
+  "JasonTheWeen",
+  "Lacy",
+  "NickEh30",
+  "StableRonaldo",
+  "Tfue",
+  "emiru",
+  "hasanabi",
+  "joebartolozzi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "recorded": [
+  "HutchMF",
+  "JasonTheWeen",
+  "Lacy",
+  "NickEh30",
+  "StableRonaldo",
+  "hasanabi",
+  "joebartolozzi",
+  "zackrawrr"
+ ],
+ "clips": [
+  603033333,
+  603033334,
+  603033340,
+  603033348,
+  603033354,
+  603033361
+ ],
+ "skipped_candidates": 37,
+ "streamers": {
+  "Alanzoka": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "AuronPlay": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "ohnePixel": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Squeezie": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "KaiCenat": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "IShowSpeed": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Agent00": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Zerkaa": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Syndicate": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CohhCarnage": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "TheBurntPeanut": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "xQc": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CaseOh": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Cinna": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "JasonTheWeen": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🏆BIGGEST VAL CREATOR TOURNAMENT🏆HUGE MASSIVE PRIZE POOL🏆GAME DAY🏆TIME TO WIN🏆BACK TO MY ROOTS🏆",
+   "viewers": 12212,
+   "error": null,
+   "chunks": 9,
+   "highlight_chunks": 6,
+   "recorded": true
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🏅 IM ALWAYS LIVE 🏅 TONZ TAKES OVER VALORANT TOURNEY 🏅 $100K ON THE LINE 🏅 PRO PLAYER POV 🏅 1ST PLACE INCOMING 🏅 IRL LATER?🏅 !CLIPPING",
+   "viewers": 14953,
+   "error": null,
+   "chunks": 9,
+   "highlight_chunks": 6,
+   "recorded": true
+  },
+  "StableRonaldo": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🟥$25K VAL TOURNEY 🟥TEAM MARVED🟥JASON TOURNEY🟥WINNING IT ALL 🟥 IM A GAMER 🟥DROPS 🟥 NICE 🟥[twitter/insta stableronaldo] !po !com !sub",
+   "viewers": 34418,
+   "error": null,
+   "chunks": 9,
+   "highlight_chunks": 5,
+   "recorded": true
+  },
+  "HutchMF": {
+   "live": true,
+   "platform": "kick",
+   "title": "FATTEST T-REX | EATING EVERYTHING | FATMAXXING DINO RUN",
+   "viewers": 0,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "joebartolozzi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "FOOD GAUNTLET INTO REACT SUNDAY JOIN JOIN JOIN",
+   "viewers": 14088,
+   "error": null,
+   "chunks": 8,
+   "highlight_chunks": 6,
+   "recorded": true
+  },
+  "NickEh30": {
+   "live": true,
+   "platform": "twitch",
+   "title": "FAMILY FRIENDLY GTA 6! (Day 12)",
+   "viewers": 11579,
+   "error": null,
+   "chunks": 9,
+   "highlight_chunks": 3,
+   "recorded": true
+  },
+  "zackrawrr": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[DROPS ON] UNBANNED GTA 6 RELEASE STREAM FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247",
+   "viewers": 40936,
+   "error": null,
+   "chunks": 8,
+   "highlight_chunks": 3,
+   "recorded": true
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "QUAKING IN LA🚉SUNDAY FUNDAY🚉GTA6 VICE CITY CH4🚉HOLIDAY HASSY🚉EARTHQUAKE🚉🗽CHIRLA AND NILC🗽 !donate",
+   "viewers": 23214,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "twitch",
+   "title": "epic mount farming | !merch !podcast !gamersupps !starforge !youtube",
+   "viewers": 17358,
+   "error": null
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "NON CHEATER POV",
+   "viewers": 13172,
+   "error": null
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "SUB SUNDAY!!! :D ❄️ IM HOME VARIETY GAMING ❄️ SUB/GIFT = BADGE ❄️ CHEDDAR RUINED THANKSGIVING ❄️ FORTNITE W/ @EXTRAEMILY LATER ❄️ @EMIRU247",
+   "viewers": 14339,
+   "error": null
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

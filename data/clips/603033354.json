@@ -1,0 +1,90 @@
+{
+ "id": 603033354,
+ "parent_id": null,
+ "streamer": "Lacy",
+ "platform": "twitch",
+ "session_id": "20261129225542",
+ "start_ts": 1795994298.0,
+ "end_ts": 1795994338.0,
+ "peak_ts": 1795994320.0,
+ "score": 6.518802184895056,
+ "audio_z": 0.5369973182678223,
+ "chat_z": 5.3535578418165315,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 345.8,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "muted_fraction": 0.035,
+  "music_windows": 0,
+  "music_fraction": 0.0,
+  "muted_words": 2,
+  "elapsed_s": 384.9
+ },
+ "transcript": "in the call bro like there's so much tension how do I release the tension i'm gonna be honest a girl in a guy that you sit in six months um i don't know to be honest i don't have a good answer well lydia if it makes you you know feel any better connor's not on steroids anymore oh maybe Maybe he's nicer. Yo, I guess I was mean. No, I see what's your ******* problem, bro? I thought I was throwing a lob. ************* why would you say that? You dumbass. Guys, let's not fight. Lazy, are you still on Osempic? No, I never took Osempic.",
+ "mutes": [
+  {
+   "s": 26.04,
+   "e": 26.66,
+   "text": "***"
+  },
+  {
+   "s": 29.74,
+   "e": 30.52,
+   "text": "***"
+  }
+ ],
+ "traits": {
+  "streamer": "Lacy",
+  "platform": "twitch",
+  "score": 6.519,
+  "peak_type": "chat",
+  "hour_utc": 23,
+  "duration": 40.0,
+  "final_duration": 40.0,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 2,
+  "muted_fraction": 0.035
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1795994453.8562996,
+ "updated": 1795995052.674606,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/603033354.mp4",
+ "source_start": 1795994268.0,
+ "source_end": 1795994368.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603033354.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603033354.jpg",
+ "run_id": "46320281654"
+}
