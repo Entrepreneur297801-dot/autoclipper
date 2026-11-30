@@ -1,13 +1,13 @@
 {
- "generated": 1795998946.6032214,
+ "generated": 1796005043.4101434,
  "counts": {
-  "approved": 15,
-  "rejected": 11
+  "approved": 18,
+  "rejected": 13
  },
  "rejections": [
   {
    "reason": "visual:awrah_immodesty",
-   "n": 8
+   "n": 10
   },
   {
    "reason": "audio:mostly_muted",
@@ -92,20 +92,20 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 2,
+   "sessions_live": 3,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 10,
-   "highlight_chunks": 4,
-   "approved": 0,
+   "chunks": 19,
+   "highlight_chunks": 11,
+   "approved": 1,
    "rejected": 0,
-   "sessions_live": 2,
+   "sessions_live": 3,
    "weight": 1.0,
-   "hit_rate": 0.0
+   "hit_rate": 5.3
   },
   {
    "name": "HutchMF",
@@ -132,13 +132,13 @@
   {
    "name": "JasonTheWeen",
    "enabled": true,
-   "chunks": 29,
-   "highlight_chunks": 18,
+   "chunks": 38,
+   "highlight_chunks": 26,
    "approved": 1,
    "rejected": 2,
-   "sessions_live": 4,
+   "sessions_live": 5,
    "weight": 1.0,
-   "hit_rate": 3.4
+   "hit_rate": 2.6
   },
   {
    "name": "joebartolozzi",
@@ -165,13 +165,13 @@
   {
    "name": "Lacy",
    "enabled": true,
-   "chunks": 28,
-   "highlight_chunks": 16,
+   "chunks": 37,
+   "highlight_chunks": 21,
    "approved": 4,
    "rejected": 1,
-   "sessions_live": 4,
+   "sessions_live": 5,
    "weight": 1.0,
-   "hit_rate": 14.3
+   "hit_rate": 10.8
   },
   {
    "name": "Marlon",
@@ -187,11 +187,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 18,
-   "highlight_chunks": 5,
+   "chunks": 27,
+   "highlight_chunks": 7,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 2,
+   "sessions_live": 3,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -213,7 +213,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 2,
+   "sessions_live": 3,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -231,13 +231,13 @@
   {
    "name": "StableRonaldo",
    "enabled": true,
-   "chunks": 33,
-   "highlight_chunks": 14,
+   "chunks": 42,
+   "highlight_chunks": 22,
    "approved": 1,
-   "rejected": 0,
-   "sessions_live": 4,
+   "rejected": 2,
+   "sessions_live": 5,
    "weight": 1.0,
-   "hit_rate": 3.0
+   "hit_rate": 2.4
   },
   {
    "name": "Syndicate",
@@ -286,13 +286,13 @@
   {
    "name": "zackrawrr",
    "enabled": true,
-   "chunks": 17,
-   "highlight_chunks": 9,
-   "approved": 1,
+   "chunks": 26,
+   "highlight_chunks": 16,
+   "approved": 3,
    "rejected": 1,
-   "sessions_live": 2,
+   "sessions_live": 3,
    "weight": 1.0,
-   "hit_rate": 5.9
+   "hit_rate": 11.5
   },
   {
    "name": "Zerkaa",
@@ -314,15 +314,15 @@
   },
   {
    "day": "2026-11-30",
-   "approved": 4,
-   "rejected": 2
+   "approved": 7,
+   "rejected": 4
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "46325532652",
-  "started": 1795996387.3023806,
-  "ended": 1795998928.8986015,
+  "run_id": "46334304618",
+  "started": 1796001737.6635947,
+  "ended": 1796005039.3769324,
   "live": [
    "JasonTheWeen",
    "Lacy",
@@ -342,12 +342,11 @@
    "zackrawrr"
   ],
   "clips": [
-   603067876,
-   603067877,
-   603067897,
-   603067901,
-   603067898,
-   603067913
+   603121385,
+   603121392,
+   603121402,
+   603121378,
+   603121379
   ],
   "errors": [],
   "tool_versions": {
@@ -481,6 +480,37 @@
     603067901,
     603067898,
     603067913
+   ]
+  },
+  {
+   "run_id": "46334304618",
+   "started": 1796001737.6635947,
+   "ended": 1796005039.3769324,
+   "kind": "session",
+   "live": [
+    "JasonTheWeen",
+    "Lacy",
+    "NickEh30",
+    "StableRonaldo",
+    "emiru",
+    "hasanabi",
+    "sodapoppin",
+    "zackrawrr"
+   ],
+   "recorded": [
+    "JasonTheWeen",
+    "Lacy",
+    "NickEh30",
+    "StableRonaldo",
+    "hasanabi",
+    "zackrawrr"
+   ],
+   "clips": [
+    603121385,
+    603121392,
+    603121402,
+    603121378,
+    603121379
    ]
   }
  ]
