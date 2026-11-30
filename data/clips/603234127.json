@@ -81,8 +81,8 @@
  "sub_niche": null,
  "platform_label": "Twitch",
  "source_channel": null,
- "triage": "accepted",
- "triage_ts": 1796031428.571,
+ "triage": "pending",
+ "triage_ts": 1796032895.839,
  "triage_reason": null,
  "triage_source": "you",
  "tags": null,
@@ -90,26 +90,7 @@
  "sfx_variants": null,
  "edit_style": null,
  "ml_score": 0.7184,
- "queue": {
-  "queued_at": 1796031428.571,
-  "targets": {
-   "youtube": {
-    "status": "pending",
-    "tries": 0
-   },
-   "tiktok": {
-    "status": "pending",
-    "tries": 0
-   },
-   "instagram": {
-    "status": "pending",
-    "tries": 0
-   }
-  },
-  "auto": false,
-  "rank": 3,
-  "value": 0.7433
- },
+ "queue": null,
  "mute_terms": null,
  "halal_review": null,
  "studio": null
