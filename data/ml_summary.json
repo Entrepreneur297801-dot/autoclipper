@@ -1,8 +1,13 @@
 {
- "updated": 1796034544.931212,
- "n_updates": 40,
- "bias": 0.050666,
+ "updated": 1796037110.2709801,
+ "n_updates": 42,
+ "bias": 0.073554,
  "likes": [
+  {
+   "feature": "lang:en",
+   "weight": 0.216,
+   "n": 39
+  },
   {
    "feature": "streamer:CaseOh",
    "weight": 0.196,
@@ -10,13 +15,23 @@
   },
   {
    "feature": "hour:04-07",
-   "weight": 0.165,
-   "n": 32
+   "weight": 0.192,
+   "n": 33
   },
   {
-   "feature": "lang:en",
-   "weight": 0.163,
+   "feature": "kind:stream",
+   "weight": 0.178,
    "n": 37
+  },
+  {
+   "feature": "peak:chat",
+   "weight": 0.174,
+   "n": 30
+  },
+  {
+   "feature": "muted:none",
+   "weight": 0.172,
+   "n": 32
   },
   {
    "feature": "score:mid",
@@ -24,66 +39,36 @@
    "n": 14
   },
   {
-   "feature": "muted:none",
-   "weight": 0.144,
-   "n": 31
+   "feature": "src:Twitch",
+   "weight": 0.152,
+   "n": 5
   },
   {
-   "feature": "kind:stream",
-   "weight": 0.123,
-   "n": 35
-  },
-  {
-   "feature": "peak:chat",
-   "weight": 0.116,
-   "n": 28
+   "feature": "channel:main",
+   "weight": 0.152,
+   "n": 5
   },
   {
    "feature": "len:>50s",
-   "weight": 0.084,
-   "n": 36
+   "weight": 0.138,
+   "n": 38
+  },
+  {
+   "feature": "captions:on",
+   "weight": 0.102,
+   "n": 41
   },
   {
    "feature": "src:twitch",
    "weight": 0.079,
    "n": 32
-  },
-  {
-   "feature": "src:Twitch",
-   "weight": 0.07,
-   "n": 3
-  },
-  {
-   "feature": "channel:main",
-   "weight": 0.07,
-   "n": 3
-  },
-  {
-   "feature": "tech:zoom_in",
-   "weight": 0.064,
-   "n": 2
   }
  ],
  "dislikes": [
   {
    "feature": "streamer:Lacy",
-   "weight": -0.086,
-   "n": 3
-  },
-  {
-   "feature": "hour:00-03",
-   "weight": -0.06,
-   "n": 3
-  },
-  {
-   "feature": "muted:few",
-   "weight": -0.032,
+   "weight": -0.045,
    "n": 4
-  },
-  {
-   "feature": "score:very_high",
-   "weight": -0.026,
-   "n": 21
   },
   {
    "feature": "streamer:zackrawrr",
@@ -91,9 +76,9 @@
    "n": 1
   },
   {
-   "feature": "streamer:JasonTheWeen",
-   "weight": -0.006,
-   "n": 9
+   "feature": "hour:00-03",
+   "weight": -0.017,
+   "n": 4
   }
  ],
  "sound": {
@@ -135,21 +120,8 @@
   "bad_censor": 0,
   "wrong_streamer": 1
  },
+ "custom_tags": {},
  "recent": [
-  {
-   "ts": 1796032833,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.755,
-   "note": "accept #603302187"
-  },
-  {
-   "ts": 1796032833,
-   "y": 0.35,
-   "w": 0.5,
-   "p": 0.756,
-   "note": "re-edit #603234150"
-  },
   {
    "ts": 1796032833,
    "y": 1.0,
@@ -310,6 +282,20 @@
    "w": 1.0,
    "p": 0.624,
    "note": "accept #603435790"
+  },
+  {
+   "ts": 1796037110,
+   "y": 1.0,
+   "w": 2.0,
+   "p": 0.717,
+   "note": "revoke #603234130"
+  },
+  {
+   "ts": 1796037110,
+   "y": 1.0,
+   "w": 2.0,
+   "p": 0.711,
+   "note": "revoke #603184782"
   }
  ]
 }
