@@ -1,133 +1,133 @@
 {
- "watcher": {
-  "poll_seconds": 60,
-  "max_concurrent_recordings": 6,
-  "chunk_seconds": 300,
-  "quality": "720p60,720p,480p,best",
-  "platform_priority": [
-   "twitch",
-   "kick",
-   "youtube"
-  ],
-  "min_free_disk_gb": 6,
-  "kick_fallback_check_minutes": 5
- },
- "detector": {
-  "min_score": 3.0,
-  "max_clips_per_chunk": 2,
-  "clip_pre_seconds": 22,
-  "clip_post_seconds": 18,
-  "min_gap_seconds": 75,
-  "audio_weight": 1.0,
-  "chat_weight": 1.3,
-  "chat_delay_seconds": 6,
-  "hype_keywords": [
-   "lul",
-   "lmao",
-   "lmfao",
-   "kekw",
-   "omegalul",
-   "lol",
-   "clip",
-   "clip it",
-   "clipped",
-   "w",
-   "ww",
-   "www",
-   "pog",
-   "poggers",
-   "pogchamp",
-   "holy",
-   "no way",
-   "noway",
-   "insane",
-   "what",
-   "wtf",
-   "bro",
-   "jaja",
-   "kkkk",
-   "mdr",
-   "ptdr",
-   "😂",
-   "💀",
-   "🔥"
-  ],
-  "max_pending_chunks": 24
- },
- "halal": {
-  "enabled": true,
-  "audio_mode": "voice_only",
-  "allow_nasheeds": false,
-  "music_window_threshold": 0.35,
-  "max_muted_fraction": 0.55,
-  "mute_padding_ms": 180,
-  "whisper_model": "small",
-  "vlm_model": "Qwen/Qwen3-VL-2B-Instruct",
-  "visual_fps": 1,
-  "visual_grid": "auto",
-  "visual_min_flagged_frames": 1,
-  "fail_closed": true,
-  "categories": {
-   "awrah_immodesty": "a person wearing revealing or immodest clothing (exposed cleavage, bare midriff, exposed thighs, swimwear, lingerie, skin-tight or see-through outfits), nudity, or sexually suggestive poses or content",
-   "gambling": "gambling or betting: casinos, slot machines, roulette, poker chips, betting or casino websites, crash/plinko/dice gambling games, or real-money case-opening or spin-the-wheel gambling",
-   "alcohol_intoxicants": "alcohol (beer, wine, liquor bottles or cans, people drinking alcohol, bars), drugs, smoking or vaping, or intoxicated behaviour",
-   "extreme_gore": "extreme graphic violence or gore: realistic blood and wounds, dismemberment, corpses, torture",
-   "shirk_occult": "idol worship, occult or satanic symbols, pentagrams, witchcraft or magic rituals, tarot or fortune telling, ouija boards"
+  "watcher": {
+    "poll_seconds": 60,
+    "max_concurrent_recordings": 6,
+    "chunk_seconds": 300,
+    "quality": "720p60,720p,480p,best",
+    "platform_priority": [
+      "twitch",
+      "kick",
+      "youtube"
+    ],
+    "min_free_disk_gb": 6,
+    "kick_fallback_check_minutes": 5
   },
-  "reject_categories": [
-   "awrah_immodesty",
-   "gambling",
-   "alcohol_intoxicants",
-   "extreme_gore",
-   "shirk_occult"
-  ],
-  "blocklist_extra": [],
-  "blocklist_allow": [],
-  "local_demucs_fallback": true
- },
- "editor": {
-  "layout": "vertical_blur",
-  "width": 1080,
-  "height": 1920,
-  "fps": 30,
-  "captions": true,
-  "caption_words_per_line": 3,
-  "caption_font_size": 78,
-  "caption_color": "&H00FFFFFF",
-  "caption_highlight_color": "&H0000E5FF",
-  "zoom": 1.0,
-  "crf": 23,
-  "preset": "veryfast",
-  "loudnorm": true,
-  "watermark_text": "",
-  "speed": 1.0,
-  "max_duration_seconds": 60,
-  "clip_tag_prefix": "AC"
- },
- "streamer_weights": {},
- "retention": {
-  "chunk_cache_hours": 48,
-  "final_clip_days": 30,
-  "rejected_clip_days": 3,
-  "source_hours": 48,
-  "quarantine_retry_minutes": 30,
-  "quarantine_max_retries": 12
- },
- "session": {
-  "minutes": 40,
-  "processing_budget_minutes": 15,
-  "max_clips_per_session": 6,
-  "source_margin_seconds": 30
- },
- "prompt": {
-  "provider": "auto",
-  "groq_model": "llama-3.3-70b-versatile",
-  "gemini_model": "gemini-2.5-flash"
- },
- "analyzer": {
-  "enabled": true,
-  "auto_apply": true,
-  "min_samples": 10,
-  "max_weight_change": 0.25
- }
+  "detector": {
+    "min_score": 3.0,
+    "max_clips_per_chunk": 2,
+    "clip_pre_seconds": 33,
+    "clip_post_seconds": 27,
+    "min_gap_seconds": 75,
+    "audio_weight": 1.0,
+    "chat_weight": 1.3,
+    "chat_delay_seconds": 6,
+    "hype_keywords": [
+      "lul",
+      "lmao",
+      "lmfao",
+      "kekw",
+      "omegalul",
+      "lol",
+      "clip",
+      "clip it",
+      "clipped",
+      "w",
+      "ww",
+      "www",
+      "pog",
+      "poggers",
+      "pogchamp",
+      "holy",
+      "no way",
+      "noway",
+      "insane",
+      "what",
+      "wtf",
+      "bro",
+      "jaja",
+      "kkkk",
+      "mdr",
+      "ptdr",
+      "😂",
+      "💀",
+      "🔥"
+    ],
+    "max_pending_chunks": 24
+  },
+  "halal": {
+    "enabled": true,
+    "audio_mode": "voice_only",
+    "allow_nasheeds": false,
+    "music_window_threshold": 0.35,
+    "max_muted_fraction": 0.55,
+    "mute_padding_ms": 180,
+    "whisper_model": "small",
+    "vlm_model": "Qwen/Qwen3-VL-2B-Instruct",
+    "visual_fps": 1,
+    "visual_grid": "auto",
+    "visual_min_flagged_frames": 1,
+    "fail_closed": true,
+    "categories": {
+      "awrah_immodesty": "a person wearing revealing or immodest clothing (exposed cleavage, bare midriff, exposed thighs, swimwear, lingerie, skin-tight or see-through outfits), nudity, or sexually suggestive poses or content",
+      "gambling": "gambling or betting: casinos, slot machines, roulette, poker chips, betting or casino websites, crash/plinko/dice gambling games, or real-money case-opening or spin-the-wheel gambling",
+      "alcohol_intoxicants": "alcohol (beer, wine, liquor bottles or cans, people drinking alcohol, bars), drugs, smoking or vaping, or intoxicated behaviour",
+      "extreme_gore": "extreme graphic violence or gore: realistic blood and wounds, dismemberment, corpses, torture",
+      "shirk_occult": "idol worship, occult or satanic symbols, pentagrams, witchcraft or magic rituals, tarot or fortune telling, ouija boards"
+    },
+    "reject_categories": [
+      "awrah_immodesty",
+      "gambling",
+      "alcohol_intoxicants",
+      "extreme_gore",
+      "shirk_occult"
+    ],
+    "blocklist_extra": [],
+    "blocklist_allow": [],
+    "local_demucs_fallback": true
+  },
+  "editor": {
+    "layout": "vertical_blur",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "captions": true,
+    "caption_words_per_line": 3,
+    "caption_font_size": 78,
+    "caption_color": "&H00FFFFFF",
+    "caption_highlight_color": "&H0000E5FF",
+    "zoom": 1.0,
+    "crf": 23,
+    "preset": "veryfast",
+    "loudnorm": true,
+    "watermark_text": "",
+    "speed": 1.0,
+    "max_duration_seconds": 60,
+    "clip_tag_prefix": "AC"
+  },
+  "streamer_weights": {},
+  "retention": {
+    "chunk_cache_hours": 48,
+    "final_clip_days": 30,
+    "rejected_clip_days": 3,
+    "source_hours": 48,
+    "quarantine_retry_minutes": 30,
+    "quarantine_max_retries": 12
+  },
+  "session": {
+    "minutes": 40,
+    "processing_budget_minutes": 15,
+    "max_clips_per_session": 6,
+    "source_margin_seconds": 30
+  },
+  "prompt": {
+    "provider": "auto",
+    "groq_model": "llama-3.3-70b-versatile",
+    "gemini_model": "gemini-2.5-flash"
+  },
+  "analyzer": {
+    "enabled": true,
+    "auto_apply": true,
+    "min_samples": 10,
+    "max_weight_change": 0.25
+  }
 }

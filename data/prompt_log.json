@@ -1,5 +1,23 @@
 [
  {
+  "ts": 1795997793.9320633,
+  "prompt": "‘Make clips 60 seconds’",
+  "message": "Updated: clip length 60s",
+  "engine": "rule-parser",
+  "rules_patch": {
+   "detector": {
+    "clip_pre_seconds": 33,
+    "clip_post_seconds": 27
+   },
+   "editor": {
+    "max_duration_seconds": 60
+   }
+  },
+  "rerender": [],
+  "ignored": [],
+  "run_id": "46327844175"
+ },
+ {
   "ts": 1795997615.4077027,
   "prompt": "‘Make clips 1 minute’",
   "message": "I could not map that request to a setting. Try e.g. 'make clips 30 seconds', 'more clips', 'prioritise CaseOh', 're-cut clip 123 start 5s earlier', or add a free Groq/Gemini key in Settings for free-form prompts.",
