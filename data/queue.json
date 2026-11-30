@@ -1,5 +1,5 @@
 {
- "generated": 1796061459.1330829,
+ "generated": 1796065169.5325983,
  "mode": "manual",
  "poster_enabled": false,
  "items": [
@@ -13,7 +13,7 @@
    "title": "First Day At Roblox Burger Job 😂",
    "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603435791.jpg",
    "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603435791.mp4",
-   "ml_score": 0.1621,
+   "ml_score": 0.1313,
    "rank": 0,
    "pin": null,
    "auto": false,
@@ -24,6 +24,498 @@
     "tiktok": 1796068800.0,
     "instagram": 1796068800.0
    },
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 603436210,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "CaseOh",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603436210.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603436210.mp4",
+   "ml_score": 0.3608,
+   "rank": null,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796063137.034,
+   "sound_variant": 1,
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 603184783,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "JasonTheWeen",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603184783.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603184783.mp4",
+   "ml_score": 0.3456,
+   "rank": null,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796062766.043,
+   "sound_variant": 1,
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 603121385,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "hasanabi",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603121385.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603121385.mp4",
+   "ml_score": 0.3408,
+   "rank": null,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796062897.753,
+   "sound_variant": 1,
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 603436213,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "JasonTheWeen",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603436213.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603436213.mp4",
+   "ml_score": 0.3289,
+   "rank": null,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796062665.596,
+   "sound_variant": 1,
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 603436217,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "zackrawrr",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603436217.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603436217.mp4",
+   "ml_score": 0.3139,
+   "rank": null,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796063324.662,
+   "sound_variant": 1,
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 603234130,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "Lacy",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603234130.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603234130.mp4",
+   "ml_score": 0.3092,
+   "rank": null,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796062798.084,
+   "sound_variant": 1,
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 603184782,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "JasonTheWeen",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603184782.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603184782.mp4",
+   "ml_score": 0.3009,
+   "rank": null,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796062815.237,
+   "sound_variant": 1,
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 603121392,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "zackrawrr",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603121392.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603121392.mp4",
+   "ml_score": 0.286,
+   "rank": null,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796063026.728,
+   "sound_variant": 1,
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 603088974,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "HutchMF",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603088974.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603088974.mp4",
+   "ml_score": 0.2524,
+   "rank": null,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796062940.835,
+   "sound_variant": 1,
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 602996349,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "HutchMF",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/602996349.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/602996349.mp4",
+   "ml_score": 0.2456,
+   "rank": null,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796063070.157,
+   "sound_variant": 1,
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 602996338,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "HutchMF",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/602996338.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/602996338.mp4",
+   "ml_score": 0.2456,
+   "rank": null,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796063104.668,
+   "sound_variant": 1,
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 603033354,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "Lacy",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603033354.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603033354.mp4",
+   "ml_score": 0.1938,
+   "rank": null,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796063255.59,
+   "sound_variant": 1,
+   "next": null,
    "targets": {
     "youtube": {
      "status": "pending",

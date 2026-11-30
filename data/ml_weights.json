@@ -1,31 +1,31 @@
 {
  "version": 2,
  "created": 1796032832.525271,
- "updated": 1796043563.0468361,
- "n_updates": 63,
- "bias": -0.061725,
+ "updated": 1796065168.2850704,
+ "n_updates": 102,
+ "bias": -0.085322,
  "weights": {
-  "layout:vertical_blur": -0.075638,
-  "captions:on": -0.189963,
-  "kind:stream": 0.03564,
-  "streamer:CaseOh": 0.029586,
+  "layout:vertical_blur": -0.117034,
+  "captions:on": -0.225686,
+  "kind:stream": -0.008341,
+  "streamer:CaseOh": 0.036602,
   "src:twitch": 0.078965,
-  "peak:both": 0.021317,
-  "score:mid": 0.015573,
-  "hour:04-07": 0.045289,
-  "muted:none": 0.023836,
-  "len:>50s": -0.00271,
-  "lang:en": -0.081115,
-  "peak:chat": 0.025794,
-  "score:very_high": 0.003543,
-  "streamer:JasonTheWeen": 0.032269,
-  "muted:few": 0.009025,
-  "streamer:Lacy": -0.045064,
-  "streamer:hasanabi": 0.014465,
-  "streamer:zackrawrr": -0.017627,
-  "hour:00-03": -0.017428,
-  "channel:main": -0.056538,
-  "src:Twitch": -0.056538,
+  "peak:both": 0.038349,
+  "score:mid": 0.030489,
+  "hour:04-07": 0.019822,
+  "muted:none": 0.073592,
+  "len:>50s": 0.060499,
+  "lang:en": -0.119286,
+  "peak:chat": -0.03122,
+  "score:very_high": -0.056647,
+  "streamer:JasonTheWeen": 0.046335,
+  "muted:few": -0.131314,
+  "streamer:Lacy": -0.098051,
+  "streamer:hasanabi": 0.025098,
+  "streamer:zackrawrr": -0.02541,
+  "hour:00-03": 0.040957,
+  "channel:main": -0.108082,
+  "src:Twitch": -0.108082,
   "kind:studio": -0.182713,
   "channel:roblox-stories": -0.182713,
   "niche:fast-food-shift-wrong": 0.058513,
@@ -35,7 +35,7 @@
   "var:twist_timing=middle": -0.023279,
   "var:voice_energy=chaotic": -0.045896,
   "var:ending=everyone_wins": 0.058513,
-  "len:31-40s": -0.095674,
+  "len:31-40s": -0.244747,
   "layout:vertical": -0.182713,
   "style:studio": -0.182713,
   "tech:bounce": -0.083374,
@@ -50,9 +50,9 @@
   "var:voice_energy=normal": -0.109481,
   "var:ending=role_reversal": -0.123312,
   "tech:pan": -0.249793,
-  "style:experiment": -0.072929,
-  "tech:punch_in": -0.072929,
-  "tech:freeze": -0.072929,
+  "style:experiment": -0.023988,
+  "tech:punch_in": -0.023988,
+  "tech:freeze": -0.023988,
   "niche:glitched-obby-panic": -0.069576,
   "var:hook_style=cold_open_scream": -0.075747,
   "var:archetype=pro": -0.069576,
@@ -73,30 +73,37 @@
   "var:archetype=strict_teacher": -0.009006,
   "var:voice_energy=hyper": -0.015483,
   "niche:noob-vs-pro-twist": -0.006634,
-  "var:archetype=noob": -0.006634
+  "var:archetype=noob": -0.006634,
+  "len:41-50s": -0.003369,
+  "style:proven": 0.00508,
+  "tech:jumpcut_soft": 0.00508,
+  "streamer:HutchMF": 6.3e-05,
+  "hour:20-23": -0.091674,
+  "streamer:StableRonaldo": -0.03605,
+  "streamer:ohnePixel": -0.023152
  },
  "counts": {
-  "layout:vertical_blur": 44,
-  "captions:on": 62,
-  "kind:stream": 42,
-  "streamer:CaseOh": 26,
+  "layout:vertical_blur": 83,
+  "captions:on": 101,
+  "kind:stream": 81,
+  "streamer:CaseOh": 29,
   "src:twitch": 32,
-  "peak:both": 8,
-  "score:mid": 18,
-  "hour:04-07": 38,
-  "muted:none": 37,
-  "len:>50s": 43,
-  "lang:en": 60,
-  "peak:chat": 34,
-  "score:very_high": 24,
-  "streamer:JasonTheWeen": 10,
-  "muted:few": 5,
-  "streamer:Lacy": 4,
-  "streamer:hasanabi": 1,
-  "streamer:zackrawrr": 1,
-  "hour:00-03": 4,
-  "channel:main": 10,
-  "src:Twitch": 10,
+  "peak:both": 11,
+  "score:mid": 21,
+  "hour:04-07": 50,
+  "muted:none": 58,
+  "len:>50s": 59,
+  "lang:en": 99,
+  "peak:chat": 70,
+  "score:very_high": 60,
+  "streamer:JasonTheWeen": 18,
+  "muted:few": 23,
+  "streamer:Lacy": 15,
+  "streamer:hasanabi": 3,
+  "streamer:zackrawrr": 7,
+  "hour:00-03": 15,
+  "channel:main": 49,
+  "src:Twitch": 49,
   "kind:studio": 18,
   "channel:roblox-stories": 18,
   "niche:fast-food-shift-wrong": 2,
@@ -106,7 +113,7 @@
   "var:twist_timing=middle": 9,
   "var:voice_energy=chaotic": 8,
   "var:ending=everyone_wins": 2,
-  "len:31-40s": 12,
+  "len:31-40s": 30,
   "layout:vertical": 18,
   "style:studio": 18,
   "tech:bounce": 12,
@@ -121,9 +128,9 @@
   "var:voice_energy=normal": 5,
   "var:ending=role_reversal": 7,
   "tech:pan": 16,
-  "style:experiment": 2,
-  "tech:punch_in": 2,
-  "tech:freeze": 2,
+  "style:experiment": 7,
+  "tech:punch_in": 7,
+  "tech:freeze": 7,
   "niche:glitched-obby-panic": 3,
   "var:hook_style=cold_open_scream": 4,
   "var:archetype=pro": 3,
@@ -144,22 +151,29 @@
   "var:archetype=strict_teacher": 1,
   "var:voice_energy=hyper": 2,
   "niche:noob-vs-pro-twist": 1,
-  "var:archetype=noob": 1
+  "var:archetype=noob": 1,
+  "len:41-50s": 5,
+  "style:proven": 3,
+  "tech:jumpcut_soft": 3,
+  "streamer:HutchMF": 7,
+  "hour:20-23": 16,
+  "streamer:StableRonaldo": 1,
+  "streamer:ohnePixel": 1
  },
  "sound": {
   "kind:stream": {
-   "1": 7.6389,
-   "4": 1.0
+   "1": 16.5762,
+   "4": 0.4814
   },
   "streamer:CaseOh": {
-   "1": 5.929,
-   "4": 1.0
+   "1": 7.0486,
+   "4": 0.9409
   },
   "streamer:JasonTheWeen": {
-   "1": 2.3543
+   "1": 6.1156
   },
   "streamer:hasanabi": {
-   "1": 0.5
+   "1": 1.9405
   },
   "kind:studio": {
    "1": 2.2551,
@@ -175,6 +189,15 @@
   },
   "niche:adopt-me-scammer-karma": {
    "5": 1.0
+  },
+  "streamer:Lacy": {
+   "1": 2.8531
+  },
+  "streamer:HutchMF": {
+   "1": 4.1545
+  },
+  "streamer:zackrawrr": {
+   "1": 2.8531
   }
  },
  "duration": {
@@ -635,11 +658,284 @@
    "w": 1.0,
    "p": 0.085,
    "note": "reject #603450852"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.35,
+   "w": 0.5,
+   "p": 0.413,
+   "note": "re-edit #603302190"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.35,
+   "w": 0.5,
+   "p": 0.409,
+   "note": "re-edit #603436214"
+  },
+  {
+   "ts": 1796065168,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.403,
+   "note": "accept #603436213"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.511,
+   "note": "reject #603436211"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.424,
+   "note": "reject #603234150"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.357,
+   "note": "reject #603234127"
+  },
+  {
+   "ts": 1796065168,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.315,
+   "note": "accept #603184783"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.377,
+   "note": "#Notentertaining #603234130"
+  },
+  {
+   "ts": 1796065168,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.325,
+   "note": "accept #603234130"
+  },
+  {
+   "ts": 1796065168,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.441,
+   "note": "accept #603184782"
+  },
+  {
+   "ts": 1796065168,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.492,
+   "note": "accept #603121385"
+  },
+  {
+   "ts": 1796065168,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.524,
+   "note": "accept #603088974"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.603,
+   "note": "reject #603083390"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.544,
+   "note": "#Notentertaining #603121402"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.459,
+   "note": "reject #603121402"
+  },
+  {
+   "ts": 1796065168,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.389,
+   "note": "accept #603121392"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.49,
+   "note": "#Notentertaining #603067898"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.416,
+   "note": "reject #603067898"
+  },
+  {
+   "ts": 1796065168,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.355,
+   "note": "accept #602996349"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.45,
+   "note": "reject #602996345"
+  },
+  {
+   "ts": 1796065168,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.384,
+   "note": "accept #602996338"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.462,
+   "note": "reject #602996330"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.382,
+   "note": "reject #603033333"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.341,
+   "note": "reject #602996346"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.297,
+   "note": "reject #602996325"
+  },
+  {
+   "ts": 1796065168,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.314,
+   "note": "accept #603436210"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.341,
+   "note": "#Badstyle #603033361"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.298,
+   "note": "#Notentertaining #603033361"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.264,
+   "note": "reject #603033361"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.236,
+   "note": "#Notentertaining #603067913"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.212,
+   "note": "reject #603067913"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.176,
+   "note": "#Notentertaining #603067877"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.162,
+   "note": "reject #603067877"
+  },
+  {
+   "ts": 1796065168,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.15,
+   "note": "accept #603033354"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.222,
+   "note": "reject #603033348"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.297,
+   "note": "reject #603436219"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.269,
+   "note": "reject #603436216"
+  },
+  {
+   "ts": 1796065168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.232,
+   "note": "reject #603436215"
+  },
+  {
+   "ts": 1796065168,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.203,
+   "note": "accept #603436217"
   }
  ],
  "custom_tags": {
-  "#Notentertaining": 2,
+  "#Notentertaining": 8,
   "#Badstorywriting": 4,
-  "#Badstyle": 4
+  "#Badstyle": 5
  }
 }

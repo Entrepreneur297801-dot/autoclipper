@@ -1,5 +1,5 @@
 {
- "generated": 1796061459.1296258,
+ "generated": 1796065169.529033,
  "counts": {
   "approved": 46,
   "rejected": 18
@@ -630,10 +630,10 @@
  ],
  "internal": {
   "triage": {
-   "pending": 23,
-   "rejected": 8,
-   "accepted": 1,
-   "reedit": 2
+   "rejected": 21,
+   "accepted": 9,
+   "pending": 1,
+   "reedit": 3
   },
   "by_streamer": [
    {
@@ -655,11 +655,11 @@
     "approved": 2,
     "rejected": 1,
     "quarantined": 0,
-    "accepted": 0,
-    "swiped_left": 0,
+    "accepted": 1,
+    "swiped_left": 1,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 0.0,
+    "accept_rate": 50.0,
     "approve_rate": 66.7
    },
    {
@@ -668,11 +668,11 @@
     "approved": 5,
     "rejected": 2,
     "quarantined": 0,
-    "accepted": 0,
-    "swiped_left": 0,
+    "accepted": 2,
+    "swiped_left": 3,
     "posted": 0,
-    "score": 0.4,
-    "accept_rate": 0.0,
+    "score": 0.3,
+    "accept_rate": 40.0,
     "approve_rate": 71.4
    },
    {
@@ -681,11 +681,11 @@
     "approved": 5,
     "rejected": 2,
     "quarantined": 0,
-    "accepted": 0,
-    "swiped_left": 0,
+    "accepted": 2,
+    "swiped_left": 2,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 0.0,
+    "accept_rate": 40.0,
     "approve_rate": 71.4
    },
    {
@@ -694,11 +694,11 @@
     "approved": 5,
     "rejected": 2,
     "quarantined": 0,
-    "accepted": 0,
-    "swiped_left": 0,
+    "accepted": 2,
+    "swiped_left": 3,
     "posted": 0,
-    "score": 0.4,
-    "accept_rate": 0.0,
+    "score": 0.3,
+    "accept_rate": 40.0,
     "approve_rate": 71.4
    },
    {
@@ -721,7 +721,7 @@
     "rejected": 4,
     "quarantined": 0,
     "accepted": 0,
-    "swiped_left": 0,
+    "swiped_left": 1,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 0.0,
@@ -734,7 +734,7 @@
     "rejected": 2,
     "quarantined": 0,
     "accepted": 0,
-    "swiped_left": 0,
+    "swiped_left": 1,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 0.0,
@@ -746,11 +746,11 @@
     "approved": 4,
     "rejected": 1,
     "quarantined": 0,
-    "accepted": 0,
-    "swiped_left": 0,
+    "accepted": 1,
+    "swiped_left": 2,
     "posted": 0,
-    "score": 0.4,
-    "accept_rate": 0.0,
+    "score": 0.3,
+    "accept_rate": 25.0,
     "approve_rate": 80.0
    }
   ],
@@ -774,11 +774,11 @@
     "approved": 26,
     "rejected": 18,
     "quarantined": 0,
-    "accepted": 0,
-    "swiped_left": 2,
+    "accepted": 8,
+    "swiped_left": 15,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 0.0,
+    "accept_rate": 30.8,
     "approve_rate": 59.1
    }
   ],
@@ -818,7 +818,7 @@
     "accepted": 1,
     "swiped_left": 0,
     "posted": 0,
-    "score": 0.2,
+    "score": 0.1,
     "accept_rate": 100.0,
     "approve_rate": 100.0
    },
@@ -880,11 +880,11 @@
     "approved": 26,
     "rejected": 18,
     "quarantined": 0,
-    "accepted": 0,
-    "swiped_left": 2,
+    "accepted": 8,
+    "swiped_left": 15,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 0.0,
+    "accept_rate": 30.8,
     "approve_rate": 59.1
    },
    {
@@ -909,7 +909,7 @@
     "rejected": 2,
     "quarantined": 0,
     "accepted": 0,
-    "swiped_left": 0,
+    "swiped_left": 2,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 0.0,
@@ -921,11 +921,11 @@
     "approved": 3,
     "rejected": 2,
     "quarantined": 0,
-    "accepted": 0,
-    "swiped_left": 0,
+    "accepted": 2,
+    "swiped_left": 1,
     "posted": 0,
-    "score": 0.4,
-    "accept_rate": 0.0,
+    "score": 0.3,
+    "accept_rate": 66.7,
     "approve_rate": 60.0
    },
    {
@@ -934,11 +934,11 @@
     "approved": 3,
     "rejected": 1,
     "quarantined": 0,
-    "accepted": 0,
+    "accepted": 2,
     "swiped_left": 0,
     "posted": 0,
-    "score": 0.4,
-    "accept_rate": 0.0,
+    "score": 0.3,
+    "accept_rate": 66.7,
     "approve_rate": 75.0
    },
    {
@@ -947,11 +947,11 @@
     "approved": 4,
     "rejected": 1,
     "quarantined": 0,
-    "accepted": 0,
-    "swiped_left": 0,
+    "accepted": 1,
+    "swiped_left": 2,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 0.0,
+    "accept_rate": 25.0,
     "approve_rate": 80.0
    },
    {
@@ -1013,7 +1013,7 @@
     "rejected": 6,
     "quarantined": 0,
     "accepted": 0,
-    "swiped_left": 0,
+    "swiped_left": 2,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 0.0,
@@ -1025,11 +1025,11 @@
     "approved": 5,
     "rejected": 1,
     "quarantined": 0,
-    "accepted": 0,
-    "swiped_left": 0,
+    "accepted": 2,
+    "swiped_left": 3,
     "posted": 0,
-    "score": 0.4,
-    "accept_rate": 0.0,
+    "score": 0.3,
+    "accept_rate": 40.0,
     "approve_rate": 83.3
    },
    {
@@ -1038,11 +1038,11 @@
     "approved": 4,
     "rejected": 2,
     "quarantined": 0,
-    "accepted": 0,
-    "swiped_left": 0,
+    "accepted": 1,
+    "swiped_left": 3,
     "posted": 0,
-    "score": 0.4,
-    "accept_rate": 0.0,
+    "score": 0.3,
+    "accept_rate": 25.0,
     "approve_rate": 66.7
    }
   ],
@@ -1053,11 +1053,11 @@
     "approved": 26,
     "rejected": 18,
     "quarantined": 0,
-    "accepted": 0,
-    "swiped_left": 2,
+    "accepted": 8,
+    "swiped_left": 15,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 0.0,
+    "accept_rate": 30.8,
     "approve_rate": 59.1
    },
    {
@@ -1081,12 +1081,17 @@
     "by_gate": 14
    },
    {
-    "reason": "#Badstorywriting, #Badstyle",
-    "n": 3,
-    "by_you": 3
+    "reason": "swipe_left",
+    "n": 11,
+    "by_you": 11
    },
    {
-    "reason": "swipe_left",
+    "reason": "#Notentertaining",
+    "n": 5,
+    "by_you": 5
+   },
+   {
+    "reason": "#Badstorywriting, #Badstyle",
     "n": 3,
     "by_you": 3
    },
@@ -1096,17 +1101,17 @@
     "by_gate": 2
    },
    {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
     "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
-    "reason": "#Notentertaining",
     "n": 1,
     "by_you": 1
    },

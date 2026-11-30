@@ -87,10 +87,10 @@
  "sub_niche": null,
  "platform_label": "Twitch",
  "source_channel": null,
- "triage": "pending",
- "triage_ts": null,
+ "triage": "reedit",
+ "triage_ts": 1796062654.244,
  "triage_reason": null,
- "triage_source": null,
+ "triage_source": "you",
  "tags": null,
  "sound_variant": 1,
  "sfx_variants": [

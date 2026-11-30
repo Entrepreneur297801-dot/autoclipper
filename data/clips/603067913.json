@@ -87,11 +87,13 @@
  "sub_niche": null,
  "platform_label": "Twitch",
  "source_channel": null,
- "triage": "pending",
- "triage_ts": null,
- "triage_reason": null,
- "triage_source": null,
- "tags": null,
+ "triage": "rejected",
+ "triage_ts": 1796063210.011,
+ "triage_reason": "#Notentertaining",
+ "triage_source": "you",
+ "tags": [
+  "#Notentertaining"
+ ],
  "sound_variant": null,
  "sfx_variants": null,
  "edit_style": null,
