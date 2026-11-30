@@ -1,0 +1,245 @@
+{
+ "id": 603436213,
+ "parent_id": 603234150,
+ "streamer": "JasonTheWeen",
+ "platform": "twitch",
+ "session_id": "20261130043022",
+ "start_ts": 1796014493.0,
+ "end_ts": 1796014553.0,
+ "peak_ts": 1796014526.0,
+ "score": 9.004296659167723,
+ "audio_z": -0.48087313771247864,
+ "chat_z": 8.33524176596566,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 447.3,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "low_confidence": [],
+  "muted_fraction": 0.05,
+  "music_windows": 6,
+  "music_fraction": 0.05,
+  "muted_words": 0,
+  "elapsed_s": 486.3
+ },
+ "transcript": "No one died in the boat boats are famously not people that is true boats are not people you are right about that Okay, I miss my girl Okay, I think I know how to draw this.",
+ "mutes": [],
+ "traits": {
+  "streamer": "JasonTheWeen",
+  "platform": "twitch",
+  "score": 9.004,
+  "peak_type": "chat",
+  "hour_utc": 4,
+  "duration": 60.0,
+  "final_duration": 40.88,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 0,
+  "muted_fraction": 0.05,
+  "streamer_corrected_from": "Lacy",
+  "platform_label": "Twitch"
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0,
+  "punch_windows": [],
+  "punch_zoom": 1.28,
+  "focus": null
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1796034881.2504716,
+ "updated": 1796035402.1981168,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/603234150.mp4",
+ "source_start": 1796014463.0,
+ "source_end": 1796014583.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603436213.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603436213.jpg",
+ "run_id": "46395941271",
+ "kind": "stream",
+ "channel": "main",
+ "sub_niche": null,
+ "platform_label": "Twitch",
+ "source_channel": null,
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436213_1.m4a",
+   "plan": [
+    {
+     "t": 16.9,
+     "sound": "boom"
+    },
+    {
+     "t": 22.5,
+     "sound": "boom"
+    },
+    {
+     "t": 27.54,
+     "sound": "boom"
+    },
+    {
+     "t": 35.04,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436213_2.m4a",
+   "plan": [
+    {
+     "t": 16.9,
+     "sound": "bonk"
+    },
+    {
+     "t": 22.5,
+     "sound": "bonk"
+    },
+    {
+     "t": 25.52,
+     "sound": "bonk"
+    },
+    {
+     "t": 27.54,
+     "sound": "bonk"
+    },
+    {
+     "t": 35.04,
+     "sound": "bonk"
+    },
+    {
+     "t": 38.98,
+     "sound": "oof"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436213_3.m4a",
+   "plan": [
+    {
+     "t": 16.55,
+     "sound": "gasp"
+    },
+    {
+     "t": 22.15,
+     "sound": "gasp"
+    },
+    {
+     "t": 27.19,
+     "sound": "gasp"
+    },
+    {
+     "t": 34.69,
+     "sound": "gasp"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436213_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 22.5,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436213_5.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 8.48,
+     "sound": "bonk"
+    },
+    {
+     "t": 16.9,
+     "sound": "boom"
+    },
+    {
+     "t": 22.5,
+     "sound": "bonk"
+    },
+    {
+     "t": 27.54,
+     "sound": "boom"
+    },
+    {
+     "t": 35.04,
+     "sound": "bonk"
+    },
+    {
+     "t": 37.96,
+     "sound": "bonk"
+    },
+    {
+     "t": 38.98,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "proven",
+  "techniques": [
+   "jumpcut_soft"
+  ],
+  "pieces": 5,
+  "removed_seconds": 19.12,
+  "punch_ins": 0,
+  "freezes": 0,
+  "focus": null
+ },
+ "ml_score": 0.6969,
+ "queue": null,
+ "mute_terms": [],
+ "halal_review": null,
+ "studio": null
+}

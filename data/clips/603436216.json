@@ -1,0 +1,221 @@
+{
+ "id": 603436216,
+ "parent_id": 603234130,
+ "streamer": "Lacy",
+ "platform": "twitch",
+ "session_id": "20261130043022",
+ "start_ts": 1796013158.0,
+ "end_ts": 1796013218.0,
+ "peak_ts": 1796013191.0,
+ "score": 14.226062674453296,
+ "audio_z": 0.7599720756212869,
+ "chat_z": 15.491026361488725,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 441.1,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "low_confidence": [],
+  "muted_fraction": 0.092,
+  "music_windows": 11,
+  "music_fraction": 0.091,
+  "muted_words": 0,
+  "elapsed_s": 479.4
+ },
+ "transcript": "The song crashed out. Yes, I remembered I have free will and That I'm in charge of my own destiny And if I want to make my Jason look like this I can and it's fine The mental breakdown haircut Yeah, it's because I hate chat and I hate you specifically whoever you are in the chat that's gonna take this personal Is this a Jason? Oh, I can do it together",
+ "mutes": [],
+ "traits": {
+  "streamer": "Lacy",
+  "platform": "twitch",
+  "score": 14.226,
+  "peak_type": "chat",
+  "hour_utc": 4,
+  "duration": 60.0,
+  "final_duration": 60.0,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 0,
+  "muted_fraction": 0.092,
+  "platform_label": "Twitch"
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0,
+  "punch_windows": [],
+  "punch_zoom": 1.28,
+  "focus": null
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1796036484.2214875,
+ "updated": 1796037021.3656895,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/603234130.mp4",
+ "source_start": 1796013128.0,
+ "source_end": 1796013248.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603436216.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603436216.jpg",
+ "run_id": "46395941271",
+ "kind": "stream",
+ "channel": "main",
+ "sub_niche": null,
+ "platform_label": "Twitch",
+ "source_channel": null,
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436216_1.m4a",
+   "plan": [
+    {
+     "t": 31.15,
+     "sound": "whoosh"
+    },
+    {
+     "t": 37.15,
+     "sound": "whoosh"
+    },
+    {
+     "t": 50.25,
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436216_2.m4a",
+   "plan": [
+    {
+     "t": 31.15,
+     "sound": "whoosh"
+    },
+    {
+     "t": 37.15,
+     "sound": "whoosh"
+    },
+    {
+     "t": 50.25,
+     "sound": "whoosh"
+    },
+    {
+     "t": 58.1,
+     "sound": "oof"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436216_3.m4a",
+   "plan": [
+    {
+     "t": 30.95,
+     "sound": "gasp"
+    },
+    {
+     "t": 36.95,
+     "sound": "gasp"
+    },
+    {
+     "t": 50.05,
+     "sound": "gasp"
+    },
+    {
+     "t": 58.1,
+     "sound": "applause"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436216_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 37.3,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436216_5.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 31.15,
+     "sound": "whoosh"
+    },
+    {
+     "t": 37.15,
+     "sound": "whoosh"
+    },
+    {
+     "t": 50.25,
+     "sound": "whoosh"
+    },
+    {
+     "t": 58.1,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "experiment",
+  "techniques": [
+   "punch_in",
+   "freeze"
+  ],
+  "pieces": 3,
+  "removed_seconds": 0.0,
+  "punch_ins": 3,
+  "freezes": 1,
+  "focus": null
+ },
+ "ml_score": 0.6976,
+ "queue": null,
+ "mute_terms": [],
+ "halal_review": null,
+ "studio": null
+}

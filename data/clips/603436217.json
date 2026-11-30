@@ -1,0 +1,233 @@
+{
+ "id": 603436217,
+ "parent_id": 603184793,
+ "streamer": "zackrawrr",
+ "platform": "twitch",
+ "session_id": "20261130030806",
+ "start_ts": 1796008730.0,
+ "end_ts": 1796008790.0,
+ "peak_ts": 1796008763.0,
+ "score": 11.132251764945819,
+ "audio_z": 0.7693212628364563,
+ "chat_z": 9.255975589885566,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 436.8,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "low_confidence": [],
+  "muted_fraction": 0.15,
+  "music_windows": 18,
+  "music_fraction": 0.149,
+  "muted_words": 0,
+  "elapsed_s": 477.7
+ },
+ "transcript": "of the game. You're also exploiting the code of the game. Wow, Chatters. Yeah. Wow, Chatters, you should go get food. I know I should. But you know, I just I get a good card up in it because I have opinions about it. You know what I mean? But we filled up the guild, which is what matters. I'm going to be back on tomorrow. We're going to do more GTA six. Hopefully I'll be a higher level and wow then. And we'll get back into it. Thank you guys all so much for watching. I appreciate it. And I will see you all tomorrow. All Bye boys. Peace! See ya!",
+ "mutes": [],
+ "traits": {
+  "streamer": "zackrawrr",
+  "platform": "twitch",
+  "score": 11.132,
+  "peak_type": "chat",
+  "hour_utc": 3,
+  "duration": 60.0,
+  "final_duration": 60.0,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 0,
+  "muted_fraction": 0.15,
+  "platform_label": "Twitch"
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0,
+  "punch_windows": [],
+  "punch_zoom": 1.28,
+  "focus": null
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1796037025.6940017,
+ "updated": 1796037556.0780098,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/603184793.mp4",
+ "source_start": 1796008700.0,
+ "source_end": 1796008820.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603436217.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603436217.jpg",
+ "run_id": "46395941271",
+ "kind": "stream",
+ "channel": "main",
+ "sub_niche": null,
+ "platform_label": "Twitch",
+ "source_channel": null,
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436217_1.m4a",
+   "plan": [
+    {
+     "t": 2.9,
+     "sound": "boom"
+    },
+    {
+     "t": 10.95,
+     "sound": "whoosh"
+    },
+    {
+     "t": 26.45,
+     "sound": "whoosh"
+    },
+    {
+     "t": 33.85,
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436217_2.m4a",
+   "plan": [
+    {
+     "t": 2.9,
+     "sound": "bonk"
+    },
+    {
+     "t": 10.95,
+     "sound": "whoosh"
+    },
+    {
+     "t": 26.45,
+     "sound": "whoosh"
+    },
+    {
+     "t": 33.85,
+     "sound": "whoosh"
+    },
+    {
+     "t": 58.1,
+     "sound": "oof"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436217_3.m4a",
+   "plan": [
+    {
+     "t": 2.55,
+     "sound": "gasp"
+    },
+    {
+     "t": 10.75,
+     "sound": "gasp"
+    },
+    {
+     "t": 26.25,
+     "sound": "gasp"
+    },
+    {
+     "t": 33.65,
+     "sound": "gasp"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436217_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 34.0,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436217_5.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 2.9,
+     "sound": "bonk"
+    },
+    {
+     "t": 10.95,
+     "sound": "whoosh"
+    },
+    {
+     "t": 26.45,
+     "sound": "whoosh"
+    },
+    {
+     "t": 33.85,
+     "sound": "whoosh"
+    },
+    {
+     "t": 58.1,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "experiment",
+  "techniques": [
+   "punch_in",
+   "freeze"
+  ],
+  "pieces": 3,
+  "removed_seconds": 0.0,
+  "punch_ins": 3,
+  "freezes": 1,
+  "focus": null
+ },
+ "ml_score": 0.6638,
+ "queue": null,
+ "mute_terms": [],
+ "halal_review": null,
+ "studio": null
+}

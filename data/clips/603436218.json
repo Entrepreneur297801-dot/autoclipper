@@ -1,0 +1,233 @@
+{
+ "id": 603436218,
+ "parent_id": 603302188,
+ "streamer": "CaseOh",
+ "platform": "twitch",
+ "session_id": "20261130062346",
+ "start_ts": 1796019881.0,
+ "end_ts": 1796019941.0,
+ "peak_ts": 1796019914.0,
+ "score": 4.008589013366391,
+ "audio_z": 0.8196016252040863,
+ "chat_z": 2.9155967232055873,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 439.4,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "low_confidence": [],
+  "muted_fraction": 0.108,
+  "music_windows": 13,
+  "music_fraction": 0.107,
+  "muted_words": 0,
+  "elapsed_s": 479.3
+ },
+ "transcript": "Chad, I don't know what's going on All I know is is that we need three keys To get up out of here. Can I go to sleep now? No, you cannot Thank you for asking though Okay, look here. There is a puzzle currently going on and I am too dumb for it But you know what? You can always change that by being a little bit less dumb for a small amount of time than returning to being dumb again So, let me try to get in the flow state, right? That's the stairwell. This is the room with the piece of paper. What?",
+ "mutes": [],
+ "traits": {
+  "streamer": "CaseOh",
+  "platform": "twitch",
+  "score": 4.009,
+  "peak_type": "chat",
+  "hour_utc": 6,
+  "duration": 60.0,
+  "final_duration": 60.0,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 0,
+  "muted_fraction": 0.108,
+  "platform_label": "Twitch"
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0,
+  "punch_windows": [],
+  "punch_zoom": 1.28,
+  "focus": null
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1796037560.0803068,
+ "updated": 1796038096.6368835,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/603302188.mp4",
+ "source_start": 1796019851.0,
+ "source_end": 1796019971.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603436218.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603436218.jpg",
+ "run_id": "46395941271",
+ "kind": "stream",
+ "channel": "main",
+ "sub_niche": null,
+ "platform_label": "Twitch",
+ "source_channel": null,
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436218_1.m4a",
+   "plan": [
+    {
+     "t": 26.55,
+     "sound": "whoosh"
+    },
+    {
+     "t": 29.45,
+     "sound": "whoosh"
+    },
+    {
+     "t": 55.25,
+     "sound": "whoosh"
+    },
+    {
+     "t": 59.8,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436218_2.m4a",
+   "plan": [
+    {
+     "t": 26.55,
+     "sound": "whoosh"
+    },
+    {
+     "t": 29.45,
+     "sound": "whoosh"
+    },
+    {
+     "t": 55.25,
+     "sound": "whoosh"
+    },
+    {
+     "t": 58.1,
+     "sound": "oof"
+    },
+    {
+     "t": 59.8,
+     "sound": "bonk"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436218_3.m4a",
+   "plan": [
+    {
+     "t": 26.35,
+     "sound": "gasp"
+    },
+    {
+     "t": 29.25,
+     "sound": "gasp"
+    },
+    {
+     "t": 55.05,
+     "sound": "gasp"
+    },
+    {
+     "t": 58.1,
+     "sound": "applause"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436218_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 55.4,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603436218_5.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 26.55,
+     "sound": "whoosh"
+    },
+    {
+     "t": 29.45,
+     "sound": "whoosh"
+    },
+    {
+     "t": 55.25,
+     "sound": "whoosh"
+    },
+    {
+     "t": 58.1,
+     "sound": "applause"
+    },
+    {
+     "t": 59.8,
+     "sound": "bonk"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "experiment",
+  "techniques": [
+   "punch_in",
+   "freeze"
+  ],
+  "pieces": 3,
+  "removed_seconds": 0.0,
+  "punch_ins": 3,
+  "freezes": 1,
+  "focus": null
+ },
+ "ml_score": 0.7868,
+ "queue": null,
+ "mute_terms": [],
+ "halal_review": null,
+ "studio": null
+}
