@@ -1,0 +1,76 @@
+{
+ "id": 603302189,
+ "parent_id": null,
+ "streamer": "CaseOh",
+ "platform": "twitch",
+ "session_id": "20261130062346",
+ "start_ts": 1796020118.0,
+ "end_ts": 1796020178.0,
+ "peak_ts": 1796020151.0,
+ "score": 5.0728743487423245,
+ "audio_z": 0.5610148906707764,
+ "chat_z": 4.055992777217612,
+ "peak_type": "chat",
+ "status": "rejected",
+ "reject_reason": "visual:gambling",
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 9,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 325.0,
+   "hits": {
+    "gambling": [
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0
+    ]
+   }
+  },
+  "flagged_at_seconds": [
+   0.0,
+   1.0,
+   2.0,
+   3.0,
+   4.0,
+   5.0,
+   6.0,
+   7.0,
+   8.0
+  ]
+ },
+ "transcript": null,
+ "mutes": null,
+ "traits": {
+  "streamer": "CaseOh",
+  "platform": "twitch",
+  "score": 5.073,
+  "peak_type": "chat",
+  "hour_utc": 6,
+  "duration": 60.0
+ },
+ "render_spec": null,
+ "language": null,
+ "retries": 0,
+ "created": 1796020433.5151463,
+ "updated": 1796020929.6676638,
+ "posted": 0,
+ "source_url": null,
+ "source_start": null,
+ "source_end": null,
+ "final_url": null,
+ "thumb_url": null,
+ "run_id": "46365752190"
+}
