@@ -1,5 +1,5 @@
 {
- "generated": 1796039630.0593638,
+ "generated": 1796039632.7286391,
  "mode": "manual",
  "poster_enabled": false,
  "items": [
@@ -14,7 +14,7 @@
    "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603435791.jpg",
    "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603435791.mp4",
    "ml_score": 0.5962,
-   "rank": 1,
+   "rank": 0,
    "pin": null,
    "auto": false,
    "queued_at": 1796034501.183,
