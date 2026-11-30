@@ -1,5 +1,5 @@
 {
- "generated": 1796035573.1409743,
+ "generated": 1796035692.6090903,
  "counts": {
   "approved": 33,
   "rejected": 18
@@ -173,7 +173,7 @@
    "highlight_chunks": 31,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 8,
+   "sessions_live": 9,
    "weight": 1.0,
    "hit_rate": 9.1
   },
@@ -191,11 +191,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 54,
+   "chunks": 63,
    "highlight_chunks": 7,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 6,
+   "sessions_live": 7,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -217,7 +217,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 6,
+   "sessions_live": 7,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -324,18 +324,28 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "daily-20261130",
-  "started": 1796033129.711818,
-  "ended": 1796033131.371429,
-  "live": null,
-  "recorded": null,
-  "clips": null,
-  "errors": null,
+  "run_id": "46385257722",
+  "started": 1796033236.254207,
+  "ended": 1796035691.967342,
+  "live": [
+   "Lacy",
+   "NickEh30",
+   "sodapoppin"
+  ],
+  "recorded": [
+   "NickEh30"
+  ],
+  "clips": [],
+  "errors": [
+   "recorder for sodapoppin keeps failing; pausing 30 min",
+   "recorder for Lacy keeps failing; pausing 30 min"
+  ],
   "tool_versions": {
    "yt-dlp": "2026.11.23",
-   "streamlink": "streamlink 8.6.3"
+   "streamlink": "streamlink 8.6.3",
+   "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
   },
-  "kind": "daily"
+  "kind": "session"
  },
  "runs": [
   {
@@ -586,14 +596,29 @@
    "live": null,
    "recorded": null,
    "clips": null
+  },
+  {
+   "run_id": "46385257722",
+   "started": 1796033236.254207,
+   "ended": 1796035691.967342,
+   "kind": "session",
+   "live": [
+    "Lacy",
+    "NickEh30",
+    "sodapoppin"
+   ],
+   "recorded": [
+    "NickEh30"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "pending": 25,
-   "reedit": 2,
    "rejected": 2,
-   "accepted": 2
+   "accepted": 2,
+   "reedit": 2
   },
   "by_streamer": [
    {
@@ -976,14 +1001,14 @@
     "by_gate": 14
    },
    {
-    "reason": "swipe_left",
-    "n": 2,
-    "by_you": 2
-   },
-   {
     "reason": "audio:mostly_muted",
     "n": 2,
     "by_gate": 2
+   },
+   {
+    "reason": "swipe_left",
+    "n": 2,
+    "by_you": 2
    },
    {
     "reason": "visual:gambling",
