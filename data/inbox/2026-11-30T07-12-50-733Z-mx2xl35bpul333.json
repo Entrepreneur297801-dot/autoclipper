@@ -1,0 +1,13 @@
+{
+ "events": [
+  {
+   "id": "mx2xkwyy80dnm5",
+   "ts": 1796022762.73,
+   "action": "accept",
+   "clip_id": 603302188,
+   "variant": 1,
+   "tags": []
+  }
+ ],
+ "client": "dashboard-p2"
+}
