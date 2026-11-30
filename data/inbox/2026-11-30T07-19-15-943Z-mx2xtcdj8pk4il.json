@@ -1,0 +1,13 @@
+{
+ "events": [
+  {
+   "id": "mx2xt679iynin8",
+   "ts": 1796023147.941,
+   "action": "reedit",
+   "clip_id": 603234130,
+   "tags": [],
+   "prompt": ""
+  }
+ ],
+ "client": "dashboard-p2"
+}
