@@ -1,5 +1,5 @@
 {
- "generated": 1796022471.5274339,
+ "generated": 1796032834.241295,
  "counts": {
   "approved": 28,
   "rejected": 18
@@ -138,11 +138,11 @@
    "enabled": true,
    "chunks": 54,
    "highlight_chunks": 40,
-   "approved": 4,
+   "approved": 5,
    "rejected": 2,
    "sessions_live": 7,
    "weight": 1.0,
-   "hit_rate": 7.4
+   "hit_rate": 9.3
   },
   {
    "name": "joebartolozzi",
@@ -171,11 +171,11 @@
    "enabled": true,
    "chunks": 55,
    "highlight_chunks": 31,
-   "approved": 6,
+   "approved": 5,
    "rejected": 2,
    "sessions_live": 8,
    "weight": 1.0,
-   "hit_rate": 10.9
+   "hit_rate": 9.1
   },
   {
    "name": "Marlon",
@@ -606,5 +606,327 @@
     603302194
    ]
   }
- ]
+ ],
+ "internal": {
+  "triage": {
+   "accepted": 4,
+   "pending": 16,
+   "rejected": 3,
+   "reedit": 3
+  },
+  "by_streamer": [
+   {
+    "streamer": "CaseOh",
+    "clips": 6,
+    "approved": 3,
+    "rejected": 3,
+    "quarantined": 0,
+    "accepted": 1,
+    "swiped_left": 1,
+    "posted": 0,
+    "score": 0.7,
+    "accept_rate": 33.3,
+    "approve_rate": 50.0
+   },
+   {
+    "streamer": "hasanabi",
+    "clips": 3,
+    "approved": 2,
+    "rejected": 1,
+    "quarantined": 0,
+    "accepted": 1,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.6,
+    "accept_rate": 50.0,
+    "approve_rate": 66.7
+   },
+   {
+    "streamer": "HutchMF",
+    "clips": 7,
+    "approved": 5,
+    "rejected": 2,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.6,
+    "accept_rate": 0.0,
+    "approve_rate": 71.4
+   },
+   {
+    "streamer": "JasonTheWeen",
+    "clips": 7,
+    "approved": 5,
+    "rejected": 2,
+    "quarantined": 0,
+    "accepted": 2,
+    "swiped_left": 1,
+    "posted": 0,
+    "score": 0.6,
+    "accept_rate": 40.0,
+    "approve_rate": 71.4
+   },
+   {
+    "streamer": "Lacy",
+    "clips": 7,
+    "approved": 5,
+    "rejected": 2,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 1,
+    "posted": 0,
+    "score": 0.5,
+    "accept_rate": 0.0,
+    "approve_rate": 71.4
+   },
+   {
+    "streamer": "NickEh30",
+    "clips": 1,
+    "approved": 0,
+    "rejected": 1,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": null,
+    "accept_rate": null,
+    "approve_rate": 0.0
+   },
+   {
+    "streamer": "ohnePixel",
+    "clips": 5,
+    "approved": 1,
+    "rejected": 4,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.5,
+    "accept_rate": 0.0,
+    "approve_rate": 20.0
+   },
+   {
+    "streamer": "StableRonaldo",
+    "clips": 3,
+    "approved": 1,
+    "rejected": 2,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.6,
+    "accept_rate": 0.0,
+    "approve_rate": 33.3
+   },
+   {
+    "streamer": "zackrawrr",
+    "clips": 5,
+    "approved": 4,
+    "rejected": 1,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.5,
+    "accept_rate": 0.0,
+    "approve_rate": 80.0
+   }
+  ],
+  "by_source_platform": [
+   {
+    "source_platform": "Twitch",
+    "clips": 44,
+    "approved": 26,
+    "rejected": 18,
+    "quarantined": 0,
+    "accepted": 4,
+    "swiped_left": 3,
+    "posted": 0,
+    "score": 0.6,
+    "accept_rate": 15.4,
+    "approve_rate": 59.1
+   }
+  ],
+  "by_sub_niche": [
+   {
+    "sub_niche": "stream_clips",
+    "clips": 44,
+    "approved": 26,
+    "rejected": 18,
+    "quarantined": 0,
+    "accepted": 4,
+    "swiped_left": 3,
+    "posted": 0,
+    "score": 0.6,
+    "accept_rate": 15.4,
+    "approve_rate": 59.1
+   }
+  ],
+  "by_hour_utc": [
+   {
+    "hour": 0,
+    "clips": 4,
+    "approved": 2,
+    "rejected": 2,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.5,
+    "accept_rate": 0.0,
+    "approve_rate": 50.0
+   },
+   {
+    "hour": 1,
+    "clips": 5,
+    "approved": 3,
+    "rejected": 2,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.6,
+    "accept_rate": 0.0,
+    "approve_rate": 60.0
+   },
+   {
+    "hour": 3,
+    "clips": 4,
+    "approved": 3,
+    "rejected": 1,
+    "quarantined": 0,
+    "accepted": 1,
+    "swiped_left": 1,
+    "posted": 0,
+    "score": 0.6,
+    "accept_rate": 33.3,
+    "approve_rate": 75.0
+   },
+   {
+    "hour": 4,
+    "clips": 5,
+    "approved": 4,
+    "rejected": 1,
+    "quarantined": 0,
+    "accepted": 2,
+    "swiped_left": 1,
+    "posted": 0,
+    "score": 0.6,
+    "accept_rate": 50.0,
+    "approve_rate": 80.0
+   },
+   {
+    "hour": 6,
+    "clips": 6,
+    "approved": 3,
+    "rejected": 3,
+    "quarantined": 0,
+    "accepted": 1,
+    "swiped_left": 1,
+    "posted": 0,
+    "score": 0.7,
+    "accept_rate": 33.3,
+    "approve_rate": 50.0
+   },
+   {
+    "hour": 21,
+    "clips": 8,
+    "approved": 2,
+    "rejected": 6,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.6,
+    "accept_rate": 0.0,
+    "approve_rate": 25.0
+   },
+   {
+    "hour": 22,
+    "clips": 6,
+    "approved": 5,
+    "rejected": 1,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.6,
+    "accept_rate": 0.0,
+    "approve_rate": 83.3
+   },
+   {
+    "hour": 23,
+    "clips": 6,
+    "approved": 4,
+    "rejected": 2,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.5,
+    "accept_rate": 0.0,
+    "approve_rate": 66.7
+   }
+  ],
+  "by_kind": [
+   {
+    "kind": "stream",
+    "clips": 44,
+    "approved": 26,
+    "rejected": 18,
+    "quarantined": 0,
+    "accepted": 4,
+    "swiped_left": 3,
+    "posted": 0,
+    "score": 0.6,
+    "accept_rate": 15.4,
+    "approve_rate": 59.1
+   }
+  ],
+  "by_rejection_reason": [
+   {
+    "reason": "visual:awrah_immodesty",
+    "n": 14,
+    "by_gate": 14
+   },
+   {
+    "reason": "swipe_left",
+    "n": 3,
+    "by_you": 3
+   },
+   {
+    "reason": "audio:mostly_muted",
+    "n": 2,
+    "by_gate": 2
+   },
+   {
+    "reason": "visual:gambling",
+    "n": 1,
+    "by_gate": 1
+   },
+   {
+    "reason": "visual:alcohol_intoxicants",
+    "n": 1,
+    "by_gate": 1
+   }
+  ]
+ },
+ "live": {
+  "totals": {
+   "videos": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "avg_retention": null
+  },
+  "by_posting_platform": [],
+  "by_streamer": [],
+  "by_source_platform": [],
+  "by_sub_niche": [],
+  "by_hour_utc": [],
+  "by_weekday": [],
+  "top_videos": []
+ }
 }

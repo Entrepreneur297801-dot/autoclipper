@@ -75,5 +75,42 @@
  "source_end": 1796020288.0,
  "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603302190.mp4",
  "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603302190.jpg",
- "run_id": "46365752190"
+ "run_id": "46365752190",
+ "kind": "stream",
+ "channel": "main",
+ "sub_niche": null,
+ "platform_label": "Twitch",
+ "source_channel": null,
+ "triage": "accepted",
+ "triage_ts": 1796032227.079,
+ "triage_reason": null,
+ "triage_source": "you",
+ "tags": [
+  "#DryEdit"
+ ],
+ "sound_variant": 1,
+ "sfx_variants": null,
+ "edit_style": null,
+ "ml_score": 0.6707,
+ "queue": {
+  "queued_at": 1796023050.375,
+  "targets": {
+   "youtube": {
+    "status": "pending",
+    "tries": 0
+   },
+   "tiktok": {
+    "status": "pending",
+    "tries": 0
+   },
+   "instagram": {
+    "status": "pending",
+    "tries": 0
+   }
+  },
+  "auto": false
+ },
+ "mute_terms": null,
+ "halal_review": null,
+ "studio": null
 }
