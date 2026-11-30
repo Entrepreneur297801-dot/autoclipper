@@ -106,7 +106,9 @@
     "tries": 0
    }
   },
-  "auto": false
+  "auto": false,
+  "rank": 2,
+  "value": 0.4971
  },
  "mute_terms": null,
  "halal_review": null,

@@ -117,7 +117,9 @@
     "tries": 0
    }
   },
-  "auto": false
+  "auto": false,
+  "rank": 12,
+  "value": 0.3982
  },
  "mute_terms": null,
  "halal_review": null,

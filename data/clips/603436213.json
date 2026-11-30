@@ -254,7 +254,9 @@
     "tries": 0
    }
   },
-  "auto": false
+  "auto": false,
+  "rank": 1,
+  "value": 0.5029
  },
  "mute_terms": [],
  "halal_review": null,
