@@ -1,5 +1,27 @@
 [
  {
+  "ts": 1795998944.848159,
+  "prompt": "(re-cut results)",
+  "message": "[{\"clip_id\": 602996346, \"new_clip_id\": 603088974, \"status\": \"approved\"}]",
+  "engine": "recut",
+  "run_id": "46327962722"
+ },
+ {
+  "ts": 1795998430.3847492,
+  "prompt": "{\"message\":\"re-cut from dashboard\",\"rerender\":[{\"clip_id\":602996346,\"end_offset\":20}]}",
+  "message": "re-cut from dashboard",
+  "engine": "json",
+  "rules_patch": {},
+  "rerender": [
+   {
+    "clip_id": 602996346,
+    "end_offset": 20.0
+   }
+  ],
+  "ignored": [],
+  "run_id": "46327962722"
+ },
+ {
   "ts": 1795998356.0532386,
   "prompt": "(re-cut results)",
   "message": "[{\"clip_id\": 602996346, \"new_clip_id\": 603083390, \"status\": \"approved\"}]",

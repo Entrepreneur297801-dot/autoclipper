@@ -1,0 +1,85 @@
+{
+ "id": 603088974,
+ "parent_id": 602996346,
+ "streamer": "HutchMF",
+ "platform": "twitch",
+ "session_id": "20261129215358",
+ "start_ts": 1795990397.0,
+ "end_ts": 1795990439.0,
+ "peak_ts": 1795990419.0,
+ "score": 9.049490991609495,
+ "audio_z": 0.6089907189210256,
+ "chat_z": 7.536864554946071,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 362.4,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "muted_fraction": 0.031,
+  "music_windows": 1,
+  "music_fraction": 0.012,
+  "muted_words": 1,
+  "elapsed_s": 407.4
+ },
+ "transcript": "Like, Leys, me, Leys, Staple Renato, Vinny Hacker, Lydia, even Kaide, maybe not Kaide, can hang with sad radiance. You know what I mean? Stop random kidding Kaide, bro. Like, that's mean as ***** She's good. It's you, no, it's, bro. Should I call Soki? I'm alive bro. So he said he can make it",
+ "mutes": [
+  {
+   "s": 22.23,
+   "e": 23.03,
+   "text": "***"
+  }
+ ],
+ "traits": {
+  "streamer": "HutchMF",
+  "platform": "twitch",
+  "score": 9.049,
+  "peak_type": "chat",
+  "hour_utc": 22,
+  "duration": 40.0,
+  "final_duration": 42.0,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 1,
+  "muted_fraction": 0.031
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1795998498.5817375,
+ "updated": 1795998943.5326335,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/602996346.mp4",
+ "source_start": 1795990367.0,
+ "source_end": 1795990439.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603088974.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603088974.jpg",
+ "run_id": "46327962722"
+}
