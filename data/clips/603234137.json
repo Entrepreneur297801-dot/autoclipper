@@ -1,0 +1,85 @@
+{
+ "id": 603234137,
+ "parent_id": null,
+ "streamer": "JasonTheWeen",
+ "platform": "twitch",
+ "session_id": "20261130043022",
+ "start_ts": 1796013622.0,
+ "end_ts": 1796013682.0,
+ "peak_ts": 1796013655.0,
+ "score": 6.867509924370002,
+ "audio_z": 1.5972947279612222,
+ "chat_z": 4.846416680818677,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 494.1,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "muted_fraction": 0.01,
+  "music_windows": 0,
+  "music_fraction": 0.0,
+  "muted_words": 1,
+  "elapsed_s": 543.7
+ },
+ "transcript": "Every time I'm on a constant team. I'm like, bro, maybe the chemistry. I'm not gonna lie to bro Yo, if I was in Jason's position, this is my turnie and and and Jason was late I Promise you gang were to roll. I would have been like yo this whole turnie got a restarting prod pick me gang And I would have blamed it on Jason. I'm dead as I would have been like Jason so late We got to restart the whole **** to retry everything We're really the only team with two radians like I didn't I didn't really watch the players bro. I mean, Tim had Tim it was radiant Shira's radiant. Honestly, I thought this team was going to take it all the way. I thought it was going to be the best team when they drafted. Oh, yeah, they do have two radiance. Two radiance and Vinny Hager's a model three in discuss. So he's unranked. They all unrank right now. I mean, but it doesn't matter though. Like, like if you're good at the game one one time, you don't like just you got it somewhere in you. Yeah",
+ "mutes": [
+  {
+   "s": 23.76,
+   "e": 24.36,
+   "text": "***"
+  }
+ ],
+ "traits": {
+  "streamer": "JasonTheWeen",
+  "platform": "twitch",
+  "score": 6.868,
+  "peak_type": "chat",
+  "hour_utc": 4,
+  "duration": 60.0,
+  "final_duration": 60.0,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 1,
+  "muted_fraction": 0.01
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1796013928.6103287,
+ "updated": 1796015102.6817265,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/603234137.mp4",
+ "source_start": 1796013592.0,
+ "source_end": 1796013712.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603234137.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603234137.jpg",
+ "run_id": "46353449860"
+}

@@ -1,0 +1,236 @@
+{
+ "run_id": "46353449860",
+ "kind": "session",
+ "started": 1796013012.642602,
+ "ended": 1796016313.3737378,
+ "live": [
+  "CaseOh",
+  "JasonTheWeen",
+  "Lacy",
+  "NickEh30",
+  "hasanabi",
+  "sodapoppin"
+ ],
+ "recorded": [
+  "CaseOh",
+  "JasonTheWeen",
+  "Lacy",
+  "NickEh30",
+  "hasanabi"
+ ],
+ "clips": [
+  603234129,
+  603234130,
+  603234137,
+  603234150,
+  603234127
+ ],
+ "skipped_candidates": 22,
+ "streamers": {
+  "Alanzoka": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "AuronPlay": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "ohnePixel": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Squeezie": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "KaiCenat": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "IShowSpeed": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "StableRonaldo": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Agent00": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Zerkaa": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Syndicate": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CohhCarnage": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "HutchMF": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "TheBurntPeanut": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "xQc": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "joebartolozzi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Tfue": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "emiru": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Cinna": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "JasonTheWeen": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🏆BIGGEST VAL CREATOR TOURNAMENT🏆HUGE MASSIVE PRIZE POOL🏆GAME DAY🏆TIME TO WIN🏆BACK TO MY ROOTS🏆",
+   "viewers": 17824,
+   "error": null,
+   "chunks": 7,
+   "highlight_chunks": 6,
+   "recorded": true
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🎄 NOT ENDING STREAM UNTIL I GET A RANKED FORTNITE WIN 🎁 FUTURE FNCS CHOMP 🎅 TRIOS SEASON SOON ❄️ KEKW ⛄ !CLIPPING",
+   "viewers": 12624,
+   "error": null,
+   "chunks": 9,
+   "highlight_chunks": 5,
+   "recorded": true
+  },
+  "CaseOh": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🟨SPOOKY TIME🟨",
+   "viewers": 67100,
+   "error": null,
+   "chunks": 9,
+   "highlight_chunks": 3,
+   "recorded": true
+  },
+  "NickEh30": {
+   "live": true,
+   "platform": "kick",
+   "title": "Official NickEh30 Fortnite Stream (24/7)",
+   "viewers": 0,
+   "error": null,
+   "chunks": 9,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "QUAKING IN LA🚉SUNDAY FUNDAY🚉GTA6 VICE CITY CH4🚉HOLIDAY HASSY🚉EARTHQUAKE🚉🗽CHIRLA AND NILC🗽 !donate",
+   "viewers": 15353,
+   "error": null,
+   "chunks": 9,
+   "highlight_chunks": 5,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "youtube",
+   "title": "WoW Forever getting Pre-BiS, farming - Sodapoppin Live",
+   "viewers": 0,
+   "error": null
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": [
+  "recorder for sodapoppin keeps failing; pausing 30 min"
+ ]
+}

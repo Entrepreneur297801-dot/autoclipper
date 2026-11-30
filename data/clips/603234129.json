@@ -1,0 +1,76 @@
+{
+ "id": 603234129,
+ "parent_id": null,
+ "streamer": "Lacy",
+ "platform": "twitch",
+ "session_id": "20261130043022",
+ "start_ts": 1796013077.0,
+ "end_ts": 1796013137.0,
+ "peak_ts": 1796013110.0,
+ "score": 14.441742982893137,
+ "audio_z": 1.589815596739451,
+ "chat_z": 11.552452948913581,
+ "peak_type": "chat",
+ "status": "rejected",
+ "reject_reason": "visual:awrah_immodesty",
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 9,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 519.1,
+   "hits": {
+    "awrah_immodesty": [
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0
+    ]
+   }
+  },
+  "flagged_at_seconds": [
+   0.0,
+   1.0,
+   2.0,
+   3.0,
+   4.0,
+   5.0,
+   6.0,
+   7.0,
+   8.0
+  ]
+ },
+ "transcript": null,
+ "mutes": null,
+ "traits": {
+  "streamer": "Lacy",
+  "platform": "twitch",
+  "score": 14.442,
+  "peak_type": "chat",
+  "hour_utc": 4,
+  "duration": 60.0
+ },
+ "render_spec": null,
+ "language": null,
+ "retries": 0,
+ "created": 1796013333.7287424,
+ "updated": 1796013879.8549573,
+ "posted": 0,
+ "source_url": null,
+ "source_start": null,
+ "source_end": null,
+ "final_url": null,
+ "thumb_url": null,
+ "run_id": "46353449860"
+}

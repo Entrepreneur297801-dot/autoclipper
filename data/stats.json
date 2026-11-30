@@ -1,13 +1,13 @@
 {
- "generated": 1796011507.4080806,
+ "generated": 1796016468.8269327,
  "counts": {
-  "approved": 21,
-  "rejected": 14
+  "approved": 25,
+  "rejected": 15
  },
  "rejections": [
   {
    "reason": "visual:awrah_immodesty",
-   "n": 11
+   "n": 12
   },
   {
    "reason": "audio:mostly_muted",
@@ -55,11 +55,11 @@
   {
    "name": "CaseOh",
    "enabled": true,
-   "chunks": 9,
-   "highlight_chunks": 2,
+   "chunks": 18,
+   "highlight_chunks": 5,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 1,
+   "sessions_live": 2,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -99,13 +99,13 @@
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 24,
-   "highlight_chunks": 16,
-   "approved": 1,
+   "chunks": 33,
+   "highlight_chunks": 21,
+   "approved": 2,
    "rejected": 1,
-   "sessions_live": 4,
+   "sessions_live": 5,
    "weight": 1.0,
-   "hit_rate": 4.2
+   "hit_rate": 6.1
   },
   {
    "name": "HutchMF",
@@ -132,13 +132,13 @@
   {
    "name": "JasonTheWeen",
    "enabled": true,
-   "chunks": 47,
-   "highlight_chunks": 34,
-   "approved": 3,
+   "chunks": 54,
+   "highlight_chunks": 40,
+   "approved": 4,
    "rejected": 2,
-   "sessions_live": 6,
+   "sessions_live": 7,
    "weight": 1.0,
-   "hit_rate": 6.4
+   "hit_rate": 7.4
   },
   {
    "name": "joebartolozzi",
@@ -165,13 +165,13 @@
   {
    "name": "Lacy",
    "enabled": true,
-   "chunks": 46,
-   "highlight_chunks": 26,
-   "approved": 4,
-   "rejected": 1,
-   "sessions_live": 6,
+   "chunks": 55,
+   "highlight_chunks": 31,
+   "approved": 6,
+   "rejected": 2,
+   "sessions_live": 7,
    "weight": 1.0,
-   "hit_rate": 8.7
+   "hit_rate": 10.9
   },
   {
    "name": "Marlon",
@@ -187,11 +187,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 36,
+   "chunks": 45,
    "highlight_chunks": 7,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 4,
+   "sessions_live": 5,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -213,7 +213,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 4,
+   "sessions_live": 5,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -314,42 +314,40 @@
   },
   {
    "day": "2026-11-30",
-   "approved": 10,
-   "rejected": 5
+   "approved": 14,
+   "rejected": 6
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "46344897600",
-  "started": 1796008077.990225,
-  "ended": 1796011378.9510078,
+  "run_id": "46353449860",
+  "started": 1796013012.642602,
+  "ended": 1796016313.3737378,
   "live": [
    "CaseOh",
    "JasonTheWeen",
    "Lacy",
    "NickEh30",
-   "StableRonaldo",
-   "emiru",
    "hasanabi",
-   "sodapoppin",
-   "zackrawrr"
+   "sodapoppin"
   ],
   "recorded": [
    "CaseOh",
    "JasonTheWeen",
    "Lacy",
    "NickEh30",
-   "StableRonaldo",
-   "hasanabi",
-   "zackrawrr"
+   "hasanabi"
   ],
   "clips": [
-   603184783,
-   603184782,
-   603184793,
-   603184798
+   603234129,
+   603234130,
+   603234137,
+   603234150,
+   603234127
   ],
-  "errors": [],
+  "errors": [
+   "recorder for sodapoppin keeps failing; pausing 30 min"
+  ],
   "tool_versions": {
    "yt-dlp": "2026.11.23",
    "streamlink": "streamlink 8.6.3",
@@ -544,6 +542,34 @@
     603184782,
     603184793,
     603184798
+   ]
+  },
+  {
+   "run_id": "46353449860",
+   "started": 1796013012.642602,
+   "ended": 1796016313.3737378,
+   "kind": "session",
+   "live": [
+    "CaseOh",
+    "JasonTheWeen",
+    "Lacy",
+    "NickEh30",
+    "hasanabi",
+    "sodapoppin"
+   ],
+   "recorded": [
+    "CaseOh",
+    "JasonTheWeen",
+    "Lacy",
+    "NickEh30",
+    "hasanabi"
+   ],
+   "clips": [
+    603234129,
+    603234130,
+    603234137,
+    603234150,
+    603234127
    ]
   }
  ]
