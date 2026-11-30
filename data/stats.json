@@ -1,7 +1,7 @@
 {
- "generated": 1796033132.091694,
+ "generated": 1796033959.1003141,
  "counts": {
-  "approved": 28,
+  "approved": 30,
   "rejected": 18
  },
  "rejections": [
@@ -318,7 +318,7 @@
   },
   {
    "day": "2026-11-30",
-   "approved": 17,
+   "approved": 19,
    "rejected": 9
   }
  ],
@@ -590,7 +590,7 @@
  ],
  "internal": {
   "triage": {
-   "pending": 22,
+   "pending": 24,
    "rejected": 2,
    "reedit": 2
   },
@@ -715,6 +715,19 @@
   ],
   "by_source_platform": [
    {
+    "source_platform": "AI Studio",
+    "clips": 2,
+    "approved": 2,
+    "rejected": 0,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.5,
+    "accept_rate": 0.0,
+    "approve_rate": 100.0
+   },
+   {
     "source_platform": "Twitch",
     "clips": 44,
     "approved": 26,
@@ -729,6 +742,32 @@
    }
   ],
   "by_sub_niche": [
+   {
+    "sub_niche": "fast-food-shift-wrong",
+    "clips": 1,
+    "approved": 1,
+    "rejected": 0,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.5,
+    "accept_rate": 0.0,
+    "approve_rate": 100.0
+   },
+   {
+    "sub_niche": "mm2-detective-fail",
+    "clips": 1,
+    "approved": 1,
+    "rejected": 0,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.5,
+    "accept_rate": 0.0,
+    "approve_rate": 100.0
+   },
    {
     "sub_niche": "stream_clips",
     "clips": 44,
@@ -810,6 +849,19 @@
     "approve_rate": 50.0
    },
    {
+    "hour": 10,
+    "clips": 2,
+    "approved": 2,
+    "rejected": 0,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.5,
+    "accept_rate": 0.0,
+    "approve_rate": 100.0
+   },
+   {
     "hour": 21,
     "clips": 8,
     "approved": 2,
@@ -862,6 +914,19 @@
     "score": 0.7,
     "accept_rate": 0.0,
     "approve_rate": 59.1
+   },
+   {
+    "kind": "studio",
+    "clips": 2,
+    "approved": 2,
+    "rejected": 0,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.5,
+    "accept_rate": 0.0,
+    "approve_rate": 100.0
    }
   ],
   "by_rejection_reason": [
