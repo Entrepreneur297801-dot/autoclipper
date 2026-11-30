@@ -1,5 +1,5 @@
 {
- "ts": 1796039632.3325486,
+ "ts": 1796043566.0066485,
  "poster_enabled": false,
  "autopilot_queued": [],
  "queue": [
@@ -9,10 +9,10 @@
   {
    "channel": "main",
    "platform": "youtube",
-   "due": false,
+   "due": true,
    "posted_today": 0,
    "remaining_today": 4,
-   "next_slot": 1796040000.0,
+   "next_slot": 1796058000.0,
    "slots": [
     "12:00",
     "17:00",
@@ -23,10 +23,10 @@
   {
    "channel": "main",
    "platform": "tiktok",
-   "due": false,
+   "due": true,
    "posted_today": 0,
    "remaining_today": 4,
-   "next_slot": 1796040000.0,
+   "next_slot": 1796058000.0,
    "slots": [
     "12:00",
     "17:00",
@@ -37,10 +37,10 @@
   {
    "channel": "main",
    "platform": "instagram",
-   "due": false,
+   "due": true,
    "posted_today": 0,
    "remaining_today": 4,
-   "next_slot": 1796040000.0,
+   "next_slot": 1796058000.0,
    "slots": [
     "12:00",
     "17:00",
@@ -51,10 +51,10 @@
   {
    "channel": "roblox-stories",
    "platform": "youtube",
-   "due": false,
+   "due": true,
    "posted_today": 0,
    "remaining_today": 4,
-   "next_slot": 1796040000.0,
+   "next_slot": 1796058000.0,
    "slots": [
     "12:00",
     "17:00",
@@ -65,10 +65,10 @@
   {
    "channel": "roblox-stories",
    "platform": "tiktok",
-   "due": false,
+   "due": true,
    "posted_today": 0,
    "remaining_today": 4,
-   "next_slot": 1796040000.0,
+   "next_slot": 1796058000.0,
    "slots": [
     "12:00",
     "17:00",
@@ -79,10 +79,10 @@
   {
    "channel": "roblox-stories",
    "platform": "instagram",
-   "due": false,
+   "due": true,
    "posted_today": 0,
    "remaining_today": 4,
-   "next_slot": 1796040000.0,
+   "next_slot": 1796058000.0,
    "slots": [
     "12:00",
     "17:00",
