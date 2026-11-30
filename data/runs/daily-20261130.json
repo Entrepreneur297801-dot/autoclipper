@@ -1,8 +1,8 @@
 {
  "run_id": "daily-20261130",
  "kind": "daily",
- "started": 1796017408.0979795,
- "ended": 1796017408.6576233,
+ "started": 1796033129.711818,
+ "ended": 1796033131.371429,
  "summary": {
   "stats": {
    "youtube": {
@@ -20,7 +20,9 @@
   },
   "sources_deleted": 0,
   "clips_expired": 0,
-  "deleted_clip_files": 0
+  "deleted_clip_files": 0,
+  "ml_social_updates": 0,
+  "state_backup_files": 9
  },
  "tool_versions": {
   "yt-dlp": "2026.11.23",
