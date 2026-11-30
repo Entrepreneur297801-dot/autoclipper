@@ -1,0 +1,29 @@
+{
+ "run_id": "daily-20261130",
+ "kind": "daily",
+ "started": 1796017408.0979795,
+ "ended": 1796017408.6576233,
+ "summary": {
+  "stats": {
+   "youtube": {
+    "synced": 0,
+    "note": "YouTube: no API key or OAuth configured"
+   },
+   "tiktok": {
+    "synced": 0,
+    "note": "TikTok: no access token configured"
+   },
+   "instagram": {
+    "synced": 0,
+    "note": "Instagram: no access token configured"
+   }
+  },
+  "sources_deleted": 0,
+  "clips_expired": 0,
+  "deleted_clip_files": 0
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3"
+ }
+}

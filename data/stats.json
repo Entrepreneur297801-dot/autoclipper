@@ -1,5 +1,5 @@
 {
- "generated": 1796016468.8269327,
+ "generated": 1796017408.9098473,
  "counts": {
   "approved": 25,
   "rejected": 15
@@ -320,40 +320,18 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "46353449860",
-  "started": 1796013012.642602,
-  "ended": 1796016313.3737378,
-  "live": [
-   "CaseOh",
-   "JasonTheWeen",
-   "Lacy",
-   "NickEh30",
-   "hasanabi",
-   "sodapoppin"
-  ],
-  "recorded": [
-   "CaseOh",
-   "JasonTheWeen",
-   "Lacy",
-   "NickEh30",
-   "hasanabi"
-  ],
-  "clips": [
-   603234129,
-   603234130,
-   603234137,
-   603234150,
-   603234127
-  ],
-  "errors": [
-   "recorder for sodapoppin keeps failing; pausing 30 min"
-  ],
+  "run_id": "daily-20261130",
+  "started": 1796017408.0979795,
+  "ended": 1796017408.6576233,
+  "live": null,
+  "recorded": null,
+  "clips": null,
+  "errors": null,
   "tool_versions": {
    "yt-dlp": "2026.11.23",
-   "streamlink": "streamlink 8.6.3",
-   "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+   "streamlink": "streamlink 8.6.3"
   },
-  "kind": "session"
+  "kind": "daily"
  },
  "runs": [
   {
@@ -571,6 +549,15 @@
     603234150,
     603234127
    ]
+  },
+  {
+   "run_id": "daily-20261130",
+   "started": 1796017408.0979795,
+   "ended": 1796017408.6576233,
+   "kind": "daily",
+   "live": null,
+   "recorded": null,
+   "clips": null
   }
  ]
 }
