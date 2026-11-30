@@ -14,7 +14,7 @@ import shutil
 import time
 from pathlib import Path
 
-from common import STUDIO_WORK, ex, get_logger, jdump, jload, load_rules, log_event, q, q1
+from common import STUDIO_WORK, ex, get_logger, jdump, jload, load_rules, log_event, q, q1, time_left, wait_for_heavy
 
 from . import animator, image_gen, script_writer, subniches, voice
 
@@ -45,6 +45,8 @@ def visual_check(images, rules):
         return [{} for _ in images], None
     from halal_gatekeeper import Unavailable, inspect_frames
 
+    if not wait_for_heavy():
+        return None, "the Halal image check could not start in time (heavy packages not ready)"
     try:
         res = inspect_frames([str(p) for p in images], rules)
     except Unavailable as exc:
@@ -84,6 +86,7 @@ def _make_assets(script, sub, rules, workdir, rng):
     video_seed = rng.randint(0, 10 ** 6)
     shots, sources, engines = [], set(), set()
     n = 0
+    image_gen.start_budget(rules)
     for sc in script["scenes"]:
         for sh in sc["shots"]:
             ch = chars.get(sh["char"]) or {"name": "Narrator", "look": "", "voice": "narrator"}
@@ -97,6 +100,18 @@ def _make_assets(script, sub, rules, workdir, rng):
                           "visual": sh.get("visual", ""), "setting": sc["setting"], "image": str(img),
                           "voice": str(vpath), "words": words, "image_source": src, "flags": {}})
             n += 1
+    if "pollinations" in sources and "offline" in sources:
+        # Pollinations failed part-way: redraw every shot offline so the whole video has one consistent look.
+        log.info("mixed image sources: redrawing all %d shots with the offline renderer", len(shots))
+        w, h = int(rules["studio"].get("image_width", 768)), int(rules["studio"].get("image_height", 1344))
+        for sh in shots:
+            if sh["image_source"] == "pollinations":
+                ch = chars.get(sh["char"]) or {"name": "Narrator", "look": ""}
+                seed = (image_gen.char_seed(ch.get("look") or sh["setting"]) + video_seed % 97) % 1_000_000
+                img = image_gen.offline_image(sh, ch, sh["setting"], workdir / f"img{sh['n']:02d}_o.jpg",
+                                              seed + image_gen.char_seed(sh.get("line", "")) % 97, (w, h))
+                sh["image"], sh["image_source"] = str(img), "offline"
+        sources = {"offline"}
     return shots, sorted(sources), sorted(engines), video_seed
 
 
@@ -344,15 +359,24 @@ def run(count=None, jobs_file=None):
     jobs = []
     if jobs_file and Path(jobs_file).exists():
         jobs = json.loads(Path(jobs_file).read_text() or "[]")
+    # Phase 3: every studio job finishes well inside GitHub's 12-minute cap. A new story needs about 6 minutes,
+    # a re-edit about 3, a quarantine re-check about 2; anything that does not fit waits for the next run.
     for job in jobs:
+        if time_left(200) < 0:
+            results["jobs"].append({"clip_id": job.get("clip_id"), "status": "deferred: out of time in this run"})
+            continue
         results["jobs"].append(reedit(job, rules, state))
-    results["retried"] = retry_quarantined(rules, state)
-    n = int(s.get("videos_per_run", 2) if count is None else count)
+    n = int(s.get("videos_per_run", 1) if count is None else count)
     if s.get("enabled", True):
         rng = random.Random()
         for _ in range(n):
+            if time_left(330) < 0:
+                results["made"].append({"clip_id": None, "status": "deferred: not enough time left in this run"})
+                break
             cid, status = produce(rules, state, rng)
             results["made"].append({"clip_id": cid, "status": status})
+    if time_left(150) > 0:
+        results["retried"] = retry_quarantined(rules, state, limit=1)
     jsonstore.export_dirty_clips()
     log_event("studio", json.dumps(results)[:1500])
     return results

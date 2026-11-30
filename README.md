@@ -72,8 +72,31 @@ Git history keeps every earlier version of every file.
 - **Manual vs Auto-Pilot:** in Auto-Pilot, an empty queue is filled with the best Halal-approved clips the taste model likes.
 - **Studio niches:** the 10 active sub-niches with their numbers, and the weekly evolution proposal with Approve and Reject.
 
-Swipes are saved in your browser first, then written as one small file to `data/inbox/` a few seconds after you stop. That push starts `scheduler.yml`, which applies them in about a minute.
+Since Phase 3, swipes are no longer sent through GitHub: see below.
 
 ### Free GitHub minutes
 Public repos have unlimited free Actions minutes. Private repos get 2,000 a month. Recording alone can use most of that on a private repo when streamers are live every day, so on a private repo the scheduler runs hourly and the studio twice a week. If runs stop near the end of a month, the free minutes have run out: make the repo public (your secrets and clip videos stay private), or lower `session.minutes` and `studio.videos_per_run` in rules.json.
 
+
+## Phase 3 (installed by `fix_phase3.py`)
+
+### Short jobs only
+Every workflow has `timeout-minutes: 12` and a `concurrency` group, so two copies of the same job never run at once and nothing runs for an hour again.
+- **Watch streams** checks one rotating batch of 5 streamers per run (`rules.watcher.batch_size`), captures at most 90 seconds per live stream, and keeps the best 1 or 2 moments. Heavy packages install in the background while the stream is captured, and the job stops its own work about 10 minutes in. With 18 streamers, a public repo checks each streamer about every 4 hours, and a private repo checks each one about once a day.
+- **AI Animation Studio** makes 1 complete story per run. Images have a time budget: if Pollinations is slow, the remaining shots are drawn offline in one consistent style. Edge-TTS has a timeout and falls back to espeak-ng. `main.py doctor --studio` checks FFmpeg filters, fonts and voices before anything is rendered.
+- Models are cached once by **Maintenance → warm** (fix_phase3.py starts it for you) and only restored after that.
+
+Short, light jobs lower the load on GitHub. They can't guarantee that GitHub's automated checks never flag an account.
+
+### Dashboard state lives in your Hugging Face dataset
+The dashboard writes every swipe, tag, sound pick, queue order, auto-posting switch, rules edit, streamer list and custom tag directly to your private dataset, the moment you press the key:
+- `state/decisions.json`: one entry per clip (action, sound, tags, with timestamps).
+- `state/control.json`: settings (auto-pilot, auto-posting, queue order, rules patch, streamers, custom tags, evolution decisions, new channels).
+
+The dashboard shows its own decisions on top of the backend data, so a swiped clip can never bounce back, even while GitHub Actions is down. `scheduler.yml` applies anything new on its next run and records what it applied in `data/dashboard_applied.json`. After every backend commit, the dashboard files are mirrored to `state/dashboard/` in the dataset, so the dashboard reads everything from Hugging Face. A GitHub token in the dashboard is only needed for Runs, secrets, studio runs and re-cuts.
+
+### Custom feedback tags
+Type a tag into **+ Add Tag** next to the tag chips and press Enter. It is saved at once, gets the next free letter as its keyboard shortcut (Z stays undo), and lands in `rules.json → feedback.custom_tags`. Choose 👎 (counts as a dislike), 👍 (counts as a like) or "just a note" for how `ml_learner.py` learns from it. Click × on a tag to remove it.
+
+### Moving to another repo
+`fix_phase3.py` works on any repo: the existing one, or a new one that it creates. For a new repo it restores your data from the old repo if the token can still read it, otherwise from the dataset (`state/backup/`, `state/dashboard/`, and the clip videos themselves). `ml_weights.json` never moves, because it already lives in the dataset. Platform keys (YouTube, TikTok, Instagram, Twitch, Kick, Groq, Gemini) are GitHub secrets, which can't be read back, so add them again in the dashboard's Settings tab.

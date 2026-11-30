@@ -41,7 +41,7 @@ INBOX_DIR = REPO_DATA / "inbox"
 STUDIO_DATA = REPO_DATA / "studio"
 SFX_CACHE = APP_DIR / "sfx"
 STUDIO_WORK = DATA_DIR / "studio"
-RULES_VERSION = 2
+RULES_VERSION = 3
 PLATFORM_LABELS = {"twitch": "Twitch", "kick": "Kick", "youtube": "YouTube"}
 POST_PLATFORMS = ("youtube", "tiktok", "instagram")
 POST_PLATFORM_LABELS = {"youtube": "YT Shorts", "tiktok": "TikTok", "instagram": "IG Reels"}
@@ -105,8 +105,10 @@ DEFAULT_BLOCKLIST = {
 DEFAULT_RULES = {
     "watcher": {
         "poll_seconds": 60,
-        "max_concurrent_recordings": 6,
-        "chunk_seconds": 300,
+        "max_concurrent_recordings": 5,
+        "batch_size": 5,
+        "rotation_minutes": 60,
+        "chunk_seconds": 90,
         "quality": "720p60,720p,480p,best",
         "platform_priority": ["twitch", "kick", "youtube"],
         "min_free_disk_gb": 6,
@@ -184,9 +186,9 @@ DEFAULT_RULES = {
         "quarantine_max_retries": 12,
     },
     "session": {
-        "minutes": 40,
-        "processing_budget_minutes": 35,
-        "max_clips_per_session": 6,
+        "minutes": 1.5,
+        "processing_budget_minutes": 6,
+        "max_clips_per_session": 2,
         "source_margin_seconds": 30,
     },
     "prompt": {
@@ -257,23 +259,29 @@ DEFAULT_RULES = {
     },
     "studio": {
         "enabled": True,
-        "videos_per_run": 2,
+        "videos_per_run": 1,
         "channel": "roblox-stories",
         "image_model": "flux",
         "image_source": "pollinations",
         "image_width": 768,
         "image_height": 1344,
         "image_interval_seconds": 16,
+        "image_timeout_seconds": 25,
+        "image_budget_seconds": 170,
+        "tts_timeout_seconds": 25,
         "width": 1080,
         "height": 1920,
         "fps": 30,
-        "max_shots": 12,
-        "min_seconds": 25,
+        "max_shots": 8,
+        "min_seconds": 20,
         "max_seconds": 58,
         "llm_provider": "auto",
         "evolve_keep": 3,
         "evolve_min_posts": 3,
         "visual_check": True,
+    },
+    "feedback": {
+        "custom_tags": [],
     },
 }
 
@@ -573,7 +581,85 @@ def migrate_rules(data):
         h["mute_padding_ms"] = 50
         h["word_confidence"] = 0.75
         data["rules_version"] = 2
+    if int(data.get("rules_version", 1) or 1) < 3:
+        # Phase 3: short GitHub Actions jobs (every job ends well inside 12 minutes). Recording checks a rotating
+        # batch of 5 streamers per run and captures at most 90 s per live stream; the studio makes 1 story per run.
+        w = data.setdefault("watcher", {})
+        w.update({"batch_size": 5, "rotation_minutes": 60, "chunk_seconds": 90,
+                  "max_concurrent_recordings": min(5, int(w.get("max_concurrent_recordings", 5) or 5))})
+        data.setdefault("session", {}).update({"minutes": 1.5, "processing_budget_minutes": 6,
+                                               "max_clips_per_session": 2})
+        st = data.setdefault("studio", {})
+        st.update({"videos_per_run": 1, "max_shots": min(8, int(st.get("max_shots", 8) or 8)),
+                   "min_seconds": 20, "image_timeout_seconds": 25, "image_budget_seconds": 170,
+                   "tts_timeout_seconds": 25})
+        data["rules_version"] = 3
     return data
+
+
+# ---------------------------------------------------------------- job time budget (Phase 3)
+def job_deadline():
+    """Epoch second by which this GitHub Actions job must have finished its own work (set by each workflow as
+    AC_JOB_DEADLINE, about 10 minutes after the job started, so the 12-minute job cap is never reached)."""
+    try:
+        v = float(os.environ.get("AC_JOB_DEADLINE") or 0)
+    except ValueError:
+        v = 0.0
+    return v or None
+
+
+def time_left(reserve=0.0):
+    """Seconds left before the job deadline minus `reserve` (a large number when no deadline is set)."""
+    d = job_deadline()
+    return 1e9 if d is None else d - time.time() - reserve
+
+
+def wait_for_heavy(max_wait=None):
+    """The workflows install PyTorch/Whisper/Demucs/Qwen in the background while recording or script writing runs.
+    Block until that install has finished (marker file AC_HEAVY_DONE holds pip's exit code). Returns True if the
+    heavy stack is ready, False if it failed or did not finish in time (callers then quarantine, never approve)."""
+    marker = os.environ.get("AC_HEAVY_DONE")
+    if not marker:
+        return True
+    limit = time.time() + (max_wait if max_wait is not None else max(0.0, time_left(60)))
+    logged = False
+    while time.time() < limit:
+        if os.path.exists(marker):
+            try:
+                code = int(Path(marker).read_text().strip() or "1")
+            except (OSError, ValueError):
+                code = 1
+            if code != 0:
+                get_logger("main").error("background install of the heavy packages failed (exit %s)", code)
+            return code == 0
+        if not logged:
+            get_logger("main").info("waiting for the background install of the heavy packages")
+            logged = True
+        time.sleep(3)
+    get_logger("main").warning("heavy packages were not ready in time")
+    return False
+
+
+def custom_tags(rules=None):
+    """Your own feedback tags from the dashboard (+ Add Tag): [{"tag": "#Cringe", "key": "q", "polarity": -1}].
+    polarity 1 = the model treats it like a like, -1 = like a dislike, 0 = only counted."""
+    rules = rules or load_rules()
+    out = []
+    for t in (rules.get("feedback", {}) or {}).get("custom_tags", []) or []:
+        tag = str(t.get("tag") if isinstance(t, dict) else t).strip()
+        if not tag:
+            continue
+        tag = "#" + re.sub(r"[^0-9A-Za-z_]", "", tag.lstrip("#"))[:30]
+        if len(tag) > 1 and tag.lower() not in {x.lower() for x in FEEDBACK_TAGS} and \
+                tag.lower() not in {x["tag"].lower() for x in out}:
+            key = str(t.get("key") or "")[:1].lower() if isinstance(t, dict) else ""
+            pol = t.get("polarity", -1) if isinstance(t, dict) else -1
+            try:
+                pol = max(-1, min(1, int(pol)))
+            except (TypeError, ValueError):
+                pol = -1
+            out.append({"tag": tag, "key": key or None, "polarity": pol})
+    return out
 
 
 def load_rules():

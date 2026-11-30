@@ -319,6 +319,34 @@ class TwitchChat(threading.Thread):
                         pass
 
 
+# ---------------------------------------------------------------- rotating batches (Phase 3)
+def batch_streamers(rules=None, now=None):
+    """The streamers this run should check: a rotating batch of `watcher.batch_size` (default 5) out of all enabled
+    streamers, moving to the next batch every `watcher.rotation_minutes` (default 60). With 18 streamers and hourly
+    runs, every streamer is checked about every 4 hours, and no single job ever records more than 5 streams.
+    AC_WATCH_BATCH (set by the precheck step) pins the batch for the whole job; "all" checks everyone.
+    Returns (streamers, batch_index, batch_count)."""
+    import math
+
+    rules = rules or load_rules()
+    w = rules.get("watcher", {})
+    weights = rules.get("streamer_weights", {})
+    pool = [s for s in load_streamers() if s.get("enabled", True) and float(weights.get(s["name"], 1.0)) > 0]
+    size = max(1, int(w.get("batch_size", 5) or 5))
+    if not pool:
+        return [], 0, 0
+    count = max(1, math.ceil(len(pool) / size))
+    pinned = (os.environ.get("AC_WATCH_BATCH") or "").strip().lower()
+    if pinned == "all":
+        return pool, 0, 1
+    if pinned.isdigit():
+        idx = int(pinned) % count
+    else:
+        slot = int((now or time.time()) // (max(5, float(w.get("rotation_minutes", 60) or 60)) * 60))
+        idx = slot % count
+    return pool[idx * size:(idx + 1) * size], idx, count
+
+
 # ---------------------------------------------------------------- main loop
 class Watcher:
     def __init__(self):
@@ -360,8 +388,7 @@ class Watcher:
         rules = load_rules()
         w = rules["watcher"]
         weights = rules.get("streamer_weights", {})
-        streamers = [s for s in load_streamers() if s.get("enabled", True)
-                     and float(weights.get(s["name"], 1.0)) > 0]
+        streamers, _idx, _n = batch_streamers(rules)
         status = self.check_all(streamers, rules)
         now = time.time()
         live_list = []

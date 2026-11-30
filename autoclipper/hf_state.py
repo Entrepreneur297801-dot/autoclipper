@@ -71,12 +71,26 @@ def backup_repo_state():
     from huggingface_hub import CommitOperationAdd, HfApi
 
     names = ["rules.json", "streamers.json", "allowlist.json", "channels.json", "social.json", "queue.json",
-             "stats.json", "ml_summary.json", "studio/subniches.json", "studio/evolution.json"]
+             "stats.json", "ml_summary.json", "studio/subniches.json", "studio/evolution.json", "baselines.json",
+             "analyzer_runs.json", "prompt_log.json", "post_log.json", "dashboard_applied.json"]
     ops = []
     for n in names:
         p = REPO_DATA / n
         if p.exists():
             ops.append(CommitOperationAdd(path_in_repo=f"state/backup/{n}", path_or_fileobj=p.read_bytes()))
+    # Phase 3: every clip's full record (one JSON pack) and the run summaries, so the whole system can be restored
+    # onto another repo from the dataset alone (fix_phase3.py does this).
+    for folder, pack in (("clips", "clips_pack.json"), ("runs", "runs_pack.json")):
+        d = REPO_DATA / folder
+        if d.exists():
+            items = {}
+            for f in sorted(d.glob("*.json")):
+                try:
+                    items[f.name] = json.loads(f.read_text(encoding="utf-8"))
+                except Exception:
+                    continue
+            ops.append(CommitOperationAdd(path_in_repo=f"state/backup/{pack}",
+                                          path_or_fileobj=json.dumps(items, ensure_ascii=False).encode("utf-8")))
     if ops:
         HfApi(token=get_setting("hf_token")).create_commit(DATASET_REPO, ops, repo_type="dataset",
                                                            commit_message="daily state backup")

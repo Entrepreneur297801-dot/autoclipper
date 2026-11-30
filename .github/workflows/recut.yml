@@ -1,13 +1,12 @@
-# Re-edits of stream clips requested from the swipe deck (Up Arrow), and Revoke in the Rejected Vault.
-# Started by scheduler.yml with the job list; the new version goes back into your swipe deck (or straight into
-# the posting queue for a revoked rejection).
+# Re-edits of stream clips (Up Arrow in the swipe deck, Revoke in the Rejected Vault, prompts). One short job:
+# jobs that do not fit in this run's time budget are reported and can simply be requested again.
 name: Re-edit clips
 run-name: "Re-edit: ${{ inputs.reason || 'dashboard' }}"
 on:
   workflow_dispatch:
     inputs:
       jobs:
-        description: "Re-edit jobs (JSON list, written by the triage step)"
+        description: "Re-edit jobs (JSON list)"
         required: true
       reason:
         description: "Shown in the run title"
@@ -22,7 +21,7 @@ concurrency:
 jobs:
   recut:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 12
     env:
       GITHUB_TOKEN: ${{ github.token }}
       GH_TOKEN: ${{ github.token }}
@@ -52,6 +51,10 @@ jobs:
       AC_ALL_SECRETS: ${{ toJSON(secrets) }}
       JOBS_JSON: ${{ inputs.jobs }}
     steps:
+      - name: Start the 12-minute clock
+        run: |
+          echo "AC_JOB_DEADLINE=$(( $(date +%s) + 570 ))" >> "$GITHUB_ENV"
+          echo "AC_HEAVY_DONE=$RUNNER_TEMP/heavy.done" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
@@ -61,29 +64,32 @@ jobs:
       - name: Install system packages
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg fonts-dejavu-core >/dev/null
       - name: Install light Python packages
         run: pip install -q --upgrade -r requirements-light.txt
-      - name: Restore model cache (Qwen3-VL-2B, Whisper, Demucs)
-        uses: actions/cache@v4
+      - name: Install heavy packages in the background (PyTorch CPU, Whisper, Demucs, Qwen3-VL)
+        run: |
+          setsid nohup bash -c 'pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install -q -r requirements-heavy.txt; echo $? > "$AC_HEAVY_DONE"' > "$RUNNER_TEMP/heavy.log" 2>&1 < /dev/null &
+          echo "started"
+      - name: Restore the model cache (Qwen3-VL-2B, Faster-Whisper, Demucs)
+        uses: actions/cache/restore@v4
         with:
           path: |
             ~/.cache/huggingface
             ~/.cache/torch
             ~/.cache/autoclipper-models
-          key: models-v1-${{ hashFiles('data/rules.json') }}
-          restore-keys: models-v1-
-      - name: Install heavy packages (PyTorch CPU, Whisper, Demucs, Qwen3-VL, OpenCV)
-        run: |
-          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
-          pip install -q --upgrade -r requirements-heavy.txt
+          key: models-v3-qwen3vl2b-whisper-demucs
+          restore-keys: models-v
       - name: Re-edit
         run: |
           printf '%s' "$JOBS_JSON" > "$RUNNER_TEMP/recut_jobs.json"
           python autoclipper/main.py recut --jobs "$RUNNER_TEMP/recut_jobs.json"
-      - name: Save state to the repo
+      - name: Save state
         if: always()
         run: python autoclipper/main.py commit --message "re-edit ${{ github.run_id }}"
       - name: Re-rank the posting queue
         if: success()
         run: gh workflow run scheduler.yml --ref "${{ github.ref_name }}" || echo "scheduler not dispatched"
+      - name: Background install log (only shown when something failed)
+        if: failure()
+        run: tail -n 40 "$RUNNER_TEMP/heavy.log" 2>/dev/null || true

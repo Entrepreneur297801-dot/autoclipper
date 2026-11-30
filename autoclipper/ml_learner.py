@@ -257,6 +257,19 @@ def learn_event(state, clip, event):
         elif tag == "#WrongStreamer":
             hf = state.setdefault("halal_feedback", {})
             hf["wrong_streamer"] = hf.get("wrong_streamer", 0) + 1
+        else:
+            # Your own tags (+ Add Tag in the dashboard): learned as a like, a dislike, or only counted.
+            from common import custom_tags
+
+            ct = next((c for c in custom_tags() if c["tag"].lower() == tag.lower()), None)
+            if ct is None:
+                continue
+            counts = state.setdefault("custom_tags", {})
+            counts[ct["tag"]] = counts.get(ct["tag"], 0) + 1
+            if ct["polarity"] > 0:
+                update(state, f, 1.0, 1.0, note=f"{ct['tag']} #{cid}")
+            elif ct["polarity"] < 0:
+                update(state, f, 0.0, 1.0, note=f"{ct['tag']} #{cid}")
     return action
 
 
@@ -300,7 +313,7 @@ def summary(state, top=12):
             "dislikes": [{"feature": k, "weight": round(v, 3), "n": counts.get(k, 0)} for k, v in ranked[:top]
                          if v < 0],
             "sound": state.get("sound", {}), "duration": state.get("duration", {}),
-            "halal_feedback": state.get("halal_feedback", {}),
+            "halal_feedback": state.get("halal_feedback", {}), "custom_tags": state.get("custom_tags", {}),
             "recent": state.get("history", [])[-25:]}
 
 

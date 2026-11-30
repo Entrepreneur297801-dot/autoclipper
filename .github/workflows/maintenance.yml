@@ -1,8 +1,9 @@
-# Daily 04:30 UTC: social stats sync, 48h source cleanup, clip expiry, tool version check.
-# Sunday 03:00 UTC: weekly retention-vs-trait analyzer (tunes rules.json) and the AI Studio sub-niche
-# evolution proposal (waits for your Approve in the dashboard). "evolve" makes only a new proposal.
-# (yt-dlp and streamlink are installed fresh at their latest versions in every recording run.)
+# Daily 04:30 UTC: social stats sync, cleanup, taste-model learning from real views, full backup to your dataset.
+# Sunday 03:00 UTC: weekly analyzer and the AI Studio sub-niche evolution proposal (waits for your approval).
+# Manual tasks: selftest, evolve (new proposal now), backup (mirror + backup now), warm (fill the model cache once
+# so recording and studio jobs start fast; run it after a fresh install).
 name: Maintenance
+run-name: "Maintenance: ${{ inputs.task || 'scheduled' }}"
 on:
   schedule:
     - cron: "30 4 * * *"
@@ -14,7 +15,7 @@ on:
         required: true
         default: daily
         type: choice
-        options: [daily, weekly, selftest, evolve]
+        options: [daily, weekly, selftest, evolve, backup, warm]
 permissions:
   contents: write
 concurrency:
@@ -23,7 +24,7 @@ concurrency:
 jobs:
   maintenance:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 12
     env:
       GITHUB_TOKEN: ${{ github.token }}
       GH_TOKEN: ${{ github.token }}
@@ -52,28 +53,56 @@ jobs:
       AC_POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
       AC_ALL_SECRETS: ${{ toJSON(secrets) }}
     steps:
+      - name: Start the 12-minute clock
+        run: |
+          echo "AC_JOB_DEADLINE=$(( $(date +%s) + 570 ))" >> "$GITHUB_ENV"
+          echo "AC_HEAVY_DONE=$RUNNER_TEMP/heavy.done" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
           cache: pip
           cache-dependency-path: requirements-*.txt
-      - name: Install system packages
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core espeak-ng >/dev/null
-      - name: Install light Python packages
-        run: |
-          pip install -q --upgrade -r requirements-light.txt
-          if [ "${{ inputs.task }}" = "selftest" ]; then pip install -q --upgrade -r requirements-studio.txt opencv-python-headless; fi
       - name: Pick task
         id: t
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "task=${{ inputs.task }}" >> "$GITHUB_OUTPUT";
           elif [ "${{ github.event.schedule }}" = "0 3 * * 0" ]; then echo "task=weekly" >> "$GITHUB_OUTPUT";
           else echo "task=daily" >> "$GITHUB_OUTPUT"; fi
+      - name: Install system packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg fonts-dejavu-core espeak-ng >/dev/null
+      - name: Install Python packages
+        run: |
+          pip install -q --upgrade -r requirements-light.txt
+          if [ "${{ steps.t.outputs.task }}" = "selftest" ]; then pip install -q --upgrade -r requirements-studio.txt opencv-python-headless; fi
+          if [ "${{ steps.t.outputs.task }}" = "warm" ]; then
+            pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+            pip install -q -r requirements-heavy.txt
+          fi
+      - name: Restore the model cache
+        id: cache
+        if: steps.t.outputs.task == 'warm'
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/torch
+            ~/.cache/autoclipper-models
+          key: models-v3-qwen3vl2b-whisper-demucs
       - name: Run
+        if: steps.t.outputs.task != 'warm' || steps.cache.outputs.cache-hit != 'true'
         run: python autoclipper/main.py ${{ steps.t.outputs.task }}
-      - name: Save state to the repo
-        if: always() && steps.t.outputs.task != 'selftest'
+      - name: Save the model cache
+        if: steps.t.outputs.task == 'warm' && steps.cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/torch
+            ~/.cache/autoclipper-models
+          key: models-v3-qwen3vl2b-whisper-demucs
+      - name: Save state
+        if: always() && steps.t.outputs.task != 'selftest' && steps.t.outputs.task != 'warm'
         run: python autoclipper/main.py commit --message "${{ steps.t.outputs.task }} ${{ github.run_id }}"

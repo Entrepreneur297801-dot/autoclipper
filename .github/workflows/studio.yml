@@ -1,21 +1,21 @@
-# Mode 2: AI Animation Studio (funny Roblox-style stories, Halal-checked).
-# Script: Groq or Gemini free tier (built-in writer if neither key is set). Images: Pollinations.ai (flux), free.
-# Voices: Edge-TTS (free), espeak-ng as a fallback. Animation, captions and the 5 SFX variants: FFmpeg on this
-# runner. Every image is checked by the local Qwen3-VL Halal gate before it is used (fail-closed).
-# Also handles studio re-edits and Revoke from the dashboard (dispatched by scheduler.yml with a job list).
+# Mode 2: AI Animation Studio. ONE complete Roblox-style story per run, inside a 12-minute job:
+# script (Groq/Gemini free tier or the built-in writer) -> images (Pollinations.ai, with a time budget and an
+# offline fallback renderer) -> voices (Edge-TTS with a timeout, espeak-ng fallback) -> Halal image check
+# (Qwen3-VL on this CPU, fail-closed) -> FFmpeg animation + captions -> 5 SFX variants -> upload to your Hugging Face
+# dataset -> the dashboard shows it at once. Heavy packages for the image check install in the background meanwhile.
 name: AI Animation Studio
-run-name: "Studio: ${{ github.event_name == 'schedule' && 'daily videos' || (inputs.count == '0' && 're-edits' || format('{0} new videos', inputs.count)) }}"
+run-name: "Studio: ${{ github.event_name == 'schedule' && '1 new story' || (inputs.count == '0' && 're-edits' || 'new story') }}"
 on:
   schedule:
-    - cron: "40 6,16 * * *"
+    - cron: "40 1,7,13,19 * * *"
   workflow_dispatch:
     inputs:
       count:
-        description: "New videos to make (empty = rules.json studio.videos_per_run, 0 = only re-edits)"
+        description: "New stories to make (empty = 1, 0 = only re-edits)"
         required: false
         default: ""
       jobs:
-        description: "Re-edit / revoke jobs (JSON list, written by the triage step)"
+        description: "Re-edit / revoke jobs (JSON list)"
         required: false
         default: "[]"
 permissions:
@@ -27,7 +27,7 @@ concurrency:
 jobs:
   studio:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 12
     env:
       GITHUB_TOKEN: ${{ github.token }}
       GH_TOKEN: ${{ github.token }}
@@ -58,6 +58,10 @@ jobs:
       JOBS_JSON: ${{ inputs.jobs || '[]' }}
       COUNT: ${{ inputs.count }}
     steps:
+      - name: Start the 12-minute clock
+        run: |
+          echo "AC_JOB_DEADLINE=$(( $(date +%s) + 570 ))" >> "$GITHUB_ENV"
+          echo "AC_HEAVY_DONE=$RUNNER_TEMP/heavy.done" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
@@ -67,29 +71,34 @@ jobs:
       - name: Install system packages
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core espeak-ng >/dev/null
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg fonts-dejavu-core fonts-noto-core espeak-ng >/dev/null
       - name: Install light and studio Python packages
         run: pip install -q --upgrade -r requirements-light.txt -r requirements-studio.txt
-      - name: Restore model cache (Qwen3-VL-2B Halal image check)
-        uses: actions/cache@v4
+      - name: Check the runner (FFmpeg filters, fonts, TTS)
+        run: python autoclipper/main.py doctor --studio
+      - name: Install heavy packages in the background (PyTorch CPU, Whisper, Demucs, Qwen3-VL)
+        run: |
+          setsid nohup bash -c 'pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install -q -r requirements-heavy.txt; echo $? > "$AC_HEAVY_DONE"' > "$RUNNER_TEMP/heavy.log" 2>&1 < /dev/null &
+          echo "started"
+      - name: Restore the model cache (Qwen3-VL-2B, Faster-Whisper, Demucs)
+        uses: actions/cache/restore@v4
         with:
           path: |
             ~/.cache/huggingface
             ~/.cache/torch
             ~/.cache/autoclipper-models
-          key: models-v1-${{ hashFiles('data/rules.json') }}
-          restore-keys: models-v1-
-      - name: Install heavy packages (PyTorch CPU, Qwen3-VL)
-        run: |
-          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
-          pip install -q --upgrade -r requirements-heavy.txt
-      - name: Make videos
+          key: models-v3-qwen3vl2b-whisper-demucs
+          restore-keys: models-v
+      - name: Make one story
         run: |
           printf '%s' "$JOBS_JSON" > "$RUNNER_TEMP/studio_jobs.json"
           python autoclipper/main.py studio --jobs "$RUNNER_TEMP/studio_jobs.json" ${COUNT:+--count "$COUNT"}
-      - name: Save state to the repo
+      - name: Save state (also mirrors the new video to the dashboard data in your dataset)
         if: always()
         run: python autoclipper/main.py commit --message "studio ${{ github.run_id }}"
       - name: Re-rank the posting queue
         if: success()
         run: gh workflow run scheduler.yml --ref "${{ github.ref_name }}" || echo "scheduler not dispatched"
+      - name: Background install log (only shown when something failed)
+        if: failure()
+        run: tail -n 40 "$RUNNER_TEMP/heavy.log" 2>/dev/null || true

@@ -27,8 +27,8 @@ import os
 import time
 from pathlib import Path
 
-from common import (ALLOWLIST_PATH, APP_DIR, FEEDBACK_TAGS, INBOX_DIR, POST_PLATFORMS, ex, get_logger, jdump, jload,
-                    load_channels, load_rules, load_streamers, log_event, normalize_word, q, q1)
+from common import (ALLOWLIST_PATH, APP_DIR, FEEDBACK_TAGS, INBOX_DIR, POST_PLATFORMS, custom_tags, ex, get_logger,
+                    jdump, jload, load_channels, load_rules, load_streamers, log_event, normalize_word, q, q1)
 
 log = get_logger("triage")
 RECUT_JOBS = APP_DIR / "recut_jobs.json"
@@ -150,12 +150,15 @@ def _add_tags(clip, tags):
     return cur
 
 
-def _normalise_tags(tags):
+def _normalise_tags(tags, rules=None):
+    known = dict(TAG_SET)
+    for ct in custom_tags(rules):
+        known[ct["tag"].lower()] = ct["tag"]
     out = []
     for t in tags or []:
         key = ("#" + str(t).lstrip("#")).lower()
-        if key in TAG_SET:
-            out.append(TAG_SET[key])
+        if key in known and known[key] not in out:
+            out.append(known[key])
     return out
 
 
@@ -216,7 +219,7 @@ def handle_event(e, rules, state, jobs, studio_jobs, patches, notes):
     if not clip:
         notes.append(f"clip {e.get('clip_id')} not found ({action})")
         return
-    tags = _normalise_tags(e.get("tags"))
+    tags = _normalise_tags(e.get("tags"), rules)
     kind = clip.get("kind") or "stream"
     if action == "accept":
         variant = e.get("variant")
@@ -361,8 +364,15 @@ def process():
     import jsonstore
     import ml_learner
 
+    import dashboard_state
+
     rules = load_rules()
     files, events = read_inbox()
+    d_events, d_patch, d_streamers, d_applied = dashboard_state.pull()
+    if d_patch:
+        jsonstore.record_rules_patch(d_patch)
+        rules = load_rules()
+    events = sorted(events + d_events, key=lambda e: float(e.get("ts") or 0))
     state = ml_learner.load_state()
     jobs, studio_jobs, patches, notes = [], [], {}, []
     for e in events:
@@ -378,6 +388,8 @@ def process():
     rescored = rescore(state)
     if events or queued:
         ml_learner.save_state(state, f"learn from {len(events)} dashboard events")
+    if d_applied is not None or d_streamers is not None:
+        dashboard_state.save_applied(d_applied or dashboard_state.load_applied(), d_streamers)
     RECUT_JOBS.parent.mkdir(parents=True, exist_ok=True)
     RECUT_JOBS.write_text(json.dumps(jobs))
     STUDIO_JOBS.write_text(json.dumps(studio_jobs))
@@ -386,7 +398,7 @@ def process():
         ch["delete"].extend(f"inbox/{f.name}" for f in files)
         jsonstore._save_changes(ch)
     jsonstore.export_dirty_clips()
-    summary = {"events": len(events), "files": len(files), "recut_jobs": len(jobs), "studio_jobs": len(studio_jobs),
+    summary = {"events": len(events), "dashboard_events": len(d_events), "files": len(files), "recut_jobs": len(jobs), "studio_jobs": len(studio_jobs),
                "autopilot_queued": queued, "rescored": rescored, "notes": notes[-30:]}
     if events:
         jsonstore.record_append("triage_log.json", [{"ts": time.time(), **summary,

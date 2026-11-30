@@ -219,6 +219,7 @@ def commit(message):
         apply_changes(ch)
         regenerate()
         log.info("not a git checkout: changes written locally only")
+        _mirror()
         return True
     _git("config", "user.name", "autoclipper-bot")
     _git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
@@ -237,7 +238,22 @@ def commit(message):
         if push.returncode == 0:
             log.info("committed state (%s) on attempt %d", message, attempt)
             CHANGES_PATH.unlink(missing_ok=True)
+            _mirror()
             return True
         log.warning("push rejected (attempt %d): %s", attempt, push.stderr.strip()[:300])
         time.sleep(3 * attempt)
     raise RuntimeError("could not push state after 7 attempts")
+
+
+def _mirror():
+    """Phase 3: after every saved change, copy the dashboard's files to the Hugging Face dataset as well."""
+    if os.environ.get("AC_NO_MIRROR"):
+        return
+    try:
+        import dashboard_state
+
+        n = dashboard_state.mirror()
+        if n:
+            log.info("dashboard files mirrored to the dataset (%d files)", n)
+    except Exception as exc:
+        log.warning("dashboard mirror skipped: %s", exc)

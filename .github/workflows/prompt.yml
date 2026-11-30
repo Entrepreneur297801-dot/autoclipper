@@ -9,13 +9,14 @@ on:
         required: true
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: autoclipper-prompt
   cancel-in-progress: false
 jobs:
   prompt:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 12
     env:
       GITHUB_TOKEN: ${{ github.token }}
       GH_TOKEN: ${{ github.token }}
@@ -45,6 +46,10 @@ jobs:
       AC_ALL_SECRETS: ${{ toJSON(secrets) }}
       PROMPT_TEXT: ${{ inputs.prompt }}
     steps:
+      - name: Start the 12-minute clock
+        run: |
+          echo "AC_JOB_DEADLINE=$(( $(date +%s) + 570 ))" >> "$GITHUB_ENV"
+          echo "AC_HEAVY_DONE=$RUNNER_TEMP/heavy.done" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
@@ -54,30 +59,15 @@ jobs:
       - name: Install system packages
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg fonts-dejavu-core >/dev/null
       - name: Install light Python packages
         run: pip install -q --upgrade -r requirements-light.txt
       - name: Interpret prompt
         id: p
         run: python autoclipper/main.py prompt --text "$PROMPT_TEXT"
-      - name: Restore model cache (Qwen3-VL-2B, Whisper, Demucs)
-        if: steps.p.outputs.recut == 'true'
-        uses: actions/cache@v4
-        with:
-          path: |
-            ~/.cache/huggingface
-            ~/.cache/torch
-            ~/.cache/autoclipper-models
-          key: models-v1-${{ hashFiles('data/rules.json') }}
-          restore-keys: models-v1-
-      - name: Install heavy packages (PyTorch CPU, Whisper, Demucs, Qwen3-VL)
-        if: steps.p.outputs.recut == 'true'
-        run: |
-          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
-          pip install -q --upgrade -r requirements-heavy.txt
-      - name: Re-cut clips
-        if: steps.p.outputs.recut == 'true'
-        run: python autoclipper/main.py recut
-      - name: Save state to the repo
+      - name: Save state
         if: always()
         run: python autoclipper/main.py commit --message "prompt ${{ github.run_id }}"
+      - name: Hand re-cuts to the re-edit workflow
+        if: steps.p.outputs.recut == 'true'
+        run: gh workflow run recut.yml --ref "${{ github.ref_name }}" -f jobs="$(cat "$RUNNER_TEMP/ac/recut_jobs.json")" -f reason="prompt" || echo "recut not dispatched"

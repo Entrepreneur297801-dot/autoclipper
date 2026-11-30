@@ -25,6 +25,19 @@ STYLE = ("3D Roblox-style animation still, blocky cube-shaped characters with cy
          "glossy plastic shading, bright saturated colours, cinematic lighting, expressive cartoon face decal, "
          "vertical 9:16 composition, character in the centre")
 _last_call = {"t": 0.0}
+# Phase 3: the whole image phase of one video has a time budget (rules.studio.image_budget_seconds). When it is
+# used up, or Pollinations failed twice in a row, the remaining images are drawn by the offline renderer at once.
+_budget = {"until": None, "fails": 0}
+
+
+def start_budget(rules):
+    s = rules.get("studio", {})
+    _budget["until"] = time.time() + float(s.get("image_budget_seconds", 170))
+    _budget["fails"] = 0
+
+
+def budget_left():
+    return 1e9 if _budget["until"] is None else _budget["until"] - time.time()
 
 
 def char_seed(look):
@@ -52,21 +65,23 @@ def pollinations(prompt, seed, out_path, rules):
     if token:
         headers["Authorization"] = f"Bearer {token}"
     last = None
-    for attempt in range(4):
+    per_image = float(s.get("image_timeout_seconds", 25))
+    for attempt in range(2):
+        if budget_left() < 5:
+            raise RuntimeError("studio image time budget used up")
         _last_call["t"] = time.time()
         try:
-            r = requests.get(url, headers=headers, timeout=180)
+            r = requests.get(url, headers=headers, timeout=(10, max(5.0, min(per_image, budget_left()))))
             ctype = r.headers.get("content-type", "")
             if r.status_code == 200 and ctype.startswith("image/") and len(r.content) > 5000:
                 Path(out_path).write_bytes(r.content)
                 return Path(out_path)
             last = f"HTTP {r.status_code} {ctype} {r.text[:120] if not ctype.startswith('image/') else ''}"
-            if r.status_code in (429, 502, 503, 504):
-                time.sleep(interval * (attempt + 2))
+            if r.status_code in (429, 502, 503, 504) and budget_left() > interval + 10:
+                time.sleep(min(interval, 10))
                 continue
         except requests.RequestException as exc:
-            last = str(exc)
-            time.sleep(interval * (attempt + 1))
+            last = str(exc)[:200]
     raise RuntimeError(f"Pollinations failed: {last}")
 
 
@@ -155,10 +170,14 @@ def generate(shot, character, setting, out_path, rules, video_seed, extra_safety
     """Returns (path, source) where source is 'pollinations' or 'offline'."""
     seed = (char_seed(character.get("look") or setting) + video_seed % 97) % 1_000_000
     prompt = shot_prompt(shot, character, setting, extra_safety)
-    if rules.get("studio", {}).get("image_source", "pollinations") == "pollinations":
+    if rules.get("studio", {}).get("image_source", "pollinations") == "pollinations" and _budget["fails"] < 2 \
+            and budget_left() > 8:
         try:
-            return pollinations(prompt, seed, out_path, rules), "pollinations"
+            path = pollinations(prompt, seed, out_path, rules)
+            _budget["fails"] = 0
+            return path, "pollinations"
         except Exception as exc:
+            _budget["fails"] += 1
             log.warning("%s -> offline renderer", exc)
     w, h = int(rules.get("studio", {}).get("image_width", 768)), int(rules.get("studio", {}).get("image_height", 1344))
     return offline_image(shot, character, setting, out_path, seed + char_seed(shot.get("line", "")) % 97,

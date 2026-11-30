@@ -1,14 +1,15 @@
-# Records live streamers in time-boxed sessions, finds highlights, runs the Halal gate, renders and uploads clips.
-# Schedule chosen by deploy_hf.py for your repo visibility (public = frequent, private = once a day to stay in the
-# free 2,000 minutes/month). Exits in about a minute when nobody is live.
+# Records live streamers in SHORT jobs (Phase 3): each run checks one rotating batch of 5 streamers, captures at most
+# 90 seconds per live stream, runs the Halal gate on the best 1-2 moments and saves. Every job ends inside 12 minutes.
+# Heavy packages install in the background while the stream is being captured.
 name: Watch streams
+run-name: "Watch: ${{ github.event_name == 'schedule' && 'rotating batch' || 'manual' }}"
 on:
   schedule:
     - cron: "7 * * * *"
   workflow_dispatch:
     inputs:
-      minutes:
-        description: "Recording minutes for this session (empty = rules.json session.minutes)"
+      batch:
+        description: "Batch to check (empty = the current rotating batch, a number = that batch, all = everyone)"
         required: false
         default: ""
 permissions:
@@ -20,7 +21,7 @@ concurrency:
 jobs:
   session:
     runs-on: ubuntu-latest
-    timeout-minutes: 345
+    timeout-minutes: 12
     env:
       GITHUB_TOKEN: ${{ github.token }}
       GH_TOKEN: ${{ github.token }}
@@ -49,6 +50,10 @@ jobs:
       AC_POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
       AC_ALL_SECRETS: ${{ toJSON(secrets) }}
     steps:
+      - name: Start the 12-minute clock
+        run: |
+          echo "AC_JOB_DEADLINE=$(( $(date +%s) + 570 ))" >> "$GITHUB_ENV"
+          echo "AC_HEAVY_DONE=$RUNNER_TEMP/heavy.done" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
@@ -58,35 +63,38 @@ jobs:
       - name: Install system packages
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg fonts-dejavu-core >/dev/null
       - name: Install light Python packages
         run: pip install -q --upgrade -r requirements-light.txt
-      - name: Who is live?
+      - name: Who is live in this batch?
         id: pre
+        env:
+          AC_WATCH_BATCH: ${{ inputs.batch }}
         run: python autoclipper/precheck.py
-      - name: Restore model cache (Qwen3-VL-2B, Whisper, Demucs)
+      - name: Install heavy packages in the background (PyTorch CPU, Whisper, Demucs, Qwen3-VL)
         if: steps.pre.outputs.live == 'true'
-        uses: actions/cache@v4
+        run: |
+          setsid nohup bash -c 'pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install -q -r requirements-heavy.txt; echo $? > "$AC_HEAVY_DONE"' > "$RUNNER_TEMP/heavy.log" 2>&1 < /dev/null &
+          echo "started"
+      - name: Restore the model cache (Qwen3-VL-2B, Faster-Whisper, Demucs)
+        if: steps.pre.outputs.live == 'true'
+        uses: actions/cache/restore@v4
         with:
           path: |
             ~/.cache/huggingface
             ~/.cache/torch
             ~/.cache/autoclipper-models
-          key: models-v1-${{ hashFiles('data/rules.json') }}
-          restore-keys: models-v1-
-      - name: Install heavy packages (PyTorch CPU, Whisper, Demucs, Qwen3-VL)
+          key: models-v3-qwen3vl2b-whisper-demucs
+          restore-keys: models-v
+      - name: Capture 90 s, find highlights, Halal gate, render
         if: steps.pre.outputs.live == 'true'
-        run: |
-          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
-          pip install -q --upgrade -r requirements-heavy.txt
-      - name: Record, detect, filter, render
-        if: steps.pre.outputs.live == 'true'
-        env:
-          MINUTES: ${{ inputs.minutes }}
-        run: python autoclipper/main.py session ${MINUTES:+--minutes "$MINUTES"}
-      - name: Save state to the repo
+        run: python autoclipper/main.py session
+      - name: Save state
         if: always() && steps.pre.outputs.live == 'true'
         run: python autoclipper/main.py commit --message "session ${{ github.run_id }}"
       - name: Re-rank the posting queue with the new clips
         if: success() && steps.pre.outputs.live == 'true'
         run: gh workflow run scheduler.yml --ref "${{ github.ref_name }}" || echo "scheduler not dispatched"
+      - name: Background install log (only shown when something failed)
+        if: failure()
+        run: tail -n 40 "$RUNNER_TEMP/heavy.log" 2>/dev/null || true

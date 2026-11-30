@@ -82,6 +82,11 @@ def _espeak(text, voice_key, energy, out_path):
     return [{"w": t, "s": round(i * step, 3), "e": round((i + 0.9) * step, 3), "p": 1.0} for i, t in enumerate(toks)]
 
 
+# After 3 Edge-TTS failures in one run (service down or blocked), the rest of the lines use espeak-ng at once
+# instead of waiting for more timeouts.
+_EDGE_STATE = {"failures": 0}
+
+
 def duration(path):
     out = run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "json", str(path)], timeout=30)
     return float(json.loads(out.stdout)["format"]["duration"])
@@ -91,9 +96,12 @@ def speak(text, voice_key, energy, emotion, out_path):
     """Synthesise one line. Returns (path, words, engine)."""
     text = re.sub(r"\s+", " ", text).strip()
     voice, rate, pitch, volume = voice_params(voice_key, energy, emotion)
-    for v in (voice, FALLBACK_VOICE):
+    from common import load_rules
+
+    timeout = float(load_rules().get("studio", {}).get("tts_timeout_seconds", 25))
+    for v in (voice, FALLBACK_VOICE) if _EDGE_STATE["failures"] < 3 else ():
         try:
-            words = asyncio.run(_edge(text, v, rate, pitch, volume, out_path))
+            words = asyncio.run(asyncio.wait_for(_edge(text, v, rate, pitch, volume, out_path), timeout))
             if Path(out_path).exists() and Path(out_path).stat().st_size > 1000:
                 if not words:
                     dur = duration(out_path)
@@ -102,6 +110,7 @@ def speak(text, voice_key, energy, emotion, out_path):
                               "p": 1.0} for i, t in enumerate(toks)]
                 return Path(out_path), words, f"edge-tts:{v}"
         except Exception as exc:
-            log.warning("Edge-TTS %s failed: %s", v, str(exc)[:200])
+            _EDGE_STATE["failures"] += 1
+            log.warning("Edge-TTS %s failed: %s", v, str(exc)[:200] or exc.__class__.__name__)
     words = _espeak(text, voice_key, energy, out_path)
     return Path(out_path), words, "espeak-ng"

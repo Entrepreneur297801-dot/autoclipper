@@ -27,7 +27,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from common import (APP_DIR, CLIP_FINAL_DIR, CLIP_RAW_DIR, CLIP_WORK_DIR, THUMB_DIR, ex, get_logger, init_db,  # noqa: E402
-                    jdump, jload, load_rules, q, q1)
+                    jdump, jload, job_deadline, load_rules, q, q1, time_left, wait_for_heavy)
 
 log = get_logger("main")
 RECUT_JOBS = APP_DIR / "recut_jobs.json"
@@ -180,9 +180,14 @@ def run_session(minutes=None):
     run_id = os.environ.get("GITHUB_RUN_ID") or time.strftime("%Y%m%d%H%M%S", time.gmtime())
     started = time.time()
     rec_deadline = started + minutes * 60
-    proc_deadline = rec_deadline + float(s.get("processing_budget_minutes", 35)) * 60
-    max_clips = int(s.get("max_clips_per_session", 6))
+    proc_deadline = rec_deadline + float(s.get("processing_budget_minutes", 6)) * 60
+    if job_deadline():
+        # Phase 3: never run into the 12-minute job cap; keep 75 s for saving state.
+        proc_deadline = min(proc_deadline, job_deadline() - 75)
+        rec_deadline = min(rec_deadline, proc_deadline - 60)
+    max_clips = int(s.get("max_clips_per_session", 2))
     done_ids, stop_detect = [], threading.Event()
+    heavy = {"ok": None}
 
     def detect_loop():
         while not stop_detect.is_set():
@@ -201,6 +206,11 @@ def run_session(minutes=None):
             for clip in todo:
                 if time.time() > proc_deadline or len(done_ids) >= max_clips:
                     break
+                if heavy["ok"] is None:
+                    heavy["ok"] = wait_for_heavy(max(0.0, proc_deadline - time.time() - 90))
+                if not heavy["ok"]:
+                    log.warning("heavy packages unavailable: candidates are left unprocessed (never approved)")
+                    return
                 try:
                     st = process_candidate(clip, rules)
                 except Exception as exc:
@@ -235,7 +245,7 @@ def run_session(minutes=None):
         if not w.recorders and not live:
             log.info("all streams ended")
             break
-        time.sleep(max(15, int(rules["watcher"].get("poll_seconds", 60))))
+        time.sleep(max(1.0, min(max(15, int(rules["watcher"].get("poll_seconds", 60))), rec_deadline - time.time())))
     w.shutdown()
     time.sleep(5)
     for _ in range(3):
@@ -315,7 +325,14 @@ def run_recut(jobs_file=None):
     rules = load_rules()
     jobs = json.loads(Path(jobs_file or RECUT_JOBS).read_text()) if Path(jobs_file or RECUT_JOBS).exists() else []
     results = []
+    heavy_ok = wait_for_heavy() if jobs else True
     for job in jobs:
+        if not heavy_ok:
+            results.append({"clip_id": job.get("clip_id"), "error": "heavy packages unavailable, try again"})
+            continue
+        if time_left(240) < 0:
+            results.append({"clip_id": job.get("clip_id"), "error": "out of time in this run, press re-edit again"})
+            continue
         src = q1("SELECT * FROM clips WHERE id=?", (int(job["clip_id"]),))
         if not src or not src.get("source_url"):
             results.append({"clip_id": job.get("clip_id"), "error": "source video not available (kept for 48h only)"})
@@ -537,6 +554,92 @@ def run_evolve():
     return prop
 
 
+# ======================================================================== Phase 3 commands
+def run_backup():
+    """Rebuild the dashboard files, mirror them to the dataset and write the full state backup (clip records too)."""
+    import dashboard_state
+    import hf_state
+    import jsonstore
+
+    jsonstore.load()
+    jsonstore.regenerate()
+    res = {"mirrored": dashboard_state.mirror(), "backup_files": hf_state.backup_repo_state()}
+    gh_summary(f"### Backup\n* dashboard files mirrored: {res['mirrored']}\n* backup files: {res['backup_files']}")
+    print(json.dumps(res))
+    return res
+
+
+def run_warm():
+    """Download every model once so the model cache is complete (Qwen3-VL-2B, Faster-Whisper, Demucs htdemucs).
+    Run by maintenance.yml (task "warm"); later recording and studio jobs then start in seconds."""
+    rules = load_rules()
+    out = {}
+    t0 = time.time()
+    try:
+        from huggingface_hub import snapshot_download
+
+        snapshot_download(rules["halal"].get("vlm_model", "Qwen/Qwen3-VL-2B-Instruct"))
+        out["vlm"] = "ok"
+    except Exception as exc:
+        out["vlm"] = f"failed: {exc}"[:200]
+    try:
+        from halal_gatekeeper import whisper_model
+
+        whisper_model(rules["halal"].get("whisper_model", "small"))
+        out["whisper"] = "ok"
+    except Exception as exc:
+        out["whisper"] = f"failed: {exc}"[:200]
+    try:
+        from demucs.pretrained import get_model
+
+        get_model("htdemucs")
+        out["demucs"] = "ok"
+    except Exception as exc:
+        out["demucs"] = f"failed: {exc}"[:200]
+    out["seconds"] = round(time.time() - t0)
+    gh_summary("### Model cache warm-up\n```json\n" + json.dumps(out, indent=1) + "\n```")
+    print(json.dumps(out, indent=1))
+    if any(str(v).startswith("failed") for v in out.values()):
+        sys.exit(1)
+    return out
+
+
+def run_doctor(studio=False):
+    """Preflight check of the runner: FFmpeg filters, the caption font, TTS and image libraries.
+    Prints what is missing and what the fallback will be, never stops the run on its own."""
+    import shutil
+    import subprocess
+
+    from common import FONT_FILE
+
+    checks = {}
+    ff = shutil.which("ffmpeg")
+    checks["ffmpeg"] = bool(ff)
+    if ff:
+        filters = subprocess.run([ff, "-hide_banner", "-filters"], capture_output=True, text=True).stdout
+        for f in ("zoompan", "ass", "drawtext", "sidechaincompress", "tpad"):
+            checks[f"ffmpeg filter {f}"] = f" {f} " in filters
+        enc = subprocess.run([ff, "-hide_banner", "-encoders"], capture_output=True, text=True).stdout
+        checks["ffmpeg libx264"] = "libx264" in enc
+        checks["ffmpeg aac"] = " aac " in enc
+    checks["caption font"] = Path(FONT_FILE).exists()
+    if studio:
+        checks["espeak-ng (TTS fallback)"] = bool(shutil.which("espeak-ng") or shutil.which("espeak"))
+        for mod in ("edge_tts", "PIL"):
+            try:
+                __import__(mod)
+                checks[f"python {mod}"] = True
+            except ImportError:
+                checks[f"python {mod}"] = False
+    bad = [k for k, v in checks.items() if not v]
+    lines = [f"* {'✅' if v else '❌'} {k}" for k, v in checks.items()]
+    gh_summary("### Runner check\n" + "\n".join(lines))
+    print(json.dumps(checks, indent=1))
+    if bad:
+        log.warning("missing on this runner: %s", ", ".join(bad))
+    return checks
+
+
 # ======================================================================== selftest
 def selftest():
     import tempfile
@@ -592,9 +695,74 @@ def selftest():
         res = parse_rules(p, rules)
         assert expect in json.dumps(res["rules_patch"]), (p, res)
     print("rule parser ok")
+    selftest_phase3(rules)
     selftest_phase2(tmp, rules)
     print(f"SELFTEST OK ({tmp})")
     return 0
+
+
+def selftest_phase3(rules):
+    """Offline checks of the Phase 3 pieces: streamer batches, custom tags, dashboard state translation."""
+    import common
+    import dashboard_state
+    import ml_learner
+    import watcher
+
+    # rotating batches: every streamer is covered once per cycle, never more than batch_size per run
+    r = json.loads(json.dumps(rules))
+    os.environ.pop("AC_WATCH_BATCH", None)
+    streamers = [{"name": f"S{i}", "twitch": f"s{i}", "enabled": True} for i in range(18)]
+    r.setdefault("watcher", {}).update({"batch_size": 5, "rotation_minutes": 60})
+    seen = []
+    orig = watcher.load_streamers
+    watcher.load_streamers = lambda: streamers
+    try:
+        for hour in range(4):
+            batch, idx, count = watcher.batch_streamers(r, now=1_700_000_000 - 1_700_000_000 % 14400 + hour * 3600)
+            assert count == 4 and len(batch) <= 5, (count, len(batch))
+            seen += [s["name"] for s in batch]
+    finally:
+        watcher.load_streamers = orig
+    assert sorted(seen) == sorted(s["name"] for s in streamers), seen
+    # custom tags: sanitised, de-duplicated, built-ins refused
+    tags = common.custom_tags({"feedback": {"custom_tags": [{"tag": "cringe!!", "key": "Q", "polarity": -1},
+                                                            {"tag": "#Cringe"}, {"tag": "#Haram"},
+                                                            {"tag": "#Wholesome", "key": "w", "polarity": 5}]}})
+    assert tags == [{"tag": "#cringe", "key": "q", "polarity": -1}, {"tag": "#Wholesome", "key": "w", "polarity": 1}], tags
+    # the taste model learns from a custom tag
+    orig_ct = common.custom_tags
+    common.custom_tags = lambda rules=None: tags
+    try:
+        st = ml_learner.default_state()
+        clip = {"id": 2, "kind": "stream", "streamer": "CaseOh", "platform_label": "Twitch", "peak_type": "both",
+                "traits": {"final_duration": 30, "hour_utc": 20}}
+        before = ml_learner.score(st, clip)
+        for _ in range(4):
+            ml_learner.learn_event(st, clip, {"action": "tag", "tags": ["#cringe"]})
+        assert ml_learner.score(st, clip) < before and st["custom_tags"]["#cringe"] == 4, st.get("custom_tags")
+    finally:
+        common.custom_tags = orig_ct
+    # dashboard decisions -> triage events, each applied exactly once
+    dec = {"clips": {"5": {"action": "accept", "ts": 100, "variant": 3, "variant_ts": 100,
+                           "tags": [{"tag": "#Banger", "ts": 99}]},
+                     "6": {"action": "reject", "ts": 101, "reason": "swipe_left"}, "x": {"action": "accept"}}}
+    ctl = {"autopilot": {"value": True, "ts": 102}, "order": {"value": [6, 5], "ts": 103},
+           "custom_tags": {"value": [{"tag": "#Cringe", "key": "q", "polarity": -1}], "ts": 104},
+           "rules": {"value": {"session": {"max_clips_per_session": 3}, "bogus": 1, "rules_version": 1}, "ts": 105},
+           "poster_enabled": {"value": True, "ts": 106},
+           "evolution": {"p1": {"decision": "approve", "ts": 107}},
+           "channels": {"mc": {"name": "MC", "mode": "studio", "ts": 108}}}
+    events, patch, streamers_new, applied = dashboard_state.events_from(dec, ctl, {"clips": {}, "control": {}})
+    acts = [e["action"] for e in events]
+    assert acts == ["tag", "sound", "accept", "reject", "mode", "reorder", "evolution", "channel_add"], acts
+    assert patch["session"]["max_clips_per_session"] == 3 and "bogus" not in patch and "rules_version" not in patch
+    assert patch["poster"]["enabled"] is True and patch["feedback"]["custom_tags"][0]["tag"] == "#Cringe", patch
+    again, patch2, _, _ = dashboard_state.events_from(dec, ctl, applied)
+    assert again == [] and patch2 == {}, (again, patch2)
+    dec["clips"]["5"].update({"action": "unqueue", "ts": 200})
+    later, _, _, _ = dashboard_state.events_from(dec, ctl, applied)
+    assert [e["action"] for e in later] == ["unqueue"], later
+    print("phase 3 ok (rotating streamer batches, custom tags + learning, dashboard state applied once)")
 
 
 def selftest_phase2(tmp, rules):
@@ -711,7 +879,9 @@ def selftest_phase2(tmp, rules):
 def main():
     parser = argparse.ArgumentParser(description="Auto-Clipper (GitHub Actions edition)")
     parser.add_argument("command", choices=["session", "prompt", "recut", "daily", "weekly", "commit", "regenerate",
-                                            "selftest", "watcher", "triage", "schedule", "studio", "evolve"])
+                                            "selftest", "watcher", "triage", "schedule", "studio", "evolve", "backup",
+                                            "warm", "doctor"])
+    parser.add_argument("--studio", action="store_true", help="doctor: also check the studio tools")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--force", default=None, help="schedule: post CLIP_ID:PLATFORM now")
     parser.add_argument("--count", type=int, default=None)
@@ -754,6 +924,12 @@ def main():
         run_studio(args.count, args.jobs)
     elif args.command == "evolve":
         run_evolve()
+    elif args.command == "backup":
+        run_backup()
+    elif args.command == "warm":
+        run_warm()
+    elif args.command == "doctor":
+        run_doctor(args.studio)
 
 
 if __name__ == "__main__":

@@ -1,5 +1,6 @@
-# The posting brain. Runs when the dashboard saves swipes (a push to data/inbox/), every 30 minutes on a public
-# repo (or hourly 11:00-23:59 UTC on a private repo, to save free minutes), and after every recording or studio run.
+# The posting brain. Applies what you did in the dashboard (saved instantly in your Hugging Face dataset, or older
+# inbox files), re-ranks the queue and posts at UK/US peak slots. Runs on a schedule (every 30 minutes on a public
+# repo, 6 times a day on a private one) and after every recording or studio run.
 #   1. triage   : applies your swipes, tags, sound picks, vault decisions and mode switches; trains the taste model
 #   2. schedule : Auto-Pilot top-up, queue re-rank, and posting at the predicted UK/US peak slots (3-4 per day per
 #                 platform, only when "poster.enabled" is on)
@@ -32,7 +33,7 @@ concurrency:
 jobs:
   queue:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 12
     env:
       GITHUB_TOKEN: ${{ github.token }}
       GH_TOKEN: ${{ github.token }}
@@ -61,6 +62,8 @@ jobs:
       AC_POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
       AC_ALL_SECRETS: ${{ toJSON(secrets) }}
     steps:
+      - name: Start the 12-minute clock
+        run: echo "AC_JOB_DEADLINE=$(( $(date +%s) + 570 ))" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
@@ -81,14 +84,14 @@ jobs:
           mkdir -p "$RUNNER_TEMP/handoff"
           cp "$RUNNER_TEMP/ac/recut_jobs.json" "$RUNNER_TEMP/handoff/recut_jobs.json" 2>/dev/null || echo "[]" > "$RUNNER_TEMP/handoff/recut_jobs.json"
           cp "$RUNNER_TEMP/ac/studio_jobs.json" "$RUNNER_TEMP/handoff/studio_jobs.json" 2>/dev/null || echo "[]" > "$RUNNER_TEMP/handoff/studio_jobs.json"
-      - name: Save triage to the repo
+      - name: Save triage
         run: python autoclipper/main.py commit --message "triage ${{ github.run_id }}"
       - name: Schedule and post
         env:
           FORCE: ${{ inputs.force }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
         run: python autoclipper/main.py schedule $DRY ${FORCE:+--force "$FORCE"}
-      - name: Save the queue to the repo
+      - name: Save the queue
         if: always()
         run: python autoclipper/main.py commit --message "schedule ${{ github.run_id }}"
       - name: Hand re-edits to the heavy workflows
