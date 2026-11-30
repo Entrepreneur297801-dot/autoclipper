@@ -1,8 +1,53 @@
 {
- "generated": 1796037111.1824381,
+ "generated": 1796037113.9178698,
  "mode": "manual",
  "poster_enabled": false,
  "items": [
+  {
+   "clip_id": 603234130,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "Lacy",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603234130.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603234130.mp4",
+   "ml_score": 0.8327,
+   "rank": 0,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796036658.953,
+   "sound_variant": null,
+   "next": {
+    "youtube": 1796040000.0,
+    "tiktok": 1796040000.0,
+    "instagram": 1796040000.0
+   },
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
   {
    "clip_id": 603435791,
    "kind": "studio",
@@ -14,7 +59,7 @@
    "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603435791.jpg",
    "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603435791.mp4",
    "ml_score": 0.7673,
-   "rank": 0,
+   "rank": 1,
    "pin": null,
    "auto": false,
    "queued_at": 1796034501.183,
@@ -59,52 +104,11 @@
    "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603435790.jpg",
    "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603435790.mp4",
    "ml_score": 0.758,
-   "rank": 1,
+   "rank": 2,
    "pin": null,
    "auto": false,
    "queued_at": 1796034506.21,
    "sound_variant": 1,
-   "next": null,
-   "targets": {
-    "youtube": {
-     "status": "pending",
-     "at": null,
-     "url": null,
-     "error": null,
-     "privacy": null
-    },
-    "tiktok": {
-     "status": "pending",
-     "at": null,
-     "url": null,
-     "error": null,
-     "privacy": null
-    },
-    "instagram": {
-     "status": "pending",
-     "at": null,
-     "url": null,
-     "error": null,
-     "privacy": null
-    }
-   }
-  },
-  {
-   "clip_id": 603234130,
-   "kind": "stream",
-   "channel": "main",
-   "streamer": "Lacy",
-   "platform_label": "Twitch",
-   "sub_niche": null,
-   "title": null,
-   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603234130.jpg",
-   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603234130.mp4",
-   "ml_score": 0.8327,
-   "rank": null,
-   "pin": null,
-   "auto": false,
-   "queued_at": 1796036658.953,
-   "sound_variant": null,
    "next": null,
    "targets": {
     "youtube": {
@@ -141,7 +145,7 @@
    "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603184782.jpg",
    "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603184782.mp4",
    "ml_score": 0.7874,
-   "rank": null,
+   "rank": 3,
    "pin": null,
    "auto": false,
    "queued_at": 1796036660.321,
