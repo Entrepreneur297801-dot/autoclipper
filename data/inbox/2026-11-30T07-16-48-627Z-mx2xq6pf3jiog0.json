@@ -1,0 +1,11 @@
+{
+ "events": [
+  {
+   "id": "mx2xq0j53pdlkg",
+   "ts": 1796023000.625,
+   "action": "mode",
+   "autopilot": true
+  }
+ ],
+ "client": "dashboard-p2"
+}
