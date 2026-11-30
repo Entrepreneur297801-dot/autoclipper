@@ -1,57 +1,61 @@
 {
  "version": 2,
  "created": 1796032832.525271,
- "updated": 1796032833.3006513,
- "n_updates": 35,
- "bias": 0.015755,
+ "updated": 1796032892.0923405,
+ "n_updates": 38,
+ "bias": 0.033979,
  "weights": {
-  "layout:vertical_blur": -0.033464,
-  "captions:on": -0.033464,
-  "kind:stream": 0.078965,
-  "streamer:CaseOh": 0.144244,
+  "layout:vertical_blur": 0.010157,
+  "captions:on": 0.010157,
+  "kind:stream": 0.123219,
+  "streamer:CaseOh": 0.195598,
   "src:twitch": 0.078965,
-  "peak:both": 0.001379,
-  "score:mid": 0.122782,
-  "hour:04-07": 0.119071,
-  "muted:none": 0.098148,
-  "len:>50s": 0.040123,
-  "lang:en": 0.078965,
-  "peak:chat": 0.086775,
-  "score:very_high": -0.042305,
+  "peak:both": 0.025266,
+  "score:mid": 0.161492,
+  "hour:04-07": 0.164553,
+  "muted:none": 0.144115,
+  "len:>50s": 0.084028,
+  "lang:en": 0.123219,
+  "peak:chat": 0.115971,
+  "score:very_high": -0.026453,
   "streamer:JasonTheWeen": -0.005553,
   "muted:few": -0.03242,
   "streamer:Lacy": -0.086399,
   "streamer:hasanabi": 0.014465,
   "streamer:zackrawrr": -0.017627,
-  "hour:00-03": -0.059741
+  "hour:00-03": -0.059741,
+  "channel:main": 0.069613,
+  "src:Twitch": 0.069613
  },
  "counts": {
-  "layout:vertical_blur": 34,
-  "captions:on": 34,
-  "kind:stream": 32,
-  "streamer:CaseOh": 18,
+  "layout:vertical_blur": 37,
+  "captions:on": 37,
+  "kind:stream": 35,
+  "streamer:CaseOh": 21,
   "src:twitch": 32,
-  "peak:both": 6,
-  "score:mid": 12,
-  "hour:04-07": 29,
-  "muted:none": 28,
-  "len:>50s": 33,
-  "lang:en": 32,
-  "peak:chat": 26,
-  "score:very_high": 20,
+  "peak:both": 7,
+  "score:mid": 14,
+  "hour:04-07": 32,
+  "muted:none": 31,
+  "len:>50s": 36,
+  "lang:en": 35,
+  "peak:chat": 28,
+  "score:very_high": 21,
   "streamer:JasonTheWeen": 9,
   "muted:few": 4,
   "streamer:Lacy": 3,
   "streamer:hasanabi": 1,
   "streamer:zackrawrr": 1,
-  "hour:00-03": 3
+  "hour:00-03": 3,
+  "channel:main": 3,
+  "src:Twitch": 3
  },
  "sound": {
   "kind:stream": {
-   "1": 7.034
+   "1": 7.8752
   },
   "streamer:CaseOh": {
-   "1": 5.1026
+   "1": 6.1124
   },
   "streamer:JasonTheWeen": {
    "1": 2.3543
@@ -322,6 +326,27 @@
    "w": 1.0,
    "p": 0.694,
    "note": "reject #603234130"
+  },
+  {
+   "ts": 1796032892,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.653,
+   "note": "accept #603302190"
+  },
+  {
+   "ts": 1796032892,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.719,
+   "note": "accept #603302188"
+  },
+  {
+   "ts": 1796032892,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.717,
+   "note": "accept #603302187"
   }
  ]
 }

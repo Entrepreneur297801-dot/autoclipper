@@ -1,8 +1,49 @@
 {
- "generated": 1796032847.598442,
+ "generated": 1796032893.211446,
  "mode": "manual",
  "poster_enabled": false,
  "items": [
+  {
+   "clip_id": 603302188,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "CaseOh",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603302188.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603302188.mp4",
+   "ml_score": 0.7868,
+   "rank": null,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796032830.158,
+   "sound_variant": 1,
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
   {
    "clip_id": 603302190,
    "kind": "stream",
@@ -13,17 +54,54 @@
    "title": null,
    "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603302190.jpg",
    "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603302190.mp4",
-   "ml_score": 0.6531,
-   "rank": 0,
+   "ml_score": 0.7712,
+   "rank": null,
    "pin": null,
    "auto": false,
    "queued_at": 1796023050.375,
    "sound_variant": 1,
-   "next": {
-    "youtube": 1796040000.0,
-    "tiktok": 1796040000.0,
-    "instagram": 1796040000.0
-   },
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 603302187,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "CaseOh",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603302187.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603302187.mp4",
+   "ml_score": 0.7536,
+   "rank": null,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796032830.907,
+   "sound_variant": 1,
+   "next": null,
    "targets": {
     "youtube": {
      "status": "pending",
@@ -58,8 +136,8 @@
    "title": null,
    "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603234127.jpg",
    "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603234127.mp4",
-   "ml_score": 0.6042,
-   "rank": 1,
+   "ml_score": 0.7184,
+   "rank": null,
    "pin": null,
    "auto": false,
    "queued_at": 1796031428.571,
@@ -99,8 +177,8 @@
    "title": null,
    "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603234150.jpg",
    "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603234150.mp4",
-   "ml_score": 0.5994,
-   "rank": 2,
+   "ml_score": 0.7144,
+   "rank": null,
    "pin": null,
    "auto": false,
    "queued_at": 1796031422.655,
@@ -140,8 +218,8 @@
    "title": null,
    "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603184783.jpg",
    "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603184783.mp4",
-   "ml_score": 0.5558,
-   "rank": 3,
+   "ml_score": 0.6665,
+   "rank": null,
    "pin": null,
    "auto": false,
    "queued_at": 1796031431.687,
