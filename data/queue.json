@@ -1,5 +1,5 @@
 {
- "generated": 1796034545.5984223,
+ "generated": 1796034547.551666,
  "mode": "manual",
  "poster_enabled": false,
  "items": [
@@ -14,12 +14,16 @@
    "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603435791.jpg",
    "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603435791.mp4",
    "ml_score": 0.7435,
-   "rank": null,
+   "rank": 0,
    "pin": null,
    "auto": false,
    "queued_at": 1796034501.183,
    "sound_variant": 1,
-   "next": null,
+   "next": {
+    "youtube": 1796040000.0,
+    "tiktok": 1796040000.0,
+    "instagram": 1796040000.0
+   },
    "targets": {
     "youtube": {
      "status": "pending",
@@ -55,7 +59,7 @@
    "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603435790.jpg",
    "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603435790.mp4",
    "ml_score": 0.7336,
-   "rank": null,
+   "rank": 1,
    "pin": null,
    "auto": false,
    "queued_at": 1796034506.21,
