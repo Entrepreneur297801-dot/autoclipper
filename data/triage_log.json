@@ -1,5 +1,16 @@
 [
  {
+  "ts": 1796032997.5868664,
+  "events": 2,
+  "files": 1,
+  "recut_jobs": 0,
+  "studio_jobs": 0,
+  "autopilot_queued": [],
+  "rescored": 0,
+  "notes": [],
+  "run_id": "46396244936"
+ },
+ {
   "ts": 1796032946.3676455,
   "events": 4,
   "files": 1,
