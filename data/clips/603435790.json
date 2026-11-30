@@ -44,13 +44,14 @@
  "sub_niche": "mm2-detective-fail",
  "platform_label": "AI Studio",
  "source_channel": null,
- "triage": "pending",
- "triage_ts": 1796039480.03,
- "triage_reason": null,
+ "triage": "rejected",
+ "triage_ts": 1796039637.615,
+ "triage_reason": "#Badstorywriting, #Badstyle, #Notentertaining",
  "triage_source": "you",
  "tags": [
   "#Badstorywriting",
-  "#Badstyle"
+  "#Badstyle",
+  "#Notentertaining"
  ],
  "sound_variant": 3,
  "sfx_variants": [

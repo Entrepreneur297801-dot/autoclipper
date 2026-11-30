@@ -44,11 +44,14 @@
  "sub_niche": "glitched-obby-panic",
  "platform_label": "AI Studio",
  "source_channel": null,
- "triage": "pending",
- "triage_ts": null,
- "triage_reason": null,
- "triage_source": null,
- "tags": null,
+ "triage": "rejected",
+ "triage_ts": 1796039671.616,
+ "triage_reason": "#Badstorywriting, #Badstyle",
+ "triage_source": "you",
+ "tags": [
+  "#Badstorywriting",
+  "#Badstyle"
+ ],
  "sound_variant": 1,
  "sfx_variants": [
   {

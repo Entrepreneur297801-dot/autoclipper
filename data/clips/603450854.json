@@ -44,12 +44,15 @@
  "sub_niche": "adopt-me-scammer-karma",
  "platform_label": "AI Studio",
  "source_channel": null,
- "triage": "pending",
- "triage_ts": null,
- "triage_reason": null,
- "triage_source": null,
- "tags": null,
- "sound_variant": 1,
+ "triage": "rejected",
+ "triage_ts": 1796040003.166,
+ "triage_reason": "#Badstorywriting, #Badstyle",
+ "triage_source": "you",
+ "tags": [
+  "#Badstorywriting",
+  "#Badstyle"
+ ],
+ "sound_variant": 5,
  "sfx_variants": [
   {
    "n": 1,

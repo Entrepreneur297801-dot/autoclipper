@@ -1,7 +1,7 @@
 {
- "updated": 1796039629.1519885,
- "n_updates": 50,
- "bias": -0.006467,
+ "updated": 1796043563.0468361,
+ "n_updates": 63,
+ "bias": -0.061725,
  "likes": [
   {
    "feature": "src:twitch",
@@ -9,27 +9,7 @@
    "n": 32
   },
   {
-   "feature": "tech:bounce",
-   "weight": 0.059,
-   "n": 2
-  },
-  {
    "feature": "var:ending=everyone_wins",
-   "weight": 0.059,
-   "n": 2
-  },
-  {
-   "feature": "var:voice_energy=chaotic",
-   "weight": 0.059,
-   "n": 2
-  },
-  {
-   "feature": "var:twist_timing=middle",
-   "weight": 0.059,
-   "n": 2
-  },
-  {
-   "feature": "var:escalation_speed=instant_chaos",
    "weight": 0.059,
    "n": 2
   },
@@ -59,71 +39,91 @@
    "n": 42
   },
   {
-   "feature": "lang:en",
-   "weight": 0.035,
-   "n": 47
+   "feature": "streamer:JasonTheWeen",
+   "weight": 0.032,
+   "n": 10
+  },
+  {
+   "feature": "streamer:CaseOh",
+   "weight": 0.03,
+   "n": 26
+  },
+  {
+   "feature": "peak:chat",
+   "weight": 0.026,
+   "n": 34
+  },
+  {
+   "feature": "muted:none",
+   "weight": 0.024,
+   "n": 37
+  },
+  {
+   "feature": "peak:both",
+   "weight": 0.021,
+   "n": 8
   }
  ],
  "dislikes": [
   {
+   "feature": "tech:pan",
+   "weight": -0.25,
+   "n": 16
+  },
+  {
    "feature": "captions:on",
-   "weight": -0.076,
-   "n": 49
+   "weight": -0.19,
+   "n": 62
   },
   {
-   "feature": "layout:vertical_blur",
-   "weight": -0.076,
-   "n": 44
+   "feature": "kind:studio",
+   "weight": -0.183,
+   "n": 18
   },
   {
-   "feature": "style:experiment",
-   "weight": -0.073,
-   "n": 2
+   "feature": "channel:roblox-stories",
+   "weight": -0.183,
+   "n": 18
   },
   {
-   "feature": "tech:punch_in",
-   "weight": -0.073,
-   "n": 2
+   "feature": "layout:vertical",
+   "weight": -0.183,
+   "n": 18
   },
   {
-   "feature": "tech:freeze",
-   "weight": -0.073,
-   "n": 2
+   "feature": "style:studio",
+   "weight": -0.183,
+   "n": 18
   },
   {
-   "feature": "niche:mm2-detective-fail",
-   "weight": -0.065,
-   "n": 3
+   "feature": "tech:still",
+   "weight": -0.183,
+   "n": 18
+  },
+  {
+   "feature": "tech:zoom_in",
+   "weight": -0.183,
+   "n": 18
+  },
+  {
+   "feature": "tech:shake",
+   "weight": -0.154,
+   "n": 15
   },
   {
    "feature": "var:hook_style=question_to_viewer",
-   "weight": -0.065,
-   "n": 3
-  },
-  {
-   "feature": "var:archetype=detective",
-   "weight": -0.065,
-   "n": 3
+   "weight": -0.147,
+   "n": 8
   },
   {
    "feature": "var:escalation_speed=medium",
-   "weight": -0.065,
-   "n": 3
-  },
-  {
-   "feature": "var:twist_timing=last_3_seconds",
-   "weight": -0.065,
-   "n": 3
-  },
-  {
-   "feature": "var:voice_energy=normal",
-   "weight": -0.065,
-   "n": 3
+   "weight": -0.123,
+   "n": 7
   },
   {
    "feature": "var:ending=role_reversal",
-   "weight": -0.065,
-   "n": 3
+   "weight": -0.123,
+   "n": 7
   }
  ],
  "sound": {
@@ -142,8 +142,9 @@
    "1": 0.5
   },
   "kind:studio": {
-   "1": 2.3248,
-   "3": 1.0
+   "1": 2.2551,
+   "3": 0.97,
+   "5": 1.0
   },
   "niche:fast-food-shift-wrong": {
    "1": 1.9405
@@ -151,6 +152,9 @@
   "niche:mm2-detective-fail": {
    "1": 0.485,
    "3": 1.0
+  },
+  "niche:adopt-me-scammer-karma": {
+   "5": 1.0
   }
  },
  "duration": {
@@ -170,102 +174,11 @@
   "wrong_streamer": 1
  },
  "custom_tags": {
-  "#Notentertaining": 1,
-  "#Badstorywriting": 1,
-  "#Badstyle": 1
+  "#Notentertaining": 2,
+  "#Badstorywriting": 4,
+  "#Badstyle": 4
  },
  "recent": [
-  {
-   "ts": 1796032833,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.815,
-   "note": "accept #603234127"
-  },
-  {
-   "ts": 1796032833,
-   "y": 0.35,
-   "w": 0.5,
-   "p": 0.802,
-   "note": "re-edit #603184793"
-  },
-  {
-   "ts": 1796032833,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.783,
-   "note": "accept #603184783"
-  },
-  {
-   "ts": 1796032833,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.786,
-   "note": "reject #603184782"
-  },
-  {
-   "ts": 1796032833,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.79,
-   "note": "accept #603302190"
-  },
-  {
-   "ts": 1796032833,
-   "y": 0.35,
-   "w": 0.5,
-   "p": 0.836,
-   "note": "re-edit #603302188"
-  },
-  {
-   "ts": 1796032833,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.8,
-   "note": "reject #603302187"
-  },
-  {
-   "ts": 1796032833,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.679,
-   "note": "accept #603234150"
-  },
-  {
-   "ts": 1796032833,
-   "y": 0.35,
-   "w": 0.5,
-   "p": 0.687,
-   "note": "re-edit #603234137"
-  },
-  {
-   "ts": 1796032833,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.694,
-   "note": "reject #603234130"
-  },
-  {
-   "ts": 1796032892,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.653,
-   "note": "accept #603302190"
-  },
-  {
-   "ts": 1796032892,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.719,
-   "note": "accept #603302188"
-  },
-  {
-   "ts": 1796032892,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.717,
-   "note": "accept #603302187"
-  },
   {
    "ts": 1796034545,
    "y": 1.0,
@@ -349,6 +262,97 @@
    "w": 1.0,
    "p": 0.515,
    "note": "#Badstyle #603435790"
+  },
+  {
+   "ts": 1796043563,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.355,
+   "note": "#Notentertaining #603435790"
+  },
+  {
+   "ts": 1796043563,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.261,
+   "note": "reject #603435790"
+  },
+  {
+   "ts": 1796043563,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.408,
+   "note": "#Badstorywriting #603472146"
+  },
+  {
+   "ts": 1796043563,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.285,
+   "note": "#Badstyle #603472146"
+  },
+  {
+   "ts": 1796043563,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.215,
+   "note": "reject #603472146"
+  },
+  {
+   "ts": 1796043563,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.222,
+   "note": "#Badstorywriting #603450854"
+  },
+  {
+   "ts": 1796043563,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.177,
+   "note": "#Badstyle #603450854"
+  },
+  {
+   "ts": 1796043563,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.147,
+   "note": "reject #603450854"
+  },
+  {
+   "ts": 1796043563,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.195,
+   "note": "#Badstorywriting #603472147"
+  },
+  {
+   "ts": 1796043563,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.161,
+   "note": "#Badstyle #603472147"
+  },
+  {
+   "ts": 1796043563,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.137,
+   "note": "reject #603472147"
+  },
+  {
+   "ts": 1796043563,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.115,
+   "note": "reject #603450853"
+  },
+  {
+   "ts": 1796043563,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.085,
+   "note": "reject #603450852"
   }
  ]
 }
