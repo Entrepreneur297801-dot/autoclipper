@@ -1,7 +1,7 @@
 {
- "generated": 1796034547.5494332,
+ "generated": 1796035573.1409743,
  "counts": {
-  "approved": 30,
+  "approved": 33,
   "rejected": 18
  },
  "rejections": [
@@ -318,7 +318,7 @@
   },
   {
    "day": "2026-11-30",
-   "approved": 19,
+   "approved": 22,
    "rejected": 9
   }
  ],
@@ -590,10 +590,10 @@
  ],
  "internal": {
   "triage": {
-   "pending": 22,
+   "pending": 25,
+   "reedit": 2,
    "rejected": 2,
-   "accepted": 2,
-   "reedit": 2
+   "accepted": 2
   },
   "by_streamer": [
    {
@@ -717,15 +717,15 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 2,
-    "approved": 2,
+    "clips": 5,
+    "approved": 5,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 0,
     "posted": 0,
     "score": 0.7,
-    "accept_rate": 100.0,
+    "accept_rate": 40.0,
     "approve_rate": 100.0
    },
    {
@@ -743,6 +743,19 @@
    }
   ],
   "by_sub_niche": [
+   {
+    "sub_niche": "adopt-me-scammer-karma",
+    "clips": 1,
+    "approved": 1,
+    "rejected": 0,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.7,
+    "accept_rate": 0.0,
+    "approve_rate": 100.0
+   },
    {
     "sub_niche": "fast-food-shift-wrong",
     "clips": 1,
@@ -770,6 +783,19 @@
     "approve_rate": 100.0
    },
    {
+    "sub_niche": "noob-vs-pro-twist",
+    "clips": 1,
+    "approved": 1,
+    "rejected": 0,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.7,
+    "accept_rate": 0.0,
+    "approve_rate": 100.0
+   },
+   {
     "sub_niche": "stream_clips",
     "clips": 44,
     "approved": 26,
@@ -781,6 +807,19 @@
     "score": 0.7,
     "accept_rate": 0.0,
     "approve_rate": 59.1
+   },
+   {
+    "sub_niche": "strict-detention-chaos",
+    "clips": 1,
+    "approved": 1,
+    "rejected": 0,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.7,
+    "accept_rate": 0.0,
+    "approve_rate": 100.0
    }
   ],
   "by_hour_utc": [
@@ -851,15 +890,15 @@
    },
    {
     "hour": 10,
-    "clips": 2,
-    "approved": 2,
+    "clips": 5,
+    "approved": 5,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 0,
     "posted": 0,
     "score": 0.7,
-    "accept_rate": 100.0,
+    "accept_rate": 40.0,
     "approve_rate": 100.0
    },
    {
@@ -918,15 +957,15 @@
    },
    {
     "kind": "studio",
-    "clips": 2,
-    "approved": 2,
+    "clips": 5,
+    "approved": 5,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 0,
     "posted": 0,
     "score": 0.7,
-    "accept_rate": 100.0,
+    "accept_rate": 40.0,
     "approve_rate": 100.0
    }
   ],
@@ -937,14 +976,14 @@
     "by_gate": 14
    },
    {
-    "reason": "audio:mostly_muted",
-    "n": 2,
-    "by_gate": 2
-   },
-   {
     "reason": "swipe_left",
     "n": 2,
     "by_you": 2
+   },
+   {
+    "reason": "audio:mostly_muted",
+    "n": 2,
+    "by_gate": 2
    },
    {
     "reason": "visual:gambling",
