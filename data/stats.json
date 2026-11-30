@@ -1,7 +1,7 @@
 {
- "generated": 1796035955.0529492,
+ "generated": 1796037074.1396577,
  "counts": {
-  "approved": 33,
+  "approved": 35,
   "rejected": 18
  },
  "rejections": [
@@ -318,7 +318,7 @@
   },
   {
    "day": "2026-11-30",
-   "approved": 22,
+   "approved": 24,
    "rejected": 9
   }
  ],
@@ -615,7 +615,7 @@
  ],
  "internal": {
   "triage": {
-   "pending": 25,
+   "pending": 27,
    "rejected": 2,
    "accepted": 2,
    "reedit": 2
@@ -742,15 +742,15 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 5,
-    "approved": 5,
+    "clips": 7,
+    "approved": 7,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 0,
     "posted": 0,
     "score": 0.7,
-    "accept_rate": 40.0,
+    "accept_rate": 28.6,
     "approve_rate": 100.0
    },
    {
@@ -795,6 +795,19 @@
     "approve_rate": 100.0
    },
    {
+    "sub_niche": "glitched-obby-panic",
+    "clips": 1,
+    "approved": 1,
+    "rejected": 0,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.7,
+    "accept_rate": 0.0,
+    "approve_rate": 100.0
+   },
+   {
     "sub_niche": "mm2-detective-fail",
     "clips": 1,
     "approved": 1,
@@ -809,6 +822,19 @@
    },
    {
     "sub_niche": "noob-vs-pro-twist",
+    "clips": 1,
+    "approved": 1,
+    "rejected": 0,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.7,
+    "accept_rate": 0.0,
+    "approve_rate": 100.0
+   },
+   {
+    "sub_niche": "pacifist-in-chaos-server",
     "clips": 1,
     "approved": 1,
     "rejected": 0,
@@ -927,6 +953,19 @@
     "approve_rate": 100.0
    },
    {
+    "hour": 11,
+    "clips": 2,
+    "approved": 2,
+    "rejected": 0,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.7,
+    "accept_rate": 0.0,
+    "approve_rate": 100.0
+   },
+   {
     "hour": 21,
     "clips": 8,
     "approved": 2,
@@ -982,15 +1021,15 @@
    },
    {
     "kind": "studio",
-    "clips": 5,
-    "approved": 5,
+    "clips": 7,
+    "approved": 7,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 0,
     "posted": 0,
     "score": 0.7,
-    "accept_rate": 40.0,
+    "accept_rate": 28.6,
     "approve_rate": 100.0
    }
   ],

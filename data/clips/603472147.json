@@ -1,0 +1,233 @@
+{
+ "id": 603472147,
+ "parent_id": null,
+ "streamer": null,
+ "platform": "studio",
+ "session_id": null,
+ "start_ts": null,
+ "end_ts": null,
+ "peak_ts": null,
+ "score": 0.0,
+ "audio_z": null,
+ "chat_z": null,
+ "peak_type": "story",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "flags": {}
+ },
+ "transcript": "Just a normal, peaceful day in Roblox. A calm, peaceful day in the server... right? Out of the way! I'm driving a shopping cart at maximum speed! Someone turned all the floors into bouncy pads! The cookies were so calming the whole server sat down in silence. Friends, maybe we could all take one deep breath. Wow... being calm is kind of nice.",
+ "mutes": null,
+ "traits": {
+  "final_duration": 28.67,
+  "hour_utc": 11,
+  "shots": 7,
+  "language": "en"
+ },
+ "render_spec": {
+  "layout": "vertical",
+  "captions": true
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1796036946.4978921,
+ "updated": 1796037072.3825355,
+ "posted": 0,
+ "source_url": null,
+ "source_start": null,
+ "source_end": null,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603472147.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603472147.jpg",
+ "run_id": null,
+ "kind": "studio",
+ "channel": "roblox-stories",
+ "sub_niche": "pacifist-in-chaos-server",
+ "platform_label": "AI Studio",
+ "source_channel": null,
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603472147_1.m4a",
+   "plan": [
+    {
+     "t": 3.83,
+     "sound": "whoosh"
+    },
+    {
+     "t": 7.83,
+     "sound": "whoosh"
+    },
+    {
+     "t": 16.17,
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603472147_2.m4a",
+   "plan": [
+    {
+     "t": 3.83,
+     "sound": "whoosh"
+    },
+    {
+     "t": 7.83,
+     "sound": "whoosh"
+    },
+    {
+     "t": 12.7,
+     "sound": "bonk"
+    },
+    {
+     "t": 15.57,
+     "sound": "oof"
+    },
+    {
+     "t": 25.1,
+     "sound": "bonk"
+    },
+    {
+     "t": 26.77,
+     "sound": "oof"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603472147_3.m4a",
+   "plan": [
+    {
+     "t": 15.57,
+     "sound": "applause"
+    },
+    {
+     "t": 26.77,
+     "sound": "applause"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603472147_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 16.27,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603472147_5.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 3.83,
+     "sound": "whoosh"
+    },
+    {
+     "t": 7.83,
+     "sound": "whoosh"
+    },
+    {
+     "t": 15.57,
+     "sound": "applause"
+    },
+    {
+     "t": 25.1,
+     "sound": "bonk"
+    },
+    {
+     "t": 26.77,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "studio",
+  "techniques": [
+   "bounce",
+   "pan",
+   "still",
+   "zoom_in"
+  ],
+  "shots": 7,
+  "gap": 0.22,
+  "intensity": 1.0,
+  "captions": true
+ },
+ "ml_score": 0.6792,
+ "queue": null,
+ "mute_terms": null,
+ "halal_review": null,
+ "studio": {
+  "title": "Calmest Player In The Craziest Server",
+  "logline": "A calm, polite player joins the most chaotic server and politely calms everyone down.",
+  "hook": "Just a normal, peaceful day in Roblox.",
+  "subniche_name": "Peaceful Pacifist in Chaos Server",
+  "variables": {
+   "hook_style": "fake_out_calm",
+   "archetype": "pacifist",
+   "escalation_speed": "slow_burn",
+   "twist_timing": "middle",
+   "voice_energy": "calm",
+   "ending": "wholesome_lesson"
+  },
+  "provider": "builtin",
+  "image_source": [
+   "offline"
+  ],
+  "voice_engine": [
+   "edge-tts"
+  ],
+  "characters": [
+   "Turbo",
+   "Narrator",
+   "Noob",
+   "Zen"
+  ],
+  "shots": 7,
+  "dropped_shots": [],
+  "assets_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/shots.json",
+  "script_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/script.json",
+  "asset_prefix": "studio_assets/603472147",
+  "asset_urls": {
+   "img00.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/img00.jpg",
+   "voice00.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/voice00.mp3",
+   "img01.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/img01.jpg",
+   "voice01.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/voice01.mp3",
+   "img02.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/img02.jpg",
+   "voice02.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/voice02.mp3",
+   "img03.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/img03.jpg",
+   "voice03.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/voice03.mp3",
+   "img04.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/img04.jpg",
+   "voice04.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/voice04.mp3",
+   "img05.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/img05.jpg",
+   "voice05.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/voice05.mp3",
+   "img06.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/img06.jpg",
+   "voice06.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/voice06.mp3",
+   "script.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/script.json",
+   "shots.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/603472147/shots.json"
+  }
+ }
+}
