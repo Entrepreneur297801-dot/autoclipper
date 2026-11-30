@@ -1,0 +1,53 @@
+{
+ "events": [
+  {
+   "id": "mx337rpj2dnhm9",
+   "ts": 1796032227.079,
+   "action": "accept",
+   "clip_id": 603302190,
+   "variant": 1,
+   "tags": []
+  },
+  {
+   "id": "mx337t94ap38sf",
+   "ts": 1796032229.08,
+   "action": "reedit",
+   "clip_id": 603302188,
+   "tags": [],
+   "prompt": ""
+  },
+  {
+   "id": "mx337uoy4axqhq",
+   "ts": 1796032230.946,
+   "action": "reject",
+   "clip_id": 603302187,
+   "tags": [],
+   "reason": "swipe_left"
+  },
+  {
+   "id": "mx337vvziz72be",
+   "ts": 1796032232.495,
+   "action": "accept",
+   "clip_id": 603234150,
+   "variant": 1,
+   "tags": []
+  },
+  {
+   "id": "mx337yg54w6ar6",
+   "ts": 1796032235.813,
+   "action": "reedit",
+   "clip_id": 603234137,
+   "tags": [],
+   "prompt": ""
+  },
+  {
+   "id": "mx33802f9bancy",
+   "ts": 1796032237.912,
+   "action": "reject",
+   "clip_id": 603234130,
+   "tags": [],
+   "reason": "swipe_left"
+  }
+ ],
+ "client": "dashboard-p2"
+}
