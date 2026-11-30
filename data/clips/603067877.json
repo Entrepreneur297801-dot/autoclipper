@@ -1,0 +1,90 @@
+{
+ "id": 603067877,
+ "parent_id": null,
+ "streamer": "Lacy",
+ "platform": "twitch",
+ "session_id": "20261129235316",
+ "start_ts": 1795996438.0,
+ "end_ts": 1795996478.0,
+ "peak_ts": 1795996460.0,
+ "score": 11.111555186839295,
+ "audio_z": 0.25500258803367615,
+ "chat_z": 9.633296828331932,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 311.5,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "muted_fraction": 0.304,
+  "music_windows": 20,
+  "music_fraction": 0.247,
+  "muted_words": 2,
+  "elapsed_s": 341.2
+ },
+ "transcript": "Come on five stars by the way. Oh ***** Oh **** 3 .20 miles away, we are gonna be cruising all the thunderstorm Scary night 505 a .m. Wait, can I use my phone? Wait, I can call scooter rows. Oh, you already know let's get a real bike It's been delivered Oh What the heck's not marked on the map I can't get off of it. I can't get off this okay. Yeah, this",
+ "mutes": [
+  {
+   "s": 4.55,
+   "e": 5.43,
+   "text": "***"
+  },
+  {
+   "s": 6.41,
+   "e": 7.67,
+   "text": "***"
+  }
+ ],
+ "traits": {
+  "streamer": "Lacy",
+  "platform": "twitch",
+  "score": 11.112,
+  "peak_type": "chat",
+  "hour_utc": 23,
+  "duration": 40.0,
+  "final_duration": 40.0,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 2,
+  "muted_fraction": 0.304
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1795996697.911043,
+ "updated": 1795997445.0979235,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/603067877.mp4",
+ "source_start": 1795996408.0,
+ "source_end": 1795996508.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603067877.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603067877.jpg",
+ "run_id": "46325532652"
+}

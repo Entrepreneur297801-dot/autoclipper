@@ -1,0 +1,95 @@
+{
+ "id": 603067898,
+ "parent_id": null,
+ "streamer": "JasonTheWeen",
+ "platform": "twitch",
+ "session_id": "20261129235316",
+ "start_ts": 1795997037.0,
+ "end_ts": 1795997077.0,
+ "peak_ts": 1795997059.0,
+ "score": 8.566991071043358,
+ "audio_z": 1.3860676685969033,
+ "chat_z": 6.512286202386891,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 305.7,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "muted_fraction": 0.31,
+  "music_windows": 22,
+  "music_fraction": 0.272,
+  "muted_words": 3,
+  "elapsed_s": 333.1
+ },
+ "transcript": "Get the Bugatti. I need to you didn't register it. Yeah, I did Paint jobs low quality got a painted elsewhere. So wait, we're really ***** I didn't even know that. Okay. Here. Let me let me get out of this and I gotta get on Lucia to do this Okay, let's go Where's this ***** at **** she all the way over there What's she doing? Oh, this is where I need to be though, right? Oh Oh, great.",
+ "mutes": [
+  {
+   "s": 10.7,
+   "e": 11.42,
+   "text": "***"
+  },
+  {
+   "s": 21.23,
+   "e": 21.75,
+   "text": "***"
+  },
+  {
+   "s": 23.23,
+   "e": 24.65,
+   "text": "***"
+  }
+ ],
+ "traits": {
+  "streamer": "JasonTheWeen",
+  "platform": "twitch",
+  "score": 8.567,
+  "peak_type": "chat",
+  "hour_utc": 0,
+  "duration": 40.0,
+  "final_duration": 40.0,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 3,
+  "muted_fraction": 0.31
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1795997307.395171,
+ "updated": 1795998535.1406577,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/603067898.mp4",
+ "source_start": 1795997007.0,
+ "source_end": 1795997107.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603067898.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603067898.jpg",
+ "run_id": "46325532652"
+}

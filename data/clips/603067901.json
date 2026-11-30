@@ -1,0 +1,92 @@
+{
+ "id": 603067901,
+ "parent_id": null,
+ "streamer": "JasonTheWeen",
+ "platform": "twitch",
+ "session_id": "20261129235316",
+ "start_ts": 1795997413.0,
+ "end_ts": 1795997453.0,
+ "peak_ts": 1795997435.0,
+ "score": 8.756919285667763,
+ "audio_z": 1.604488412539164,
+ "chat_z": 6.5122836661375105,
+ "peak_type": "chat",
+ "status": "rejected",
+ "reject_reason": "visual:awrah_immodesty",
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 17,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 322.2,
+   "hits": {
+    "awrah_immodesty": [
+     19.0,
+     20.0,
+     21.0,
+     22.0,
+     23.0,
+     24.0,
+     25.0,
+     26.0,
+     27.0,
+     28.0,
+     29.0,
+     30.0,
+     31.0,
+     32.0,
+     33.0,
+     34.0,
+     35.0
+    ]
+   }
+  },
+  "flagged_at_seconds": [
+   19.0,
+   20.0,
+   21.0,
+   22.0,
+   23.0,
+   24.0,
+   25.0,
+   26.0,
+   27.0,
+   28.0,
+   29.0,
+   30.0,
+   31.0,
+   32.0,
+   33.0,
+   34.0,
+   35.0
+  ]
+ },
+ "transcript": null,
+ "mutes": null,
+ "traits": {
+  "streamer": "JasonTheWeen",
+  "platform": "twitch",
+  "score": 8.757,
+  "peak_type": "chat",
+  "hour_utc": 0,
+  "duration": 40.0
+ },
+ "render_spec": null,
+ "language": null,
+ "retries": 0,
+ "created": 1795997604.0366037,
+ "updated": 1795998162.4510624,
+ "posted": 0,
+ "source_url": null,
+ "source_start": null,
+ "source_end": null,
+ "final_url": null,
+ "thumb_url": null,
+ "run_id": "46325532652"
+}
