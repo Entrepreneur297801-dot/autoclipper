@@ -1,0 +1,85 @@
+{
+ "events": [
+  {
+   "id": "mx32qgabc4owx5",
+   "ts": 1796031419.123,
+   "action": "accept",
+   "clip_id": 603302190,
+   "variant": 1,
+   "tags": []
+  },
+  {
+   "id": "mx32qh8its6pl3",
+   "ts": 1796031420.354,
+   "action": "accept",
+   "clip_id": 603302188,
+   "variant": 1,
+   "tags": []
+  },
+  {
+   "id": "mx32qi25y8147w",
+   "ts": 1796031421.421,
+   "action": "accept",
+   "clip_id": 603302187,
+   "variant": 1,
+   "tags": []
+  },
+  {
+   "id": "mx32qj0fav2wkl",
+   "ts": 1796031422.655,
+   "action": "accept",
+   "clip_id": 603234150,
+   "variant": 1,
+   "tags": []
+  },
+  {
+   "id": "mx32qk01z57dac",
+   "ts": 1796031423.937,
+   "action": "accept",
+   "clip_id": 603234137,
+   "variant": 1,
+   "tags": []
+  },
+  {
+   "id": "mx32qmjq6afbpy",
+   "ts": 1796031427.238,
+   "action": "reedit",
+   "clip_id": 603234130,
+   "tags": [],
+   "prompt": ""
+  },
+  {
+   "id": "mx32qnkrg95mhb",
+   "ts": 1796031428.571,
+   "action": "accept",
+   "clip_id": 603234127,
+   "variant": 1,
+   "tags": []
+  },
+  {
+   "id": "mx32qp7kljrbcf",
+   "ts": 1796031430.688,
+   "action": "reedit",
+   "clip_id": 603184793,
+   "tags": [],
+   "prompt": ""
+  },
+  {
+   "id": "mx32qpzblr34bd",
+   "ts": 1796031431.687,
+   "action": "accept",
+   "clip_id": 603184783,
+   "variant": 1,
+   "tags": []
+  },
+  {
+   "id": "mx32qsoizo30n8",
+   "ts": 1796031435.186,
+   "action": "reject",
+   "clip_id": 603184782,
+   "tags": [],
+   "reason": "swipe_left"
+  }
+ ],
+ "client": "dashboard-p2"
+}
