@@ -1,0 +1,244 @@
+{
+ "run_id": "46344897600",
+ "kind": "session",
+ "started": 1796008077.990225,
+ "ended": 1796011378.9510078,
+ "live": [
+  "CaseOh",
+  "JasonTheWeen",
+  "Lacy",
+  "NickEh30",
+  "StableRonaldo",
+  "emiru",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "recorded": [
+  "CaseOh",
+  "JasonTheWeen",
+  "Lacy",
+  "NickEh30",
+  "StableRonaldo",
+  "hasanabi",
+  "zackrawrr"
+ ],
+ "clips": [
+  603184783,
+  603184782,
+  603184793,
+  603184798
+ ],
+ "skipped_candidates": 35,
+ "streamers": {
+  "Alanzoka": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "AuronPlay": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "ohnePixel": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Squeezie": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "KaiCenat": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "IShowSpeed": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Agent00": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Zerkaa": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Syndicate": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CohhCarnage": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "HutchMF": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "TheBurntPeanut": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "xQc": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "joebartolozzi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Tfue": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Cinna": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "JasonTheWeen": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🏆BIGGEST VAL CREATOR TOURNAMENT🏆HUGE MASSIVE PRIZE POOL🏆GAME DAY🏆TIME TO WIN🏆BACK TO MY ROOTS🏆",
+   "viewers": 12463,
+   "error": null,
+   "chunks": 9,
+   "highlight_chunks": 8,
+   "recorded": true
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🎄 CHRISTMAS DECORATING 🎁 TonZ IS OFFICIALLY RETIRED 🎅 POST TOURNEY VIBES ❄️ KEKW ⛄ !CLIPPING",
+   "viewers": 13998,
+   "error": null,
+   "chunks": 9,
+   "highlight_chunks": 5,
+   "recorded": true
+  },
+  "StableRonaldo": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🟥COACHING TEAM TARIK IN FINALS🟥WORST GAMER 🟥LOST JASON TOURNEY🟥WHAT WE ON🟥GAMES🟥 NICE 🟥[twitter/insta stableronaldo] !po !com !sub",
+   "viewers": 24145,
+   "error": null,
+   "chunks": 9,
+   "highlight_chunks": 6,
+   "recorded": true
+  },
+  "CaseOh": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🟨LOSING MY MIND🟨",
+   "viewers": 52131,
+   "error": null,
+   "chunks": 9,
+   "highlight_chunks": 2,
+   "recorded": true
+  },
+  "NickEh30": {
+   "live": true,
+   "platform": "kick",
+   "title": "Official NickEh30 Fortnite Stream (24/7)",
+   "viewers": 0,
+   "error": null,
+   "chunks": 9,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "zackrawrr": {
+   "live": true,
+   "platform": "kick",
+   "title": "[DROPS ON] BIG DAY HUGE DRAMA NEWS+MAYBE GAMES MULTISTREAMING BIG NEWS+GAMES+REACTS #Ad | Follow @asmongold247",
+   "viewers": 0,
+   "error": null,
+   "chunks": 3,
+   "highlight_chunks": 2,
+   "recorded": true
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "QUAKING IN LA🚉SUNDAY FUNDAY🚉GTA6 VICE CITY CH4🚉HOLIDAY HASSY🚉EARTHQUAKE🚉🗽CHIRLA AND NILC🗽 !donate",
+   "viewers": 17693,
+   "error": null,
+   "chunks": 5,
+   "highlight_chunks": 5,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "youtube",
+   "title": "WoW Forever getting Pre-BiS, farming - Sodapoppin Live",
+   "viewers": 0,
+   "error": null
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "SUB SUNDAY!!! :D ❄️ IM HOME VARIETY GAMING ❄️ SUB/GIFT = BADGE ❄️ Checking out games in Fortnite with @ExtraEmily #EpicPartner @EMIRU247",
+   "viewers": 13585,
+   "error": null
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

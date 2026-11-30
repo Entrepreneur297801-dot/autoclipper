@@ -1,13 +1,13 @@
 {
- "generated": 1796005043.4101434,
+ "generated": 1796011507.4080806,
  "counts": {
-  "approved": 18,
-  "rejected": 13
+  "approved": 21,
+  "rejected": 14
  },
  "rejections": [
   {
    "reason": "visual:awrah_immodesty",
-   "n": 10
+   "n": 11
   },
   {
    "reason": "audio:mostly_muted",
@@ -55,11 +55,11 @@
   {
    "name": "CaseOh",
    "enabled": true,
-   "chunks": 0,
-   "highlight_chunks": 0,
+   "chunks": 9,
+   "highlight_chunks": 2,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 0,
+   "sessions_live": 1,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -92,20 +92,20 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 3,
+   "sessions_live": 4,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 19,
-   "highlight_chunks": 11,
+   "chunks": 24,
+   "highlight_chunks": 16,
    "approved": 1,
-   "rejected": 0,
-   "sessions_live": 3,
+   "rejected": 1,
+   "sessions_live": 4,
    "weight": 1.0,
-   "hit_rate": 5.3
+   "hit_rate": 4.2
   },
   {
    "name": "HutchMF",
@@ -132,13 +132,13 @@
   {
    "name": "JasonTheWeen",
    "enabled": true,
-   "chunks": 38,
-   "highlight_chunks": 26,
-   "approved": 1,
+   "chunks": 47,
+   "highlight_chunks": 34,
+   "approved": 3,
    "rejected": 2,
-   "sessions_live": 5,
+   "sessions_live": 6,
    "weight": 1.0,
-   "hit_rate": 2.6
+   "hit_rate": 6.4
   },
   {
    "name": "joebartolozzi",
@@ -165,13 +165,13 @@
   {
    "name": "Lacy",
    "enabled": true,
-   "chunks": 37,
-   "highlight_chunks": 21,
+   "chunks": 46,
+   "highlight_chunks": 26,
    "approved": 4,
    "rejected": 1,
-   "sessions_live": 5,
+   "sessions_live": 6,
    "weight": 1.0,
-   "hit_rate": 10.8
+   "hit_rate": 8.7
   },
   {
    "name": "Marlon",
@@ -187,11 +187,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 27,
+   "chunks": 36,
    "highlight_chunks": 7,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 3,
+   "sessions_live": 4,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -213,7 +213,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 3,
+   "sessions_live": 4,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -231,13 +231,13 @@
   {
    "name": "StableRonaldo",
    "enabled": true,
-   "chunks": 42,
-   "highlight_chunks": 22,
+   "chunks": 51,
+   "highlight_chunks": 28,
    "approved": 1,
    "rejected": 2,
-   "sessions_live": 5,
+   "sessions_live": 6,
    "weight": 1.0,
-   "hit_rate": 2.4
+   "hit_rate": 2.0
   },
   {
    "name": "Syndicate",
@@ -286,13 +286,13 @@
   {
    "name": "zackrawrr",
    "enabled": true,
-   "chunks": 26,
-   "highlight_chunks": 16,
-   "approved": 3,
+   "chunks": 29,
+   "highlight_chunks": 18,
+   "approved": 4,
    "rejected": 1,
-   "sessions_live": 3,
+   "sessions_live": 4,
    "weight": 1.0,
-   "hit_rate": 11.5
+   "hit_rate": 13.8
   },
   {
    "name": "Zerkaa",
@@ -314,16 +314,17 @@
   },
   {
    "day": "2026-11-30",
-   "approved": 7,
-   "rejected": 4
+   "approved": 10,
+   "rejected": 5
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "46334304618",
-  "started": 1796001737.6635947,
-  "ended": 1796005039.3769324,
+  "run_id": "46344897600",
+  "started": 1796008077.990225,
+  "ended": 1796011378.9510078,
   "live": [
+   "CaseOh",
    "JasonTheWeen",
    "Lacy",
    "NickEh30",
@@ -334,6 +335,7 @@
    "zackrawrr"
   ],
   "recorded": [
+   "CaseOh",
    "JasonTheWeen",
    "Lacy",
    "NickEh30",
@@ -342,11 +344,10 @@
    "zackrawrr"
   ],
   "clips": [
-   603121385,
-   603121392,
-   603121402,
-   603121378,
-   603121379
+   603184783,
+   603184782,
+   603184793,
+   603184798
   ],
   "errors": [],
   "tool_versions": {
@@ -511,6 +512,38 @@
     603121402,
     603121378,
     603121379
+   ]
+  },
+  {
+   "run_id": "46344897600",
+   "started": 1796008077.990225,
+   "ended": 1796011378.9510078,
+   "kind": "session",
+   "live": [
+    "CaseOh",
+    "JasonTheWeen",
+    "Lacy",
+    "NickEh30",
+    "StableRonaldo",
+    "emiru",
+    "hasanabi",
+    "sodapoppin",
+    "zackrawrr"
+   ],
+   "recorded": [
+    "CaseOh",
+    "JasonTheWeen",
+    "Lacy",
+    "NickEh30",
+    "StableRonaldo",
+    "hasanabi",
+    "zackrawrr"
+   ],
+   "clips": [
+    603184783,
+    603184782,
+    603184793,
+    603184798
    ]
   }
  ]

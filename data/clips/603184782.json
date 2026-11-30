@@ -1,0 +1,90 @@
+{
+ "id": 603184782,
+ "parent_id": null,
+ "streamer": "JasonTheWeen",
+ "platform": "twitch",
+ "session_id": "20261130030806",
+ "start_ts": 1796008334.0,
+ "end_ts": 1796008394.0,
+ "peak_ts": 1796008367.0,
+ "score": 14.452615869363568,
+ "audio_z": 1.2228959798812866,
+ "chat_z": 11.844317130682162,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 485.7,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "muted_fraction": 0.312,
+  "music_windows": 35,
+  "music_fraction": 0.289,
+  "muted_words": 2,
+  "elapsed_s": 540.5
+ },
+ "transcript": "That's what I don't like and he's trying to sabotage the economy But then how do you not like what about all the other gold farms? Like it should should should farming gold just be against the to s Well openly Braggs of course people he openly bragged about finding a good farming spot No ******* way a Person in the MMO bragged that they found a good farming spot Think about how silly you sound think about how stupid you seem that you're telling somebody that they're bad Because that person is feeling good. They found a good spot to farm gold and You want to band for it? It's pathetic Really, it's like you got to be a ******* loser to do that. You think you",
+ "mutes": [
+  {
+   "s": 22.91,
+   "e": 23.67,
+   "text": "***"
+  },
+  {
+   "s": 52.52,
+   "e": 53.06,
+   "text": "***"
+  }
+ ],
+ "traits": {
+  "streamer": "JasonTheWeen",
+  "platform": "twitch",
+  "score": 14.453,
+  "peak_type": "chat",
+  "hour_utc": 3,
+  "duration": 60.0,
+  "final_duration": 60.0,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 2,
+  "muted_fraction": 0.312
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1796008392.217028,
+ "updated": 1796009691.8570428,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/603184782.mp4",
+ "source_start": 1796008304.0,
+ "source_end": 1796008424.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603184782.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603184782.jpg",
+ "run_id": "46344897600"
+}
