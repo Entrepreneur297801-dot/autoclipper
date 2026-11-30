@@ -1,5 +1,5 @@
 {
- "generated": 1796032834.241295,
+ "generated": 1796032847.5966334,
  "counts": {
   "approved": 28,
   "rejected": 18
@@ -743,7 +743,7 @@
     "accepted": 4,
     "swiped_left": 3,
     "posted": 0,
-    "score": 0.6,
+    "score": 0.5,
     "accept_rate": 15.4,
     "approve_rate": 59.1
    }
@@ -758,7 +758,7 @@
     "accepted": 4,
     "swiped_left": 3,
     "posted": 0,
-    "score": 0.6,
+    "score": 0.5,
     "accept_rate": 15.4,
     "approve_rate": 59.1
    }
@@ -786,7 +786,7 @@
     "accepted": 0,
     "swiped_left": 0,
     "posted": 0,
-    "score": 0.6,
+    "score": 0.5,
     "accept_rate": 0.0,
     "approve_rate": 60.0
    },
@@ -838,7 +838,7 @@
     "accepted": 0,
     "swiped_left": 0,
     "posted": 0,
-    "score": 0.6,
+    "score": 0.5,
     "accept_rate": 0.0,
     "approve_rate": 25.0
    },
@@ -879,7 +879,7 @@
     "accepted": 4,
     "swiped_left": 3,
     "posted": 0,
-    "score": 0.6,
+    "score": 0.5,
     "accept_rate": 15.4,
     "approve_rate": 59.1
    }
