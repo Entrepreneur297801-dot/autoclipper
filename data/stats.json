@@ -1,5 +1,5 @@
 {
- "generated": 1796037113.9146874,
+ "generated": 1796038302.4165032,
  "counts": {
   "approved": 35,
   "rejected": 18
@@ -173,7 +173,7 @@
    "highlight_chunks": 31,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 9,
+   "sessions_live": 10,
    "weight": 1.0,
    "hit_rate": 9.1
   },
@@ -191,11 +191,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 63,
+   "chunks": 72,
    "highlight_chunks": 7,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 7,
+   "sessions_live": 8,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -217,7 +217,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 7,
+   "sessions_live": 8,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -324,9 +324,9 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "46385257722",
-  "started": 1796033236.254207,
-  "ended": 1796035691.967342,
+  "run_id": "46400210012",
+  "started": 1796035851.1611204,
+  "ended": 1796038301.8209453,
   "live": [
    "Lacy",
    "NickEh30",
@@ -601,6 +601,21 @@
    "run_id": "46385257722",
    "started": 1796033236.254207,
    "ended": 1796035691.967342,
+   "kind": "session",
+   "live": [
+    "Lacy",
+    "NickEh30",
+    "sodapoppin"
+   ],
+   "recorded": [
+    "NickEh30"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "46400210012",
+   "started": 1796035851.1611204,
+   "ended": 1796038301.8209453,
    "kind": "session",
    "live": [
     "Lacy",
