@@ -106,7 +106,14 @@
     "tries": 0
    }
   },
-  "auto": false
+  "auto": false,
+  "rank": 0,
+  "value": 0.7887,
+  "next": {
+   "youtube": 1796040000.0,
+   "tiktok": 1796040000.0,
+   "instagram": 1796040000.0
+  }
  },
  "mute_terms": null,
  "halal_review": null,
