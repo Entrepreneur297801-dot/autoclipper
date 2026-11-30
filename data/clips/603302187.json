@@ -81,9 +81,9 @@
  "sub_niche": null,
  "platform_label": "Twitch",
  "source_channel": null,
- "triage": "pending",
- "triage_ts": 1796032953.889,
- "triage_reason": null,
+ "triage": "rejected",
+ "triage_ts": 1796039366.966,
+ "triage_reason": "swipe_left",
  "triage_source": "you",
  "tags": [
   "#TooShort"

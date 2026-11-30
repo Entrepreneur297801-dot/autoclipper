@@ -1,5 +1,17 @@
 [
  {
+  "ts": 1796039629.613709,
+  "events": 14,
+  "dashboard_events": 14,
+  "files": 0,
+  "recut_jobs": 1,
+  "studio_jobs": 0,
+  "autopilot_queued": [],
+  "rescored": 39,
+  "notes": [],
+  "run_id": "46413370324"
+ },
+ {
   "ts": 1796037110.725755,
   "events": 2,
   "dashboard_events": 2,

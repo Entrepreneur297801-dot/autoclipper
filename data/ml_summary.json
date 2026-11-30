@@ -1,92 +1,139 @@
 {
- "updated": 1796037110.2709801,
- "n_updates": 42,
- "bias": 0.073554,
+ "updated": 1796039629.1519885,
+ "n_updates": 50,
+ "bias": -0.006467,
  "likes": [
-  {
-   "feature": "lang:en",
-   "weight": 0.216,
-   "n": 39
-  },
-  {
-   "feature": "streamer:CaseOh",
-   "weight": 0.196,
-   "n": 21
-  },
-  {
-   "feature": "hour:04-07",
-   "weight": 0.192,
-   "n": 33
-  },
-  {
-   "feature": "kind:stream",
-   "weight": 0.178,
-   "n": 37
-  },
-  {
-   "feature": "peak:chat",
-   "weight": 0.174,
-   "n": 30
-  },
-  {
-   "feature": "muted:none",
-   "weight": 0.172,
-   "n": 32
-  },
-  {
-   "feature": "score:mid",
-   "weight": 0.161,
-   "n": 14
-  },
-  {
-   "feature": "src:Twitch",
-   "weight": 0.152,
-   "n": 5
-  },
-  {
-   "feature": "channel:main",
-   "weight": 0.152,
-   "n": 5
-  },
-  {
-   "feature": "len:>50s",
-   "weight": 0.138,
-   "n": 38
-  },
-  {
-   "feature": "captions:on",
-   "weight": 0.102,
-   "n": 41
-  },
   {
    "feature": "src:twitch",
    "weight": 0.079,
    "n": 32
+  },
+  {
+   "feature": "tech:bounce",
+   "weight": 0.059,
+   "n": 2
+  },
+  {
+   "feature": "var:ending=everyone_wins",
+   "weight": 0.059,
+   "n": 2
+  },
+  {
+   "feature": "var:voice_energy=chaotic",
+   "weight": 0.059,
+   "n": 2
+  },
+  {
+   "feature": "var:twist_timing=middle",
+   "weight": 0.059,
+   "n": 2
+  },
+  {
+   "feature": "var:escalation_speed=instant_chaos",
+   "weight": 0.059,
+   "n": 2
+  },
+  {
+   "feature": "var:archetype=worker",
+   "weight": 0.059,
+   "n": 2
+  },
+  {
+   "feature": "var:hook_style=mid_action",
+   "weight": 0.059,
+   "n": 2
+  },
+  {
+   "feature": "niche:fast-food-shift-wrong",
+   "weight": 0.059,
+   "n": 2
+  },
+  {
+   "feature": "hour:04-07",
+   "weight": 0.045,
+   "n": 38
+  },
+  {
+   "feature": "kind:stream",
+   "weight": 0.036,
+   "n": 42
+  },
+  {
+   "feature": "lang:en",
+   "weight": 0.035,
+   "n": 47
   }
  ],
  "dislikes": [
   {
-   "feature": "streamer:Lacy",
-   "weight": -0.045,
-   "n": 4
+   "feature": "captions:on",
+   "weight": -0.076,
+   "n": 49
   },
   {
-   "feature": "streamer:zackrawrr",
-   "weight": -0.018,
-   "n": 1
+   "feature": "layout:vertical_blur",
+   "weight": -0.076,
+   "n": 44
   },
   {
-   "feature": "hour:00-03",
-   "weight": -0.017,
-   "n": 4
+   "feature": "style:experiment",
+   "weight": -0.073,
+   "n": 2
+  },
+  {
+   "feature": "tech:punch_in",
+   "weight": -0.073,
+   "n": 2
+  },
+  {
+   "feature": "tech:freeze",
+   "weight": -0.073,
+   "n": 2
+  },
+  {
+   "feature": "niche:mm2-detective-fail",
+   "weight": -0.065,
+   "n": 3
+  },
+  {
+   "feature": "var:hook_style=question_to_viewer",
+   "weight": -0.065,
+   "n": 3
+  },
+  {
+   "feature": "var:archetype=detective",
+   "weight": -0.065,
+   "n": 3
+  },
+  {
+   "feature": "var:escalation_speed=medium",
+   "weight": -0.065,
+   "n": 3
+  },
+  {
+   "feature": "var:twist_timing=last_3_seconds",
+   "weight": -0.065,
+   "n": 3
+  },
+  {
+   "feature": "var:voice_energy=normal",
+   "weight": -0.065,
+   "n": 3
+  },
+  {
+   "feature": "var:ending=role_reversal",
+   "weight": -0.065,
+   "n": 3
   }
  ],
  "sound": {
   "kind:stream": {
-   "1": 7.8752
+   "1": 7.6389,
+   "4": 1.0
   },
   "streamer:CaseOh": {
-   "1": 6.1124
+   "1": 5.929,
+   "4": 1.0
   },
   "streamer:JasonTheWeen": {
    "1": 2.3543
@@ -95,13 +142,15 @@
    "1": 0.5
   },
   "kind:studio": {
-   "1": 0.985
+   "1": 2.3248,
+   "3": 1.0
   },
   "niche:fast-food-shift-wrong": {
-   "1": 0.5
+   "1": 1.9405
   },
   "niche:mm2-detective-fail": {
-   "1": 0.5
+   "1": 0.485,
+   "3": 1.0
   }
  },
  "duration": {
@@ -120,64 +169,12 @@
   "bad_censor": 0,
   "wrong_streamer": 1
  },
- "custom_tags": {},
+ "custom_tags": {
+  "#Notentertaining": 1,
+  "#Badstorywriting": 1,
+  "#Badstyle": 1
+ },
  "recent": [
-  {
-   "ts": 1796032833,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.702,
-   "note": "accept #603234137"
-  },
-  {
-   "ts": 1796032833,
-   "y": 0.35,
-   "w": 0.5,
-   "p": 0.766,
-   "note": "re-edit #603234130"
-  },
-  {
-   "ts": 1796032833,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.74,
-   "note": "accept #603302190"
-  },
-  {
-   "ts": 1796032833,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.804,
-   "note": "accept #603302188"
-  },
-  {
-   "ts": 1796032833,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.813,
-   "note": "accept #603302187"
-  },
-  {
-   "ts": 1796032833,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.801,
-   "note": "accept #603234150"
-  },
-  {
-   "ts": 1796032833,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.799,
-   "note": "accept #603234137"
-  },
-  {
-   "ts": 1796032833,
-   "y": 0.35,
-   "w": 0.5,
-   "p": 0.833,
-   "note": "re-edit #603234130"
-  },
   {
    "ts": 1796032833,
    "y": 1.0,
@@ -296,6 +293,62 @@
    "w": 2.0,
    "p": 0.711,
    "note": "revoke #603184782"
+  },
+  {
+   "ts": 1796039629,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.878,
+   "note": "reject #603436218"
+  },
+  {
+   "ts": 1796039629,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.801,
+   "note": "#Notentertaining #603302188"
+  },
+  {
+   "ts": 1796039629,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.706,
+   "note": "reject #603302188"
+  },
+  {
+   "ts": 1796039629,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.608,
+   "note": "reject #603302187"
+  },
+  {
+   "ts": 1796039629,
+   "y": 0.35,
+   "w": 0.5,
+   "p": 0.466,
+   "note": "re-edit #603436212"
+  },
+  {
+   "ts": 1796039629,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.702,
+   "note": "accept #603435791"
+  },
+  {
+   "ts": 1796039629,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.734,
+   "note": "#Badstorywriting #603435790"
+  },
+  {
+   "ts": 1796039629,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.515,
+   "note": "#Badstyle #603435790"
   }
  ]
 }

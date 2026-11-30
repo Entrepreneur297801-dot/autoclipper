@@ -45,7 +45,7 @@
  "platform_label": "AI Studio",
  "source_channel": null,
  "triage": "accepted",
- "triage_ts": 1796034501.183,
+ "triage_ts": 1796039543.031,
  "triage_reason": null,
  "triage_source": "you",
  "tags": null,
@@ -200,7 +200,7 @@
   "intensity": 1.0,
   "captions": true
  },
- "ml_score": 0.7673,
+ "ml_score": 0.5962,
  "queue": {
   "queued_at": 1796034501.183,
   "targets": {
