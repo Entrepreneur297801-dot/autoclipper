@@ -1,5 +1,5 @@
 {
- "generated": 1796038302.4165032,
+ "generated": 1796038363.8591807,
  "counts": {
   "approved": 35,
   "rejected": 18
@@ -631,8 +631,8 @@
  "internal": {
   "triage": {
    "pending": 27,
-   "accepted": 4,
-   "reedit": 2
+   "reedit": 2,
+   "accepted": 4
   },
   "by_streamer": [
    {
