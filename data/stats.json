@@ -1,7 +1,7 @@
 {
- "generated": 1795997794.2810273,
+ "generated": 1795998357.7924373,
  "counts": {
-  "approved": 10,
+  "approved": 11,
   "rejected": 8
  },
  "rejections": [
@@ -311,6 +311,11 @@
    "day": "2026-11-29",
    "approved": 10,
    "rejected": 8
+  },
+  {
+   "day": "2026-11-30",
+   "approved": 1,
+   "rejected": 0
   }
  ],
  "social": [],
