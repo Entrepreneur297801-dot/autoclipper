@@ -1,7 +1,90 @@
 {
- "generated": 1796033991.333054,
+ "generated": 1796034545.5984223,
  "mode": "manual",
  "poster_enabled": false,
- "items": [],
+ "items": [
+  {
+   "clip_id": 603435791,
+   "kind": "studio",
+   "channel": "roblox-stories",
+   "streamer": null,
+   "platform_label": "AI Studio",
+   "sub_niche": "fast-food-shift-wrong",
+   "title": "First Day At Roblox Burger Job 😂",
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603435791.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603435791.mp4",
+   "ml_score": 0.7435,
+   "rank": null,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796034501.183,
+   "sound_variant": 1,
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 603435790,
+   "kind": "studio",
+   "channel": "roblox-stories",
+   "streamer": null,
+   "platform_label": "AI Studio",
+   "sub_niche": "mm2-detective-fail",
+   "title": "Worst Detective In Roblox 😂",
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603435790.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603435790.mp4",
+   "ml_score": 0.7336,
+   "rank": null,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796034506.21,
+   "sound_variant": 1,
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  }
+ ],
  "posted_recent": []
 }

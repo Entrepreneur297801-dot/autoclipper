@@ -44,10 +44,10 @@
  "sub_niche": "mm2-detective-fail",
  "platform_label": "AI Studio",
  "source_channel": null,
- "triage": "pending",
- "triage_ts": null,
+ "triage": "accepted",
+ "triage_ts": 1796034506.21,
  "triage_reason": null,
- "triage_source": null,
+ "triage_source": "you",
  "tags": null,
  "sound_variant": 1,
  "sfx_variants": [
@@ -208,8 +208,25 @@
   "intensity": 1.0,
   "captions": true
  },
- "ml_score": 0.5417,
- "queue": null,
+ "ml_score": 0.7336,
+ "queue": {
+  "queued_at": 1796034506.21,
+  "targets": {
+   "youtube": {
+    "status": "pending",
+    "tries": 0
+   },
+   "tiktok": {
+    "status": "pending",
+    "tries": 0
+   },
+   "instagram": {
+    "status": "pending",
+    "tries": 0
+   }
+  },
+  "auto": false
+ },
  "mute_terms": null,
  "halal_review": null,
  "studio": {

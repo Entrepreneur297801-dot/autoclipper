@@ -1,12 +1,12 @@
 {
  "version": 2,
  "created": 1796032832.525271,
- "updated": 1796032997.179661,
- "n_updates": 38,
- "bias": 0.033979,
+ "updated": 1796034544.931212,
+ "n_updates": 40,
+ "bias": 0.050666,
  "weights": {
   "layout:vertical_blur": 0.010157,
-  "captions:on": 0.010157,
+  "captions:on": 0.049182,
   "kind:stream": 0.123219,
   "streamer:CaseOh": 0.195598,
   "src:twitch": 0.078965,
@@ -15,7 +15,7 @@
   "hour:04-07": 0.164553,
   "muted:none": 0.144115,
   "len:>50s": 0.084028,
-  "lang:en": 0.123219,
+  "lang:en": 0.162816,
   "peak:chat": 0.115971,
   "score:very_high": -0.026453,
   "streamer:JasonTheWeen": -0.005553,
@@ -25,11 +25,35 @@
   "streamer:zackrawrr": -0.017627,
   "hour:00-03": -0.059741,
   "channel:main": 0.069613,
-  "src:Twitch": 0.069613
+  "src:Twitch": 0.069613,
+  "kind:studio": 0.064447,
+  "channel:roblox-stories": 0.064447,
+  "niche:fast-food-shift-wrong": 0.035777,
+  "var:hook_style=mid_action": 0.035777,
+  "var:archetype=worker": 0.035777,
+  "var:escalation_speed=instant_chaos": 0.035777,
+  "var:twist_timing=middle": 0.035777,
+  "var:voice_energy=chaotic": 0.035777,
+  "var:ending=everyone_wins": 0.035777,
+  "len:31-40s": 0.064447,
+  "layout:vertical": 0.064447,
+  "style:studio": 0.064447,
+  "tech:bounce": 0.035777,
+  "tech:shake": 0.064447,
+  "tech:still": 0.064447,
+  "tech:zoom_in": 0.064447,
+  "niche:mm2-detective-fail": 0.029363,
+  "var:hook_style=question_to_viewer": 0.029363,
+  "var:archetype=detective": 0.029363,
+  "var:escalation_speed=medium": 0.029363,
+  "var:twist_timing=last_3_seconds": 0.029363,
+  "var:voice_energy=normal": 0.029363,
+  "var:ending=role_reversal": 0.029363,
+  "tech:pan": 0.029363
  },
  "counts": {
   "layout:vertical_blur": 37,
-  "captions:on": 37,
+  "captions:on": 39,
   "kind:stream": 35,
   "streamer:CaseOh": 21,
   "src:twitch": 32,
@@ -38,7 +62,7 @@
   "hour:04-07": 32,
   "muted:none": 31,
   "len:>50s": 36,
-  "lang:en": 35,
+  "lang:en": 37,
   "peak:chat": 28,
   "score:very_high": 21,
   "streamer:JasonTheWeen": 9,
@@ -48,7 +72,31 @@
   "streamer:zackrawrr": 1,
   "hour:00-03": 3,
   "channel:main": 3,
-  "src:Twitch": 3
+  "src:Twitch": 3,
+  "kind:studio": 2,
+  "channel:roblox-stories": 2,
+  "niche:fast-food-shift-wrong": 1,
+  "var:hook_style=mid_action": 1,
+  "var:archetype=worker": 1,
+  "var:escalation_speed=instant_chaos": 1,
+  "var:twist_timing=middle": 1,
+  "var:voice_energy=chaotic": 1,
+  "var:ending=everyone_wins": 1,
+  "len:31-40s": 2,
+  "layout:vertical": 2,
+  "style:studio": 2,
+  "tech:bounce": 1,
+  "tech:shake": 2,
+  "tech:still": 2,
+  "tech:zoom_in": 2,
+  "niche:mm2-detective-fail": 1,
+  "var:hook_style=question_to_viewer": 1,
+  "var:archetype=detective": 1,
+  "var:escalation_speed=medium": 1,
+  "var:twist_timing=last_3_seconds": 1,
+  "var:voice_energy=normal": 1,
+  "var:ending=role_reversal": 1,
+  "tech:pan": 1
  },
  "sound": {
   "kind:stream": {
@@ -61,6 +109,15 @@
    "1": 2.3543
   },
   "streamer:hasanabi": {
+   "1": 0.5
+  },
+  "kind:studio": {
+   "1": 0.985
+  },
+  "niche:fast-food-shift-wrong": {
+   "1": 0.5
+  },
+  "niche:mm2-detective-fail": {
    "1": 0.5
   }
  },
@@ -347,6 +404,20 @@
    "w": 1.0,
    "p": 0.717,
    "note": "accept #603302187"
+  },
+  {
+   "ts": 1796034545,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.542,
+   "note": "accept #603435791"
+  },
+  {
+   "ts": 1796034545,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.624,
+   "note": "accept #603435790"
   }
  ]
 }

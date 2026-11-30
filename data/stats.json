@@ -1,5 +1,5 @@
 {
- "generated": 1796033991.331742,
+ "generated": 1796034545.596668,
  "counts": {
   "approved": 30,
   "rejected": 18
@@ -590,8 +590,9 @@
  ],
  "internal": {
   "triage": {
-   "pending": 24,
+   "pending": 22,
    "rejected": 2,
+   "accepted": 2,
    "reedit": 2
   },
   "by_streamer": [
@@ -682,7 +683,7 @@
     "accepted": 0,
     "swiped_left": 0,
     "posted": 0,
-    "score": 0.6,
+    "score": 0.7,
     "accept_rate": 0.0,
     "approve_rate": 20.0
    },
@@ -720,11 +721,11 @@
     "approved": 2,
     "rejected": 0,
     "quarantined": 0,
-    "accepted": 0,
+    "accepted": 2,
     "swiped_left": 0,
     "posted": 0,
-    "score": 0.5,
-    "accept_rate": 0.0,
+    "score": 0.7,
+    "accept_rate": 100.0,
     "approve_rate": 100.0
    },
    {
@@ -748,11 +749,11 @@
     "approved": 1,
     "rejected": 0,
     "quarantined": 0,
-    "accepted": 0,
+    "accepted": 1,
     "swiped_left": 0,
     "posted": 0,
-    "score": 0.5,
-    "accept_rate": 0.0,
+    "score": 0.7,
+    "accept_rate": 100.0,
     "approve_rate": 100.0
    },
    {
@@ -761,11 +762,11 @@
     "approved": 1,
     "rejected": 0,
     "quarantined": 0,
-    "accepted": 0,
+    "accepted": 1,
     "swiped_left": 0,
     "posted": 0,
-    "score": 0.5,
-    "accept_rate": 0.0,
+    "score": 0.7,
+    "accept_rate": 100.0,
     "approve_rate": 100.0
    },
    {
@@ -805,7 +806,7 @@
     "accepted": 0,
     "swiped_left": 0,
     "posted": 0,
-    "score": 0.6,
+    "score": 0.7,
     "accept_rate": 0.0,
     "approve_rate": 60.0
    },
@@ -854,11 +855,11 @@
     "approved": 2,
     "rejected": 0,
     "quarantined": 0,
-    "accepted": 0,
+    "accepted": 2,
     "swiped_left": 0,
     "posted": 0,
-    "score": 0.5,
-    "accept_rate": 0.0,
+    "score": 0.7,
+    "accept_rate": 100.0,
     "approve_rate": 100.0
    },
    {
@@ -870,7 +871,7 @@
     "accepted": 0,
     "swiped_left": 0,
     "posted": 0,
-    "score": 0.6,
+    "score": 0.7,
     "accept_rate": 0.0,
     "approve_rate": 25.0
    },
@@ -921,11 +922,11 @@
     "approved": 2,
     "rejected": 0,
     "quarantined": 0,
-    "accepted": 0,
+    "accepted": 2,
     "swiped_left": 0,
     "posted": 0,
-    "score": 0.5,
-    "accept_rate": 0.0,
+    "score": 0.7,
+    "accept_rate": 100.0,
     "approve_rate": 100.0
    }
   ],

@@ -1,7 +1,7 @@
 {
- "updated": 1796032997.179661,
- "n_updates": 38,
- "bias": 0.033979,
+ "updated": 1796034544.931212,
+ "n_updates": 40,
+ "bias": 0.050666,
  "likes": [
   {
    "feature": "streamer:CaseOh",
@@ -14,6 +14,11 @@
    "n": 32
   },
   {
+   "feature": "lang:en",
+   "weight": 0.163,
+   "n": 37
+  },
+  {
    "feature": "score:mid",
    "weight": 0.161,
    "n": 14
@@ -22,11 +27,6 @@
    "feature": "muted:none",
    "weight": 0.144,
    "n": 31
-  },
-  {
-   "feature": "lang:en",
-   "weight": 0.123,
-   "n": 35
   },
   {
    "feature": "kind:stream",
@@ -59,9 +59,9 @@
    "n": 3
   },
   {
-   "feature": "peak:both",
-   "weight": 0.025,
-   "n": 7
+   "feature": "tech:zoom_in",
+   "weight": 0.064,
+   "n": 2
   }
  ],
  "dislikes": [
@@ -108,6 +108,15 @@
   },
   "streamer:hasanabi": {
    "1": 0.5
+  },
+  "kind:studio": {
+   "1": 0.985
+  },
+  "niche:fast-food-shift-wrong": {
+   "1": 0.5
+  },
+  "niche:mm2-detective-fail": {
+   "1": 0.5
   }
  },
  "duration": {
@@ -127,20 +136,6 @@
   "wrong_streamer": 1
  },
  "recent": [
-  {
-   "ts": 1796032833,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.63,
-   "note": "accept #603302190"
-  },
-  {
-   "ts": 1796032833,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.728,
-   "note": "accept #603302188"
-  },
   {
    "ts": 1796032833,
    "y": 1.0,
@@ -301,6 +296,20 @@
    "w": 1.0,
    "p": 0.717,
    "note": "accept #603302187"
+  },
+  {
+   "ts": 1796034545,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.542,
+   "note": "accept #603435791"
+  },
+  {
+   "ts": 1796034545,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.624,
+   "note": "accept #603435790"
   }
  ]
 }
