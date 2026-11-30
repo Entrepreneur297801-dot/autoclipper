@@ -1,11 +1,8 @@
 {
- "ts": 1796032948.487585,
+ "ts": 1796032999.6031997,
  "poster_enabled": false,
  "autopilot_queued": [],
- "queue": [
-  603302188,
-  603302187
- ],
+ "queue": [],
  "decisions": [
   {
    "channel": "main",
