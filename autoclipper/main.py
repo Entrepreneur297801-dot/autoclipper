@@ -6,8 +6,13 @@
   python autoclipper/main.py daily                    social stats sync + 48h source cleanup + clip expiry
   python autoclipper/main.py weekly                   retention-vs-trait analyzer (updates rules.json)
   python autoclipper/main.py commit  --message "..."  push this run's state changes (retrying on conflicts)
-  python autoclipper/main.py regenerate               rebuild data/stats.json and data/clips_index.json
-  python autoclipper/main.py selftest                 offline FFmpeg/detector/blocklist test
+  python autoclipper/main.py regenerate               rebuild data/stats.json, clips_index.json, queue.json, vault.json
+  python autoclipper/main.py selftest                 offline test of every Phase 1 + Phase 2 module
+Phase 2:
+  python autoclipper/main.py triage                   apply dashboard swipes/tags (data/inbox), train the taste model
+  python autoclipper/main.py schedule [--dry-run]     re-rank the queue, Auto-Pilot, post at peak times
+  python autoclipper/main.py studio [--count N]       AI Animation Studio: re-edits, then N new Roblox stories
+  python autoclipper/main.py evolve                   weekly studio sub-niche proposal (waits for your approval)
 """
 import argparse
 import json
@@ -48,9 +53,30 @@ def _paths(clip_id):
 
 
 # ======================================================================== clip pipeline
-def gate_and_render(clip, rules, src_chunk, src_url=None):
-    """Cut the exact range from the source, run the Halal gate, render, upload. Updates the clip row."""
+_ML = {"state": None}
+
+
+def ml_state():
+    """Taste model, loaded once per run (state/ml_weights.json in the private dataset)."""
+    if _ML["state"] is None:
+        try:
+            import ml_learner
+
+            _ML["state"] = ml_learner.load_state()
+        except Exception as exc:
+            log.warning("taste model unavailable, using defaults: %s", exc)
+            import ml_learner
+
+            _ML["state"] = ml_learner.default_state()
+    return _ML["state"]
+
+
+def gate_and_render(clip, rules, src_chunk, src_url=None, style=None):
+    """Cut the exact range from the source, run the Halal gate, render (80/20 creative engine), build the 5 SFX
+    variants, upload. Updates the clip row, keeping the streamer and platform recorded at capture time."""
     import editor
+    import ml_learner
+    import sound_mixer
     import storage
     from halal_gatekeeper import check_clip, masked_words
 
@@ -60,39 +86,54 @@ def gate_and_render(clip, rules, src_chunk, src_url=None):
        (start, end, time.time(), clip["id"]))
     rep = check_clip(raw, workdir, rules, skip_visual=(clip.get("reject_reason") == "force_approved"))
     uploads = []
+    sfx = []
     if not src_url and Path(src_chunk["path"]).exists():
         uploads.append((src_chunk["path"], f"sources/{clip['id']}.mp4", "video/mp4"))
     if rep["status"] == "approved":
         spec = editor.build_spec(rules, jload(clip.get("render_spec"), {}) or {})
         words, mutes = rep.get("words", []), rep.get("mutes", [])
-        duration = editor.render(raw, rep.get("clean_audio"), masked_words(words, mutes), spec, rules, final, thumb,
-                                 workdir)
+        state = ml_state()
+        duration, edit_style, cues = editor.render_creative(
+            raw, rep.get("clean_audio"), masked_words(words, mutes), spec, rules, final, thumb, workdir, style=style,
+            prefs=ml_learner.style_preferences(state))
+        sfx = sound_mixer.make_variants(cues, duration, workdir, str(clip["id"]), rules)
         uploads += [(str(final), f"clips/{clip['id']}.mp4", "video/mp4"), (str(thumb), f"thumbs/{clip['id']}.jpg",
                                                                             "image/jpeg")]
+        uploads += [(v["path"], f"sfx/{clip['id']}_{v['n']}.m4a", "audio/mp4") for v in sfx]
         traits = jload(clip.get("traits"), {}) or {}
         traits.update({"final_duration": round(duration, 2), "layout": spec["layout"], "captions": spec["captions"],
                        "language": rep.get("language"), "muted_words": len(mutes),
-                       "muted_fraction": rep.get("details", {}).get("muted_fraction")})
+                       "muted_fraction": rep.get("details", {}).get("muted_fraction"),
+                       "streamer": clip.get("streamer"), "platform_label": clip.get("platform_label")})
         transcript = " ".join(w["w"] for w in masked_words(words, mutes))
+        mute_terms = [{"s": m.get("s"), "e": m.get("e"), "term": m.get("term")} for m in mutes]
         ex("UPDATE clips SET status='approved', reject_reason=NULL, reject_details=?, transcript=?, mutes=?, traits=?, "
-           "render_spec=?, language=?, updated=?, dirty=1 WHERE id=?",
+           "render_spec=?, language=?, edit_style=?, mute_terms=?, updated=?, dirty=1 WHERE id=?",
            (jdump(rep.get("details", {})), transcript[:5000], jdump(mutes), jdump(traits), jdump(spec),
-            rep.get("language"), time.time(), clip["id"]))
+            rep.get("language"), jdump(edit_style), jdump(mute_terms), time.time(), clip["id"]))
+        row = q1("SELECT * FROM clips WHERE id=?", (clip["id"],))
+        ex("UPDATE clips SET ml_score=?, sound_variant=COALESCE(sound_variant, ?) WHERE id=?",
+           (ml_learner.score(state, row), ml_learner.best_sound(state, row, rules["sfx"].get("default_variant", 1)),
+            clip["id"]))
     elif rep["status"] == "quarantined":
         ex("UPDATE clips SET status='quarantined', reject_reason=?, reject_details=?, retries=retries+1, updated=?, "
            "dirty=1 WHERE id=?", (rep["reason"], jdump(rep.get("details", {})), time.time(), clip["id"]))
     else:
         ex("UPDATE clips SET status='rejected', reject_reason=?, reject_details=?, updated=?, dirty=1 WHERE id=?",
            (rep["reason"], jdump(rep.get("details", {})), time.time(), clip["id"]))
-        uploads = []
+        uploads = [u for u in uploads if u[1].startswith("sources/")]
     if uploads:
         try:
             urls = storage.upload_many(uploads)
-            ex("UPDATE clips SET source_url=COALESCE(?, source_url), final_url=?, thumb_url=?, source_start=?, "
-               "source_end=?, dirty=1 WHERE id=?",
+            ex("UPDATE clips SET source_url=COALESCE(?, source_url), final_url=COALESCE(?, final_url), "
+               "thumb_url=COALESCE(?, thumb_url), source_start=?, source_end=?, dirty=1 WHERE id=?",
                (urls.get(f"sources/{clip['id']}.mp4") or src_url, urls.get(f"clips/{clip['id']}.mp4"),
                 urls.get(f"thumbs/{clip['id']}.jpg"), src_chunk["start_ts"],
                 src_chunk["start_ts"] + src_chunk["duration"], clip["id"]))
+            if sfx:
+                ex("UPDATE clips SET sfx_variants=? WHERE id=?",
+                   (jdump([{"n": v["n"], "name": v["name"], "url": urls.get(f"sfx/{clip['id']}_{v['n']}.m4a"),
+                            "plan": v["plan"]} for v in sfx]), clip["id"]))
         except Exception as exc:
             log.exception("upload failed for clip %s", clip["id"])
             ex("UPDATE clips SET status='error', reject_reason='upload_failed', reject_details=?, dirty=1 WHERE id=?",
@@ -103,8 +144,9 @@ def gate_and_render(clip, rules, src_chunk, src_url=None):
     shutil.rmtree(workdir, ignore_errors=True)
     for p in (raw, final):
         p.unlink(missing_ok=True)
-    status = q1("SELECT status, reject_reason FROM clips WHERE id=?", (clip["id"],))
-    log.info("clip #%s -> %s %s", clip["id"], status["status"], status["reject_reason"] or "")
+    status = q1("SELECT status, reject_reason, streamer, platform_label FROM clips WHERE id=?", (clip["id"],))
+    log.info("clip #%s (%s, %s) -> %s %s", clip["id"], status["streamer"], status["platform_label"], status["status"],
+             status["reject_reason"] or "")
     return status["status"]
 
 
@@ -290,15 +332,18 @@ def run_recut(jobs_file=None):
         for k in ("layout", "captions", "speed", "zoom", "crop_x", "text_overlay"):
             if k in job:
                 spec[k] = job[k]
-        spec.pop("trim_start", None)
-        spec.pop("trim_end", None)
-        cid = ex("INSERT INTO clips (parent_id, streamer, platform, session_id, start_ts, end_ts, peak_ts, score, "
-                 "audio_z, chat_z, peak_type, status, traits, render_spec, created, updated, run_id) "
-                 "VALUES (?,?,?,?,?,?,?,?,?,?,?, 'processing', ?, ?, ?, ?, ?)",
-                 (src["id"], src["streamer"], src["platform"], src["session_id"], new_start, new_end, src["peak_ts"],
-                  src["score"], src["audio_z"], src["chat_z"], src["peak_type"],
-                  src["traits"] if isinstance(src["traits"], str) else jdump(src["traits"]), jdump(spec), time.time(),
-                  time.time(), os.environ.get("GITHUB_RUN_ID")))
+        for k in ("trim_start", "trim_end", "punch_windows", "focus"):
+            spec.pop(k, None)
+        cid = ex("INSERT INTO clips (parent_id, streamer, platform, platform_label, source_channel, session_id, "
+                 "start_ts, end_ts, peak_ts, score, audio_z, chat_z, peak_type, status, traits, render_spec, created, "
+                 "updated, run_id, kind, channel, sub_niche, triage, sound_variant, reject_reason) "
+                 "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?, 'processing', ?, ?, ?, ?, ?, ?, ?, ?, 'pending', ?, ?)",
+                 (src["id"], src["streamer"], src["platform"], src.get("platform_label"), src.get("source_channel"),
+                  src["session_id"], new_start, new_end, src["peak_ts"], src["score"], src["audio_z"], src["chat_z"],
+                  src["peak_type"], src["traits"] if isinstance(src["traits"], str) else jdump(src["traits"]),
+                  jdump(spec), time.time(), time.time(), os.environ.get("GITHUB_RUN_ID"), src.get("kind") or "stream",
+                  src.get("channel") or "main", src.get("sub_niche"), job.get("sound_variant") or src.get("sound_variant"),
+                  "force_approved" if job.get("force_approved") else None))
         clip = q1("SELECT * FROM clips WHERE id=?", (cid,))
         if job.get("mute_ranges"):
             extra = [{"s": float(a) + (src["start_ts"] - new_start), "e": float(b) + (src["start_ts"] - new_start)}
@@ -307,8 +352,12 @@ def run_recut(jobs_file=None):
             rules["halal"]["_extra_mutes"] = extra
         try:
             st = gate_and_render(clip, rules, {"path": str(local), "start_ts": s0, "duration": s1 - s0},
-                                 src_url=src["source_url"])
-            results.append({"clip_id": src["id"], "new_clip_id": cid, "status": st})
+                                 src_url=src["source_url"], style=job.get("style"))
+            if st == "approved" and job.get("accept_after"):
+                import triage
+
+                triage.enqueue(q1("SELECT * FROM clips WHERE id=?", (cid,)), rules)
+            results.append({"clip_id": src["id"], "new_clip_id": cid, "status": st, "reason": job.get("reason")})
         except Exception as exc:
             log.exception("re-cut failed")
             ex("UPDATE clips SET status='error', reject_reason='recut_failed', reject_details=?, dirty=1 WHERE id=?",
@@ -341,6 +390,18 @@ def run_daily():
     except Exception as exc:
         log.exception("stats sync failed")
         summary["stats"] = {"error": str(exc)[:300]}
+    try:
+        import ml_learner
+
+        state = ml_learner.load_state()
+        clips_by_id = {c["id"]: c for c in q("SELECT * FROM clips WHERE posted=1")}
+        summary["ml_social_updates"] = ml_learner.learn_from_social(
+            state, clips_by_id, q("SELECT * FROM social_videos WHERE clip_id IS NOT NULL AND views > 0"))
+        if summary["ml_social_updates"]:
+            ml_learner.save_state(state, "learn from social retention")
+    except Exception as exc:
+        log.exception("taste model social update failed")
+        summary["ml_social_updates"] = {"error": str(exc)[:300]}
     old_src = q("SELECT id, source_url FROM clips WHERE source_url IS NOT NULL AND created < ?",
                 (now - float(r.get("source_hours", 48)) * 3600,))
     if old_src:
@@ -353,7 +414,11 @@ def run_daily():
     deleted = q("SELECT id, final_url, thumb_url FROM clips WHERE status='deleted' AND (final_url IS NOT NULL OR "
                 "thumb_url IS NOT NULL)")
     if expired or deleted:
-        storage.delete_many([u for c in expired + deleted for u in (c["final_url"], c["thumb_url"])])
+        sfx_urls = []
+        for c in expired + deleted:
+            row = q1("SELECT sfx_variants FROM clips WHERE id=?", (c["id"],)) or {}
+            sfx_urls += [v.get("url") for v in (jload(row.get("sfx_variants"), []) or []) if v.get("url")]
+        storage.delete_many([u for c in expired + deleted for u in (c["final_url"], c["thumb_url"])] + sfx_urls)
         for c in expired:
             ex("UPDATE clips SET status='expired', final_url=NULL, thumb_url=NULL, dirty=1 WHERE id=?", (c["id"],))
         for c in deleted:
@@ -369,6 +434,13 @@ def run_daily():
         ch["delete"].extend(stale)
         jsonstore._save_changes(ch)
     jsonstore.export_dirty_clips()
+    try:
+        import hf_state
+
+        jsonstore.regenerate()
+        summary["state_backup_files"] = hf_state.backup_repo_state()
+    except Exception as exc:
+        log.warning("state backup to the dataset failed: %s", exc)
     versions = {}
     for tool in ("yt-dlp", "streamlink"):
         try:
@@ -391,6 +463,15 @@ def run_weekly():
     jsonstore.load()
     rules = load_rules()
     report = analyzer.analyze(dry_run=True)
+    if rules.get("studio", {}).get("enabled", True):
+        try:
+            from ai_studio import niche_evolver
+
+            prop = niche_evolver.propose()
+            report["studio_proposal"] = {"id": prop["id"], "keep": prop["keep"], "confidence": prop["confidence"]}
+        except Exception as exc:
+            log.exception("studio evolution proposal failed")
+            report["studio_proposal"] = {"error": str(exc)[:300]}
     applied = False
     if report.get("changes") and rules.get("analyzer", {}).get("auto_apply", True):
         jsonstore.record_rules_patch(report["changes"])
@@ -401,6 +482,59 @@ def run_weekly():
                f"{json.dumps(report.get('changes'), indent=1)}\n```\n{report.get('note', '')}")
     print(json.dumps(report, indent=2))
     return report
+
+
+# ======================================================================== Phase 2 commands
+def run_triage():
+    import jsonstore
+    import triage
+
+    jsonstore.load()
+    res = triage.process()
+    gh_output("recut", "true" if res["recut_jobs"] else "false")
+    gh_output("studio", "true" if res["studio_jobs"] else "false")
+    gh_output("queued", "true" if res["autopilot_queued"] or res["events"] else "false")
+    gh_summary("### Triage\n```json\n" + json.dumps(res, indent=1)[:4000] + "\n```")
+    print(json.dumps(res, indent=2))
+    return res
+
+
+def run_schedule(dry_run=False, force=None):
+    import scheduler
+
+    f = None
+    if force:
+        cid, _, platform = force.partition(":")
+        f = (int(cid), platform or "youtube")
+    res = scheduler.run(dry_run=dry_run, force=f)
+    lines = [f"* {d['channel']} / {d['platform']}: posted today {d['posted_today']}, slots {', '.join(d['slots']) or '-'}"
+             f"{' **(posting now)**' if d['due'] else ''}" for d in res["decisions"]]
+    gh_summary("### Scheduler\n" + "\n".join(lines) + "\n```json\n" +
+               json.dumps({"posted": res["posted"], "errors": res["errors"]}, indent=1)[:3000] + "\n```")
+    print(json.dumps({k: res[k] for k in ("posted", "errors", "autopilot_queued", "poster_enabled")}, indent=2))
+    return res
+
+
+def run_studio(count=None, jobs=None):
+    from ai_studio import studio
+    from triage import STUDIO_JOBS
+
+    res = studio.run(count, jobs or str(STUDIO_JOBS))
+    gh_summary("### AI Animation Studio\n```json\n" + json.dumps(res, indent=1)[:4000] + "\n```")
+    print(json.dumps(res, indent=2))
+    return res
+
+
+def run_evolve():
+    import jsonstore
+    from ai_studio import niche_evolver
+
+    jsonstore.load()
+    prop = niche_evolver.propose()
+    gh_summary("### Studio sub-niche proposal (waiting for your approval)\n" + "\n".join(
+        f"{i + 1}. {r['name']}: score {r['score']} ({r['basis']})" for i, r in enumerate(prop["ranking"])))
+    print(json.dumps({k: prop[k] for k in ("id", "keep", "confidence", "note")}, indent=2))
+    return prop
 
 
 # ======================================================================== selftest
@@ -458,15 +592,129 @@ def selftest():
         res = parse_rules(p, rules)
         assert expect in json.dumps(res["rules_patch"]), (p, res)
     print("rule parser ok")
+    selftest_phase2(tmp, rules)
     print(f"SELFTEST OK ({tmp})")
     return 0
+
+
+def selftest_phase2(tmp, rules):
+    """Offline checks of every Phase 2 module (no network, no tokens, nothing committed)."""
+    import random
+
+    import editor
+    import ml_learner
+    import scheduler
+    import sound_mixer
+    import stats_builder
+    import triage
+    from ai_studio import animator, halal_text, image_gen, niche_evolver, script_writer, subniches
+    from halal_gatekeeper import find_mutes
+
+    # 1. whole-word profanity filter, confidence and padding
+    W = lambda *a: [{"w": w, "s": i * 0.5, "e": i * 0.5 + 0.4, "p": p} for i, (w, p) in enumerate(a)]  # noqa: E731
+    assert not find_mutes(W(("class", .9), ("assassin", .9), ("putative", .9), ("cocktail", .9)), rules, "en")
+    m = find_mutes(W(("what", .9), ("the", .9), ("fuck", .9)), rules, "en")
+    assert len(m) == 1 and abs(m[0]["s"] - 0.95) < 1e-6 and abs(m[0]["e"] - 1.45) < 1e-6, m
+    rep = {}
+    assert not find_mutes(W(("shit", .5),), rules, "en", rep) and rep["low_confidence"], rep
+    assert not find_mutes(W(("bite", .9),), rules, "en") and find_mutes(W(("bite", .9),), rules, "fr")
+    print("whole-word filter ok (50 ms padding, confidence >= 0.75, language scoping)")
+    # 2. creative engine + 5 SFX variants
+    style = {"mode": "experiment", "techniques": ["punch_in", "freeze", "jumpcut_fast"]}
+    words = [{"w": w, "s": 6 + i * 0.5, "e": 6 + i * 0.5 + 0.4, "p": .9} for i, w in enumerate("that was insane".split())]
+    spec = editor.build_spec(rules, {})
+    dur, es, cues = editor.render_creative(tmp / "raw.mp4", tmp / "c.wav", words, spec, rules, tmp / "creative.mp4",
+                                           tmp / "creative.jpg", tmp / "cw", style=style)
+    assert (tmp / "creative.mp4").stat().st_size > 10000 and es["mode"] == "experiment", es
+    variants = sound_mixer.make_variants(cues, dur, tmp, "st", rules)
+    assert len(variants) == 5 and all(Path(v["path"]).stat().st_size > 500 for v in variants)
+    mixed = sound_mixer.mix_into_video(tmp / "creative.mp4", variants[0]["path"], tmp / "mixed.mp4", rules)
+    assert Path(mixed).stat().st_size > 10000
+    print(f"creative edit ok ({es['techniques']}, {dur:.1f}s), 5 SFX variants ok")
+    # 3. taste model
+    st = ml_learner.default_state()
+    clip = {"id": 1, "kind": "stream", "streamer": "CaseOh", "platform_label": "Twitch", "peak_type": "both",
+            "traits": {"final_duration": 35, "hour_utc": 20}, "edit_style": es, "render_spec": spec}
+    before = ml_learner.score(st, clip)
+    for _ in range(5):
+        ml_learner.learn_event(st, clip, {"action": "accept", "tags": ["#Banger"]})
+    assert ml_learner.score(st, clip) > before
+    ml_learner.learn_event(st, clip, {"action": "sound", "variant": 3})
+    assert ml_learner.best_sound(st, clip) == 3
+    ml_learner.learn_event(st, clip, {"action": "tag", "tags": ["#TooShort"]})
+    assert st["duration"]["stream"]["target"] > 35
+    print("taste model ok")
+    # 4. triage, queue, stats
+    init_db()
+    ex("INSERT INTO clips (id, streamer, platform, platform_label, status, triage, created, kind, channel, final_url, "
+       "traits) VALUES (99001, 'CaseOh', 'twitch', 'Twitch', 'approved', 'pending', ?, 'stream', 'main', "
+       "'file:///x.mp4', '{}')", (time.time(),))
+    jobs, sj, patches, notes = [], [], {}, []
+    triage.handle_event({"action": "accept", "clip_id": 99001, "variant": 2}, rules, st, jobs, sj, patches, notes)
+    row = q1("SELECT * FROM clips WHERE id=99001")
+    assert row["triage"] == "accepted" and row["sound_variant"] == 2 and "youtube" in (jload(row["queue"], {})["targets"])
+    order = scheduler.rerank()
+    assert 99001 in order
+    from datetime import datetime, timezone
+
+    decisions = scheduler.plan(datetime.now(timezone.utc), rules)
+    assert decisions and all(d["remaining_today"] <= 4 for d in decisions)
+    triage.handle_event({"action": "reject", "clip_id": 99001, "tags": ["#DryEdit"]}, rules, st, jobs, sj, patches,
+                        notes)
+    import jsonstore
+
+    cj = jsonstore.clip_to_json(q1("SELECT * FROM clips WHERE id=99001"))
+    stats = stats_builder.build([cj], [], [{"platform": "youtube", "video_id": "x", "clip_id": 99001, "views": 100,
+                                            "likes": 5, "retention_pct": 61.0,
+                                            "published_at": "2026-11-29T19:00:00Z"}], [], rules)
+    assert stats["internal"]["by_rejection_reason"][0]["by_you"] == 1
+    assert stats["live"]["by_posting_platform"][0]["posting_platform"] == "YT Shorts"
+    assert stats_builder.vault_view([cj])[0]["source"] == "you"
+    ex("DELETE FROM clips WHERE id=99001")
+    print("triage, queue, scheduler plan, stats ok")
+    # 5. studio: every built-in script passes the Halal text check, offline images + animation
+    rng = random.Random(4)
+    try:
+        import PIL  # noqa: F401
+    except ImportError:
+        print("studio animation test skipped: Pillow is not installed in this workflow (requirements-studio.txt)")
+        return
+    for sub in subniches.DEFAULT_SUBNICHES:
+        sc = script_writer.builtin_script(sub, rng)
+        problems = halal_text.check_script(sc, rules)
+        assert not problems, (sub["id"], problems)
+    assert halal_text.check_text("they go to the casino and drink beer", rules)
+    sub = subniches.DEFAULT_SUBNICHES[3]
+    sc = script_writer.builtin_script(sub, rng, 6)
+    chars = {c["id"]: c for c in sc["characters"]}
+    shots = []
+    for i, sh in enumerate(sc["scenes"][0]["shots"][:6]):
+        img = image_gen.offline_image(sh, chars.get(sh["char"], {"name": "Narrator", "look": ""}),
+                                      sc["scenes"][0]["setting"], tmp / f"s{i}.jpg", i)
+        voice_file = tmp / f"v{i}.mp3"
+        n = len(sh["line"].split())
+        editor.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+                    f"sine=frequency={180 + 20 * i}:duration={0.3 * n:.2f}", "-c:a", "libmp3lame", str(voice_file)],
+                   timeout=60)
+        shots.append({"image": str(img), "voice": str(voice_file), "action": sh["action"], "sfx": sh["sfx"],
+                      "line": sh["line"], "words": [{"w": w, "s": 0.3 * k, "e": 0.3 * k + 0.25, "p": 1.0}
+                                                   for k, w in enumerate(sh["line"].split())]})
+    total, scues, ses = animator.render(shots, rules, tmp / "studio.mp4", tmp / "studio.jpg", tmp / "sw")
+    assert (tmp / "studio.mp4").stat().st_size > 10000 and total > 3, total
+    assert len(sound_mixer.make_variants(scues, total, tmp, "studio", rules)) == 5
+    child = niche_evolver.mutate(subniches.DEFAULT_SUBNICHES[0], rng, set())
+    assert child["mutation"] and child["template"] == subniches.DEFAULT_SUBNICHES[0]["id"]
+    print(f"studio ok (10 built-in scripts Halal-clean, offline animation {total:.1f}s, mutation {child['name']})")
 
 
 # ======================================================================== CLI
 def main():
     parser = argparse.ArgumentParser(description="Auto-Clipper (GitHub Actions edition)")
     parser.add_argument("command", choices=["session", "prompt", "recut", "daily", "weekly", "commit", "regenerate",
-                                            "selftest", "watcher"])
+                                            "selftest", "watcher", "triage", "schedule", "studio", "evolve"])
+    parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--force", default=None, help="schedule: post CLIP_ID:PLATFORM now")
+    parser.add_argument("--count", type=int, default=None)
     parser.add_argument("--minutes", type=float, default=None)
     parser.add_argument("--text", default="")
     parser.add_argument("--jobs", default=None)
@@ -498,6 +746,14 @@ def main():
         import watcher
 
         watcher.run_forever()
+    elif args.command == "triage":
+        run_triage()
+    elif args.command == "schedule":
+        run_schedule(args.dry_run, args.force)
+    elif args.command == "studio":
+        run_studio(args.count, args.jobs)
+    elif args.command == "evolve":
+        run_evolve()
 
 
 if __name__ == "__main__":

@@ -7,8 +7,10 @@ For every candidate clip:
  2. Music: Demucs htdemucs separation (HF Space first, local CPU Demucs fallback). Only the vocal stem is kept
     (plus the "other" stem outside music sections in voice_plus_sfx mode). With allow_nasheeds=false the vocal stem
     is also muted wherever an instrumental song is detected, because the vocals there are most likely sung lyrics.
- 3. Words: faster-whisper word timestamps on the clean vocal stem; every blocklisted word/phrase (English, Arabic,
-    Spanish, Portuguese, French + your extras) is muted with padding.
+ 3. Words: faster-whisper word timestamps on the clean vocal stem. Strict whole-word regex matching (\\bword\\b) of the
+    blocklist (English, Arabic, Spanish, Portuguese, French + your extras), only for words heard with confidence
+    >= 0.75, muted with only +/-50 ms padding around the exact word. data/allowlist.json (fed by #BadCensor tags)
+    removes false positives, but never core profanity, slurs or blasphemy.
 """
 import json
 import math
@@ -236,71 +238,154 @@ def transcribe(path, rules):
     return words, getattr(info, "language", "") or ""
 
 
-def build_matchers(rules):
+LANG_CODES = {"english": "en", "spanish": "es", "portuguese": "pt", "arabic": "ar", "french": "fr"}
+
+# Core profanity, slurs and blasphemy. A #BadCensor tag can never put these on the allowlist.
+NEVER_ALLOW = {
+    "fuck", "motherfuck", "fck", "fuk", "shit", "bullshit", "bitch", "cunt", "nigga", "nigger", "fag", "faggot",
+    "retard", "porn", "cocksuck", "goddamn", "goddam", "god damn", "jesus christ", "christ almighty",
+    "for christ's sake", "holy christ", "son of a bitch", "whore", "slut", "puta", "puto", "mierda", "joder",
+    "chinga", "hijo de puta", "me cago en dios", "me cago en la virgen", "caralho", "porra", "foda", "filho da puta",
+    "puta que pariu", "putain", "merde", "encule", "fils de pute", "nique ta mere", "كس امك", "لعنة الله", "يلعن",
+    "sharmout", "sharmoot", "kos omak",
+}
+
+
+def load_allowlist():
+    """data/allowlist.json: {"words": [...], "votes": {term: [clip ids]}, "history": [...]}. Updated by triage.py
+    whenever you tag a clip #BadCensor."""
+    from common import ALLOWLIST_PATH
+
+    try:
+        data = json.loads(Path(ALLOWLIST_PATH).read_text(encoding="utf-8"))
+    except Exception:
+        data = {}
+    data.setdefault("words", [])
+    data.setdefault("votes", {})
+    data.setdefault("history", [])
+    return data
+
+
+# Foreign words that are also ordinary words (or names) in English or in each other's languages, e.g. French
+# "bite" vs English "bite", Portuguese "cu", Spanish "concha". They are only used when Whisper heard that language.
+AMBIGUOUS_FOREIGN = {
+    "bite", "cu", "pd", "tg", "rola", "culo", "cono", "concha", "polla", "hostia", "bordel", "chatte", "verga",
+    "carajo", "cacete", "corno", "safad", "mamada", "pinche", "zorra", "cojones", "vagabund", "kos", "teez", "a7a",
+    "zebi", "zeby", "kuss", "ahbe", "kahba", "manyak", "khawal", "metnak", "حمار", "couille", "branle",
+}
+
+
+def _entry_language_ok(list_name, entry, language, rules):
+    """Language scoping: an ambiguous foreign word is only used when Whisper heard that language. Everything else
+    (English, your extras, unambiguous foreign swear words and phrases) is always checked."""
+    if not rules["halal"].get("language_scoped", True) or list_name in ("english", "extra"):
+        return True
+    if not language or LANG_CODES.get(list_name) == language:
+        return True
+    return normalize_word(entry.rstrip("*")) not in AMBIGUOUS_FOREIGN
+
+
+def build_matchers(rules, language=None):
+    """Compile every blocklist entry into a strict whole-word regex on the normalised transcript.
+    A trailing * only allows the listed inflection suffixes (halal.stem_suffixes), never arbitrary letters,
+    so "puta*" matches "putas" but not "putative", and "ass" never matches "class" or "assassin"."""
     h = rules["halal"]
-    entries = []
-    for lst in DEFAULT_BLOCKLIST.values():
-        entries.extend(lst)
-    entries.extend(h.get("blocklist_extra", []))
-    allow = {normalize_word(a) for a in h.get("blocklist_allow", [])}
-    matchers = []
-    for e in entries:
-        tokens = [t for t in re.split(r"\s+", e.strip()) if t]
-        if not tokens:
+    allow_data = load_allowlist()
+    allow = {normalize_word(a) for a in list(h.get("blocklist_allow", [])) + list(allow_data.get("words", []))}
+    allow.discard("")
+    suffixes = sorted({normalize_word(x) for x in h.get("stem_suffixes", []) if normalize_word(x)}, key=len,
+                      reverse=True)
+    suffix_group = "(?:" + "|".join(re.escape(x) for x in suffixes) + ")?" if suffixes else ""
+    sources = [(name, e) for name, lst in DEFAULT_BLOCKLIST.items() for e in lst]
+    sources += [("extra", e) for e in h.get("blocklist_extra", [])]
+    matchers, seen = [], set()
+    for list_name, entry in sources:
+        tokens = [t for t in re.split(r"\s+", str(entry).strip()) if t]
+        if not tokens or not _entry_language_ok(list_name, entry, language, rules):
             continue
-        parts = []
+        parts, term_tokens = [], []
         for t in tokens:
             star = t.endswith("*")
-            parts.append((normalize_word(t.rstrip("*")), star))
-        if len(parts) == 1 and parts[0][0] in allow:
+            stem = normalize_word(t.rstrip("*"))
+            if not stem:
+                parts = []
+                break
+            term_tokens.append(stem)
+            parts.append(re.escape(stem) + (suffix_group if star else ""))
+        if not parts:
             continue
-        if any(p[0] == "" for p in parts):
+        term = " ".join(term_tokens)
+        if term in allow and term not in NEVER_ALLOW:
             continue
-        matchers.append(parts)
-    matchers.sort(key=len, reverse=True)
+        if term in seen:
+            continue
+        seen.add(term)
+        rx = re.compile(r"\b" + r"\s+".join(parts) + r"\b", re.UNICODE)
+        matchers.append({"term": term, "rx": rx, "tokens": len(parts), "list": list_name})
+    matchers.sort(key=lambda m: m["tokens"], reverse=True)
     return matchers, allow
 
 
-def _tok_match(word, part):
-    stem, star = part
-    return word.startswith(stem) if star else word == stem
+def _joined(words):
+    """Normalised transcript as one string plus the character span of every word in it."""
+    text, spans = "", []
+    for i, w in enumerate(words):
+        n = normalize_word(w["w"])
+        if not n:
+            continue
+        if text:
+            text += " "
+        spans.append((len(text), len(text) + len(n), i))
+        text += n
+    return text, spans
 
 
-def find_mutes(words, rules):
-    matchers, allow = build_matchers(rules)
-    pad = float(rules["halal"].get("mute_padding_ms", 180)) / 1000.0
-    norm = [normalize_word(w["w"]) for w in words]
-    hits = []
-    i = 0
-    while i < len(words):
-        matched = 0
-        raw = words[i]["w"]
-        if "*" in raw and re.search(r"\w\*+", raw):  # whisper self-censored a swear word
-            matched = 1
-        elif norm[i] and norm[i] not in allow:
-            for parts in matchers:
-                n = len(parts)
-                if i + n <= len(words) and all(_tok_match(norm[i + k], parts[k]) for k in range(n)):
-                    matched = n
-                    break
-        if matched:
-            s, e = words[i]["s"] - pad, words[i + matched - 1]["e"] + pad
-            hits.append({"s": max(0.0, round(s, 3)), "e": round(e, 3),
-                         "spans": [[words[i]["s"], words[i + matched - 1]["e"]]],
-                         "text": " ".join(w["w"] for w in words[i:i + matched])})
-            i += matched
-        else:
-            i += 1
-    for extra in rules["halal"].get("_extra_mutes", []) or []:
-        hits.append({"s": max(0.0, float(extra["s"])), "e": float(extra["e"]), "text": "manual"})
+def find_mutes(words, rules, language=None, report=None):
+    """Mute every blocklisted word or phrase heard with confidence >= halal.word_confidence, padded by only
+    halal.mute_padding_ms (50 ms) around the word's own timestamps. Lower-confidence matches are not muted but
+    are listed in report["low_confidence"] so they can be reviewed in the dashboard."""
+    h = rules["halal"]
+    matchers, allow = build_matchers(rules, language)
+    pad = float(h.get("mute_padding_ms", 50)) / 1000.0
+    min_conf = float(h.get("word_confidence", 0.75))
+    text, spans = _joined(words)
+    taken = set()
+    hits, low = [], []
+    for m in matchers:
+        for mt in m["rx"].finditer(text):
+            idx = [i for a, b, i in spans if a < mt.end() and b > mt.start()]
+            if not idx or any(i in taken for i in idx):
+                continue
+            heard = " ".join(normalize_word(words[i]["w"]) for i in idx)
+            if heard in allow and m["term"] not in NEVER_ALLOW:
+                continue
+            conf = sum(float(words[i].get("p", 1.0) or 0.0) for i in idx) / len(idx)
+            s0, e0 = float(words[idx[0]]["s"]), float(words[idx[-1]]["e"])
+            if conf < min_conf:
+                low.append({"s": round(s0, 3), "e": round(e0, 3), "term": m["term"], "p": round(conf, 3)})
+                continue
+            taken.update(idx)
+            hits.append({"s": max(0.0, round(s0 - pad, 3)), "e": round(e0 + pad, 3), "spans": [[s0, e0]],
+                         "text": " ".join(words[i]["w"] for i in idx), "term": m["term"], "p": round(conf, 3)})
+    for i, w in enumerate(words):
+        raw = w["w"]
+        if i not in taken and re.search(r"\w\*+", raw):  # Whisper itself censored a swear word ("f***")
+            s0, e0 = float(w["s"]), float(w["e"])
+            hits.append({"s": max(0.0, round(s0 - pad, 3)), "e": round(e0 + pad, 3), "spans": [[s0, e0]],
+                         "text": raw, "term": "self-censored", "p": round(float(w.get("p", 1.0) or 0), 3)})
+    for extra in h.get("_extra_mutes", []) or []:
+        hits.append({"s": max(0.0, float(extra["s"])), "e": float(extra["e"]), "text": "manual", "term": "manual"})
     merged = []
-    for h in sorted(hits, key=lambda x: x["s"]):
-        if merged and h["s"] <= merged[-1]["e"]:
-            merged[-1]["e"] = max(merged[-1]["e"], h["e"])
-            merged[-1]["spans"] = merged[-1].get("spans", []) + h.get("spans", [])
-            merged[-1]["text"] += " | " + h["text"]
+    for hit in sorted(hits, key=lambda x: x["s"]):
+        if merged and hit["s"] <= merged[-1]["e"]:
+            merged[-1]["e"] = max(merged[-1]["e"], hit["e"])
+            merged[-1]["spans"] = merged[-1].get("spans", []) + hit.get("spans", [])
+            merged[-1]["text"] += " | " + hit["text"]
+            merged[-1]["term"] = merged[-1].get("term", "") + " | " + hit.get("term", "")
         else:
-            merged.append(dict(h))
+            merged.append(dict(hit))
+    if report is not None:
+        report["low_confidence"] = low[:50]
     return merged
 
 
@@ -423,7 +508,9 @@ def check_clip(raw_path, workdir, rules, skip_visual=False):
 
     # 3) words
     words, lang = transcribe(vocals, rules)
-    mutes = find_mutes(words, rules)
+    review = {}
+    mutes = find_mutes(words, rules, lang, review)
+    report["details"]["low_confidence"] = review.get("low_confidence", [])
     clean = workdir / "clean.wav"
     mix_stats = build_clean_audio(vocals, other, profile, rules, mutes, clean)
     report["details"].update(mix_stats)
@@ -435,14 +522,15 @@ def check_clip(raw_path, workdir, rules, skip_visual=False):
     return report
 
 
-def remix_with_extra_mutes(workdir, rules, words, extra_ranges):
+def remix_with_extra_mutes(workdir, rules, words, extra_ranges, language=None):
     """Rebuild clean audio for a re-render using cached stems + updated mute list."""
     workdir = Path(workdir)
     profile_file = workdir / "profile.json"
     if not (workdir / "vocals.wav").exists() or not profile_file.exists():
         return None, None
     profile = json.loads(profile_file.read_text())
-    mutes = find_mutes(words, rules) + [{"s": float(a), "e": float(b), "text": "manual"} for a, b in extra_ranges]
+    mutes = find_mutes(words, rules, language) + [{"s": float(a), "e": float(b), "text": "manual", "term": "manual"}
+                                                  for a, b in extra_ranges]
     out = workdir / "clean.wav"
     build_clean_audio(workdir / "vocals.wav", workdir / "other.wav", profile, rules, mutes, out)
     return str(out), mutes

@@ -19,7 +19,7 @@ import time
 import requests
 
 from common import (CHUNK_DIR, ex, free_disk_gb, get_logger, get_setting, init_db, load_rules, load_streamers,
-                    log_event, q1, set_setting)
+                    log_event, platform_label, q1, set_setting)
 
 log = get_logger("watcher")
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -170,18 +170,26 @@ def youtube_live(handles):
 
 
 # ---------------------------------------------------------------- recording
+def session_slug(streamer):
+    return re.sub(r"[^A-Za-z0-9]+", "", streamer) or "streamer"
+
+
 class Recorder:
-    def __init__(self, streamer, platform, url, quality, chunk_seconds):
+    def __init__(self, streamer, platform, url, quality, chunk_seconds, channel_handle=""):
         self.streamer = streamer
         self.platform = platform
         self.url = url
         self.quality = quality
         self.chunk_seconds = chunk_seconds
-        self.session_id = time.strftime("%Y%m%d%H%M%S", time.gmtime())
-        self.dir = CHUNK_DIR / streamer / self.session_id
+        # The session id names the streamer and the platform. Phase 1 used only a timestamp, so two streamers whose
+        # recordings started in the same second shared one session id and a clip could be cut from the other
+        # streamer's chunks (wrong streamer on the clip). Chunk lookups now also filter by streamer.
+        self.session_id = f"{session_slug(streamer)}-{platform}-{time.strftime('%Y%m%d%H%M%S', time.gmtime())}"
+        self.dir = CHUNK_DIR / session_slug(streamer) / self.session_id
         self.dir.mkdir(parents=True, exist_ok=True)
         (self.dir / "meta.json").write_text(json.dumps({
-            "streamer": streamer, "platform": platform, "url": url, "session_id": self.session_id,
+            "streamer": streamer, "platform": platform, "platform_label": platform_label(platform),
+            "source_channel": channel_handle, "url": url, "session_id": self.session_id,
             "started": time.time()}), encoding="utf-8")
         self.proc = None
         self.started = 0.0
@@ -418,7 +426,7 @@ class Watcher:
                    ("recorder keeps failing (paused 30 min); check streamlink.log in the chunk folder", name))
                 continue
             rec = Recorder(name, plat, self.platform_url(plat, s, info), w.get("quality", "best"),
-                           int(w.get("chunk_seconds", 300)))
+                           int(w.get("chunk_seconds", 300)), s.get(plat, ""))
             try:
                 rec.start()
                 self.recorders[name] = rec

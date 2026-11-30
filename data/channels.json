@@ -1,0 +1,28 @@
+[
+ {
+  "id": "main",
+  "name": "Stream Clips",
+  "mode": "stream",
+  "niche": "stream_clips",
+  "enabled": true,
+  "use_main_keys": true,
+  "platforms": {
+   "youtube": true,
+   "tiktok": true,
+   "instagram": true
+  }
+ },
+ {
+  "id": "roblox-stories",
+  "name": "Funny Roblox Stories",
+  "mode": "studio",
+  "niche": "roblox_funny",
+  "enabled": true,
+  "use_main_keys": false,
+  "platforms": {
+   "youtube": true,
+   "tiktok": true,
+   "instagram": true
+  }
+ }
+]

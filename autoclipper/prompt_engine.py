@@ -26,7 +26,10 @@ Convert the user's request into ONE JSON object with exactly these keys:
 - "rerender": a list (possibly empty) of clip re-edits: {"clip_id": int, "start_offset": seconds (negative = start
   earlier), "end_offset": seconds (positive = end later), "layout": "vertical_blur"|"vertical_crop"|"horizontal",
   "captions": bool, "speed": 0.5-2.0, "zoom": 1.0-3.0, "crop_x": -1.0..1.0, "text_overlay": short text,
-  "mute_ranges": [[start,end],...] seconds within the clip}. Include only fields that change.
+  "mute_ranges": [[start,end],...] seconds within the clip, "techniques": any of ["punch_in", "freeze",
+  "jumpcut_fast", "jumpcut_soft"] (punch_in = zoom onto the facecam on loud moments, freeze = comedic freeze-frame,
+  jumpcut_fast = remove every pause, jumpcut_soft = remove only long pauses), "style": "proven"|"experiment"}.
+  Include only fields that change.
 Rules of thumb: clip length = detector.clip_pre_seconds + detector.clip_post_seconds. "more clips" lowers
 detector.min_score, "fewer/better clips" raises it (range 1.5-6). Streamer priority = streamer_weights {"Name": w}
 (1 normal, 2 double, 0 ignore). Never weaken the Halal filter unless explicitly asked. To mute extra words set
@@ -112,7 +115,7 @@ def parse_rules(prompt, rules):
         d[path[-1]] = value
 
     clip_id = _num(r"\b(?:clip|#ac|#|id)\s*#?\s*(\d{3,12})\b", t, int)
-    if clip_id and re.search(r"re-?render|re-?cut|re-?edit|redo|fix|change|make clip|retry|again", t):
+    if clip_id and re.search(r"re-?render|re-?cut|re-?edit|redo|fix|change|make clip|retry|again|improve", t):
         rr = {"clip_id": clip_id}
         v = _num(r"start\s+(?:it\s+)?(\d+(?:\.\d+)?)\s*s(?:ec(?:ond)?s?)?\s+earlier", t)
         if v is not None:
@@ -154,6 +157,15 @@ def parse_rules(prompt, rules):
         m = re.search(r"(?:title|text|overlay|caption it)\s*[:=]?\s*[\"“']([^\"”']{1,80})[\"”']", prompt, re.I)
         if m:
             rr["text_overlay"] = m.group(1).strip()
+        techs = []
+        if re.search(r"punch[- ]?in|zoom (?:on|into) (?:the )?(?:face|facecam|cam)", t):
+            techs.append("punch_in")
+        if re.search(r"freeze", t):
+            techs.append("freeze")
+        if re.search(r"jump[- ]?cuts?|faster cuts|remove (?:the )?pauses|cut (?:the )?silence|snappier|faster pac", t):
+            techs.append("jumpcut_fast")
+        if techs:
+            rr["techniques"] = techs
         for a, b in re.findall(r"mute\s+(?:from\s+)?(\d+(?:\.\d+)?)\s*(?:-|to)\s*(\d+(?:\.\d+)?)", t):
             rr.setdefault("mute_ranges", []).append([float(a), float(b)])
         rerender.append(rr)
@@ -301,6 +313,11 @@ def clean_rerender(items):
             keep["layout"] = rr["layout"]
         if isinstance(rr.get("text_overlay"), str):
             keep["text_overlay"] = rr["text_overlay"][:80]
+        techs = [t for t in (rr.get("techniques") or []) if t in ("punch_in", "freeze", "jumpcut_fast", "jumpcut_soft")]
+        if techs:
+            keep["style"] = {"mode": "experiment", "techniques": sorted(set(techs))}
+        elif rr.get("style") in ("proven", "experiment"):
+            keep["style"] = rr["style"]
         if isinstance(rr.get("mute_ranges"), list):
             keep["mute_ranges"] = [[float(a), float(b)] for a, b in
                                    (x for x in rr["mute_ranges"] if isinstance(x, list) and len(x) == 2)]

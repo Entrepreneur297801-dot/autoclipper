@@ -9,8 +9,15 @@ Repository layout (all plain JSON so the static dashboard can read it with the G
   data/analyzer_runs.json    last weekly optimiser reports
   data/prompt_log.json       last prompts and what they changed
   data/baselines.json        per-streamer loudness baselines used by the detector
-  data/stats.json            aggregate generated for the dashboard
+  data/stats.json            aggregate generated for the dashboard (internal pipeline vs live social metrics)
   data/clips_index.json      compact list of recent clips generated for the dashboard
+  data/queue.json            the posting queue in rank order (generated)
+  data/vault.json            the Rejected Vault: every rejected clip with reason and timestamp (generated)
+  data/inbox/*.json          swipe/tag events written by the dashboard, consumed by triage.py
+  data/allowlist.json        words un-muted through #BadCensor
+  data/channels.json         niche channels (Mode 1 stream clips, Mode 2 studio, more you add)
+  data/studio/               AI Animation Studio sub-niches and weekly evolution proposals
+  data/ml_summary.json       what the taste model has learned (full weights: state/ml_weights.json in your dataset)
 
 Each run loads this into a temporary SQLite database, records its changes in changes.json, and `commit()`
 re-applies them on top of the newest remote main branch (fetch -> reset -> apply -> regenerate -> push, retried),
@@ -32,8 +39,13 @@ RUN_DIR = REPO_DATA / "runs"
 CLIP_FIELDS = ["id", "parent_id", "streamer", "platform", "session_id", "start_ts", "end_ts", "peak_ts", "score",
                "audio_z", "chat_z", "peak_type", "status", "reject_reason", "reject_details", "transcript", "mutes",
                "traits", "render_spec", "language", "retries", "created", "updated", "posted", "source_url",
-               "source_start", "source_end", "final_url", "thumb_url", "run_id"]
-JSON_FIELDS = {"reject_details", "mutes", "traits", "render_spec"}
+               "source_start", "source_end", "final_url", "thumb_url", "run_id", "kind", "channel", "sub_niche",
+               "platform_label", "source_channel", "triage", "triage_ts", "triage_reason", "triage_source", "tags",
+               "sound_variant", "sfx_variants", "edit_style", "ml_score", "queue", "mute_terms", "halal_review",
+               "studio"]
+JSON_FIELDS = {"reject_details", "mutes", "traits", "render_spec", "tags", "sfx_variants", "edit_style", "queue",
+               "mute_terms", "halal_review", "studio"}
+LIST_FIELDS = {"mutes", "tags", "sfx_variants", "mute_terms"}
 
 
 def _read(path, default):
@@ -51,8 +63,8 @@ def load():
         if not c or "id" not in c:
             continue
         cols = [k for k in CLIP_FIELDS if k in c]
-        vals = [json.dumps(c[k], ensure_ascii=False) if k in JSON_FIELDS and not isinstance(c[k], str) else c[k]
-                for k in cols]
+        vals = [json.dumps(c[k], ensure_ascii=False) if k in JSON_FIELDS and not isinstance(c[k], str)
+                and c[k] is not None else c[k] for k in cols]
         ex(f"INSERT OR REPLACE INTO clips ({','.join(cols)}, dirty) VALUES ({','.join('?' * len(cols))}, 0)", vals)
     for v in _read(REPO_DATA / "social.json", []):
         cols = list(v.keys())
@@ -105,10 +117,18 @@ def clip_to_json(c):
     for k in CLIP_FIELDS:
         v = c.get(k)
         if k in JSON_FIELDS:
-            v = jload(v, {} if k != "mutes" else []) if isinstance(v, str) else v
+            v = jload(v, [] if k in LIST_FIELDS else {}) if isinstance(v, str) else v
         out[k] = v
     if isinstance(out.get("mutes"), list):
         out["mutes"] = [{"s": m.get("s"), "e": m.get("e"), "text": "***"} for m in out["mutes"]]
+    if out.get("kind") in (None, ""):
+        out["kind"] = "stream"
+    if out.get("kind") == "stream":
+        from common import platform_label
+
+        out["platform_label"] = out.get("platform_label") or platform_label(out.get("platform"))
+        out["channel"] = out.get("channel") or "main"
+    out["triage"] = out.get("triage") or "pending"
     return out
 
 
@@ -141,69 +161,23 @@ def export_analyzer():
 
 # ---------------------------------------------------------------- aggregates for the dashboard
 def regenerate():
+    """Rebuild the dashboard files: stats.json (multi-factor), clips_index.json, queue.json and vault.json."""
+    import stats_builder
+
     clips = [c for c in (_read(f, None) for f in CLIP_DIR.glob("*.json")) if c] if CLIP_DIR.exists() else []
     runs = sorted([r for r in (_read(f, None) for f in RUN_DIR.glob("*.json")) if r] if RUN_DIR.exists() else [],
                   key=lambda r: r.get("started", 0))
     social = _read(REPO_DATA / "social.json", [])
     streamers = _read(REPO_DATA / "streamers.json", [])
     rules = _read(REPO_DATA / "rules.json", {})
-    counts, reasons = {}, {}
-    for c in clips:
-        counts[c["status"]] = counts.get(c["status"], 0) + 1
-        if c["status"] == "rejected":
-            reasons[c.get("reject_reason") or "unknown"] = reasons.get(c.get("reject_reason") or "unknown", 0) + 1
-    per = {s["name"]: {"name": s["name"], "enabled": s.get("enabled", True), "chunks": 0, "highlight_chunks": 0,
-                       "approved": 0, "rejected": 0, "sessions_live": 0,
-                       "weight": rules.get("streamer_weights", {}).get(s["name"], 1.0)} for s in streamers}
-    for r in runs:
-        for name, st in (r.get("streamers") or {}).items():
-            d = per.setdefault(name, {"name": name, "enabled": True, "chunks": 0, "highlight_chunks": 0, "approved": 0,
-                                      "rejected": 0, "sessions_live": 0, "weight": 1.0})
-            d["chunks"] += st.get("chunks", 0)
-            d["highlight_chunks"] += st.get("highlight_chunks", 0)
-            d["sessions_live"] += 1 if st.get("live") else 0
-    for c in clips:
-        if c.get("parent_id"):
-            continue
-        d = per.get(c["streamer"])
-        if d and c["status"] in ("approved", "rejected"):
-            d[c["status"]] += 1
-    for d in per.values():
-        d["hit_rate"] = round(100.0 * d["approved"] / d["chunks"], 1) if d["chunks"] else 0.0
-    daily = {}
-    for c in clips:
-        day = time.strftime("%Y-%m-%d", time.gmtime(c.get("created") or 0))
-        e = daily.setdefault(day, {"day": day, "approved": 0, "rejected": 0})
-        if c["status"] in ("approved", "rejected"):
-            e[c["status"]] += 1
-    soc = {}
-    for v in social:
-        p = soc.setdefault(v["platform"], {"platform": v["platform"], "videos": 0, "views": 0, "likes": 0, "ret": []})
-        p["videos"] += 1
-        p["views"] += v.get("views") or 0
-        p["likes"] += v.get("likes") or 0
-        if v.get("retention_pct") is not None:
-            p["ret"].append(v["retention_pct"])
-    social_totals = [{"platform": p["platform"], "videos": p["videos"], "views": p["views"], "likes": p["likes"],
-                      "retention": (sum(p["ret"]) / len(p["ret"])) if p["ret"] else None} for p in soc.values()]
-    last = runs[-1] if runs else {}
-    stats = {
-        "generated": time.time(), "counts": counts,
-        "rejections": sorted([{"reason": k, "n": v} for k, v in reasons.items()], key=lambda x: -x["n"]),
-        "streamers": sorted(per.values(), key=lambda d: d["name"].lower()),
-        "daily": sorted(daily.values(), key=lambda d: d["day"])[-14:], "social": social_totals,
-        "last_run": {k: last.get(k) for k in ("run_id", "started", "ended", "live", "recorded", "clips", "errors",
-                                               "tool_versions", "kind")},
-        "runs": [{k: r.get(k) for k in ("run_id", "started", "ended", "kind", "live", "recorded", "clips")}
-                 for r in runs[-30:]],
-    }
-    index = sorted(clips, key=lambda c: c.get("created") or 0, reverse=True)[:600]
-    index = [{k: c.get(k) for k in ("id", "parent_id", "streamer", "platform", "status", "reject_reason", "score",
-                                    "peak_type", "created", "language", "final_url", "thumb_url", "source_url",
-                                    "posted")} | {"duration": (c.get("traits") or {}).get("final_duration"),
-                                                   "transcript": (c.get("transcript") or "")[:300]} for c in index]
+    stats = stats_builder.build(clips, runs, social, streamers, rules)
+    index = sorted(clips, key=lambda c: c.get("created") or 0, reverse=True)[:800]
+    index = [stats_builder.index_entry(c) for c in index]
     (REPO_DATA / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1))
     (REPO_DATA / "clips_index.json").write_text(json.dumps(index, ensure_ascii=False))
+    (REPO_DATA / "queue.json").write_text(json.dumps(stats_builder.queue_view(clips, rules), ensure_ascii=False,
+                                                     indent=1))
+    (REPO_DATA / "vault.json").write_text(json.dumps(stats_builder.vault_view(clips), ensure_ascii=False))
 
 
 # ---------------------------------------------------------------- commit with retry

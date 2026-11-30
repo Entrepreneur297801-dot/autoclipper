@@ -8,13 +8,14 @@ Chunks without highlights are deleted as soon as their neighbour has been analys
 import calendar
 import csv
 import json
+import re
 import time
 from pathlib import Path
 
 import numpy as np
 
-from common import (CHUNK_DIR, ex, get_logger, get_setting, jdump, load_rules, log_event, q, q1, run, safe_unlink,
-                    set_setting)
+from common import (CHUNK_DIR, PLATFORM_LABELS, ex, get_logger, get_setting, jdump, load_rules, load_streamers,
+                    log_event, q, q1, run, safe_unlink, set_setting)
 
 log = get_logger("detector")
 SR = 8000
@@ -27,6 +28,32 @@ def _parse_ts(name):
         return None
 
 
+def session_meta(streamer_dir, session_dir):
+    """Streamer and platform of a recording session, exactly as the watcher wrote them at capture time.
+    If meta.json is missing, they are recovered from the folder names (<Streamer>/<Streamer>-<platform>-<time>)
+    and the streamer name is matched against streamers.json, so a clip is never labelled 'unknown'."""
+    meta = {}
+    try:
+        meta = json.loads((session_dir / "meta.json").read_text())
+    except Exception:
+        meta = {}
+    names = {re.sub(r"[^A-Za-z0-9]+", "", s["name"]).lower(): s for s in load_streamers()}
+    streamer = meta.get("streamer") or ""
+    platform = str(meta.get("platform") or "").lower()
+    parts = session_dir.name.split("-")
+    if not platform and len(parts) >= 3 and parts[-2] in PLATFORM_LABELS:
+        platform = parts[-2]
+    if not streamer:
+        s = names.get(streamer_dir.name.lower())
+        streamer = s["name"] if s else streamer_dir.name
+    if platform not in PLATFORM_LABELS:
+        s = names.get(re.sub(r"[^A-Za-z0-9]+", "", streamer).lower())
+        handles = [p for p in ("twitch", "kick", "youtube") if s and s.get(p)]
+        platform = handles[0] if len(handles) == 1 else (platform or "twitch")
+    return {"streamer": streamer, "platform": platform, "platform_label": PLATFORM_LABELS[platform],
+            "session_id": meta.get("session_id") or session_dir.name, "source_channel": meta.get("source_channel", "")}
+
+
 def register_chunks():
     """Insert newly completed chunks (listed in ffmpeg's segment list) into the database."""
     added = 0
@@ -37,10 +64,7 @@ def register_chunks():
             list_csv = session_dir / "list.csv"
             if not list_csv.exists():
                 continue
-            try:
-                meta = json.loads((session_dir / "meta.json").read_text())
-            except Exception:
-                meta = {"streamer": streamer_dir.name, "platform": "unknown", "session_id": session_dir.name}
+            meta = session_meta(streamer_dir, session_dir)
             try:
                 rows = list(csv.reader(list_csv.open()))
             except Exception:
@@ -61,10 +85,10 @@ def register_chunks():
                 if duration <= 1:
                     safe_unlink(path)
                     continue
-                ex("INSERT OR IGNORE INTO chunks (streamer, platform, path, session_id, start_ts, duration, status, created) "
-                   "VALUES (?,?,?,?,?,?, 'pending', ?)",
-                   (meta.get("streamer", streamer_dir.name), meta.get("platform", "unknown"), str(path),
-                    meta.get("session_id", session_dir.name), start_ts, duration, time.time()))
+                ex("INSERT OR IGNORE INTO chunks (streamer, platform, path, session_id, source_channel, start_ts, "
+                   "duration, status, created) VALUES (?,?,?,?,?,?,?, 'pending', ?)",
+                   (meta["streamer"], meta["platform"], str(path), meta["session_id"], meta.get("source_channel", ""),
+                    start_ts, duration, time.time()))
                 added += 1
             if (session_dir / "ended").exists():
                 leftovers = [p for p in session_dir.glob("*.ts") if not q1("SELECT id FROM chunks WHERE path=?", (str(p),))]
@@ -219,12 +243,17 @@ def create_candidates(chunk, highlights):
         if dup:
             continue
         hour = time.gmtime(h["peak_ts"]).tm_hour
-        traits = {"streamer": chunk["streamer"], "platform": chunk["platform"], "score": round(h["score"], 3),
-                  "peak_type": h["peak_type"], "hour_utc": hour, "duration": round(h["end_ts"] - h["start_ts"], 1)}
-        cid = ex("INSERT INTO clips (streamer, platform, session_id, start_ts, end_ts, peak_ts, score, audio_z, chat_z, "
-                 "peak_type, status, traits, created, updated) VALUES (?,?,?,?,?,?,?,?,?,?, 'candidate', ?, ?, ?)",
-                 (chunk["streamer"], chunk["platform"], chunk["session_id"], h["start_ts"], h["end_ts"], h["peak_ts"],
-                  h["score"], h["audio_z"], h["chat_z"], h["peak_type"], jdump(traits), time.time(), time.time()))
+        label = PLATFORM_LABELS.get(chunk["platform"], chunk["platform"])
+        traits = {"streamer": chunk["streamer"], "platform": chunk["platform"], "platform_label": label,
+                  "score": round(h["score"], 3), "peak_type": h["peak_type"], "hour_utc": hour,
+                  "duration": round(h["end_ts"] - h["start_ts"], 1), "audio_z": round(h["audio_z"], 2),
+                  "chat_z": round(h["chat_z"], 2)}
+        cid = ex("INSERT INTO clips (streamer, platform, platform_label, source_channel, session_id, start_ts, end_ts, "
+                 "peak_ts, score, audio_z, chat_z, peak_type, status, traits, created, updated, kind, channel, triage) "
+                 "VALUES (?,?,?,?,?,?,?,?,?,?,?,?, 'candidate', ?, ?, ?, 'stream', 'main', 'pending')",
+                 (chunk["streamer"], chunk["platform"], label, chunk.get("source_channel") or "", chunk["session_id"],
+                  h["start_ts"], h["end_ts"], h["peak_ts"], h["score"], h["audio_z"], h["chat_z"], h["peak_type"],
+                  jdump(traits), time.time(), time.time()))
         ids.append(cid)
         log.info("candidate clip #%s %s score=%.2f (%s)", cid, chunk["streamer"], h["score"], h["peak_type"])
     return ids
@@ -233,8 +262,8 @@ def create_candidates(chunk, highlights):
 def chunk_needed(chunk):
     """A chunk is needed if any clip (not rejected/deleted) overlaps it, or its successor is not analysed yet."""
     end = chunk["start_ts"] + chunk["duration"]
-    clip = q1("SELECT id FROM clips WHERE session_id=? AND start_ts < ? AND end_ts > ? AND status NOT IN "
-              "('rejected','deleted','error')", (chunk["session_id"], end + 2, chunk["start_ts"] - 2))
+    clip = q1("SELECT id FROM clips WHERE session_id=? AND streamer=? AND start_ts < ? AND end_ts > ? AND status NOT IN "
+              "('rejected','deleted','error')", (chunk["session_id"], chunk["streamer"], end + 2, chunk["start_ts"] - 2))
     return clip is not None
 
 
@@ -284,14 +313,14 @@ def process_pending(limit=4):
     return done
 
 
-def chunks_for_range(session_id, start_ts, end_ts):
-    return q("SELECT * FROM chunks WHERE session_id=? AND deleted IS NULL AND start_ts < ? AND start_ts + duration > ? "
-             "ORDER BY start_ts", (session_id, end_ts, start_ts))
+def chunks_for_range(session_id, start_ts, end_ts, streamer):
+    return q("SELECT * FROM chunks WHERE session_id=? AND streamer=? AND deleted IS NULL AND start_ts < ? AND "
+             "start_ts + duration > ? ORDER BY start_ts", (session_id, streamer, end_ts, start_ts))
 
 
 def range_ready(clip):
     """True when every chunk covering the clip range has been recorded (or the session ended)."""
-    chunks = chunks_for_range(clip["session_id"], clip["start_ts"], clip["end_ts"])
+    chunks = chunks_for_range(clip["session_id"], clip["start_ts"], clip["end_ts"], clip["streamer"])
     if not chunks:
         return False, chunks
     last_end = chunks[-1]["start_ts"] + chunks[-1]["duration"]

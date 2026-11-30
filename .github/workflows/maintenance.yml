@@ -1,5 +1,6 @@
 # Daily 04:30 UTC: social stats sync, 48h source cleanup, clip expiry, tool version check.
-# Sunday 03:00 UTC: weekly retention-vs-trait analyzer (tunes rules.json).
+# Sunday 03:00 UTC: weekly retention-vs-trait analyzer (tunes rules.json) and the AI Studio sub-niche
+# evolution proposal (waits for your Approve in the dashboard). "evolve" makes only a new proposal.
 # (yt-dlp and streamlink are installed fresh at their latest versions in every recording run.)
 name: Maintenance
 on:
@@ -13,7 +14,7 @@ on:
         required: true
         default: daily
         type: choice
-        options: [daily, weekly, selftest]
+        options: [daily, weekly, selftest, evolve]
 permissions:
   contents: write
 concurrency:
@@ -22,9 +23,10 @@ concurrency:
 jobs:
   maintenance:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     env:
       GITHUB_TOKEN: ${{ github.token }}
+      GH_TOKEN: ${{ github.token }}
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
       AC_HF_TOKEN: ${{ secrets.HF_TOKEN }}
       AC_DATASET_REPO: ${{ vars.AC_DATASET_REPO }}
@@ -47,6 +49,8 @@ jobs:
       AC_KICK_CLIENT_SECRET: ${{ secrets.KICK_CLIENT_SECRET }}
       AC_GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       AC_GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      AC_POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
+      AC_ALL_SECRETS: ${{ toJSON(secrets) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -57,9 +61,11 @@ jobs:
       - name: Install system packages
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core espeak-ng >/dev/null
       - name: Install light Python packages
-        run: pip install -q --upgrade -r requirements-light.txt
+        run: |
+          pip install -q --upgrade -r requirements-light.txt
+          if [ "${{ inputs.task }}" = "selftest" ]; then pip install -q --upgrade -r requirements-studio.txt opencv-python-headless; fi
       - name: Pick task
         id: t
         run: |
