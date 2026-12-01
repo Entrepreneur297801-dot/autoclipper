@@ -1,5 +1,5 @@
 {
- "generated": 1796115647.4241006,
+ "generated": 1796118437.0650687,
  "counts": {
   "approved": 52,
   "rejected": 18
@@ -191,11 +191,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 74,
+   "chunks": 75,
    "highlight_chunks": 8,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 10,
+   "sessions_live": 11,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -329,18 +329,23 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "daily-20261201",
-  "started": 1796107472.1535027,
-  "ended": 1796107473.7125242,
-  "live": null,
-  "recorded": null,
-  "clips": null,
-  "errors": null,
+  "run_id": "46619497961",
+  "started": 1796118331.131717,
+  "ended": 1796118436.6282046,
+  "live": [
+   "NickEh30"
+  ],
+  "recorded": [
+   "NickEh30"
+  ],
+  "clips": [],
+  "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.11.23",
-   "streamlink": "streamlink 8.6.3"
+   "streamlink": "streamlink 8.6.3",
+   "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
   },
-  "kind": "daily"
+  "kind": "session"
  },
  "runs": [
   {
@@ -733,6 +738,19 @@
    "live": null,
    "recorded": null,
    "clips": null
+  },
+  {
+   "run_id": "46619497961",
+   "started": 1796118331.131717,
+   "ended": 1796118436.6282046,
+   "kind": "session",
+   "live": [
+    "NickEh30"
+   ],
+   "recorded": [
+    "NickEh30"
+   ],
+   "clips": []
   }
  ],
  "internal": {
