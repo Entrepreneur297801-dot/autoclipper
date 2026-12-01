@@ -1,5 +1,5 @@
 {
- "generated": 1796149367.6171887,
+ "generated": 1796156021.8992794,
  "counts": {
   "approved": 54,
   "rejected": 18
@@ -114,13 +114,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 19,
-   "highlight_chunks": 11,
+   "chunks": 20,
+   "highlight_chunks": 12,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 3,
+   "sessions_live": 4,
    "weight": 1.0,
-   "hit_rate": 26.3
+   "hit_rate": 25.0
   },
   {
    "name": "IShowSpeed",
@@ -329,18 +329,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "46709686972",
-  "started": 1796148100.8209474,
-  "ended": 1796148520.5775523,
+  "run_id": "46733157848",
+  "started": 1796155440.9118872,
+  "ended": 1796155850.0812342,
   "live": [
-   "Alanzoka",
-   "AuronPlay",
-   "ohnePixel"
+   "HutchMF"
   ],
   "recorded": [
-   "Alanzoka",
-   "AuronPlay",
-   "ohnePixel"
+   "HutchMF"
   ],
   "clips": [],
   "errors": [],
@@ -796,6 +792,19 @@
     "Alanzoka",
     "AuronPlay",
     "ohnePixel"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "46733157848",
+   "started": 1796155440.9118872,
+   "ended": 1796155850.0812342,
+   "kind": "session",
+   "live": [
+    "HutchMF"
+   ],
+   "recorded": [
+    "HutchMF"
    ],
    "clips": []
   }

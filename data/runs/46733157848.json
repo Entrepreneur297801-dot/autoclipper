@@ -1,0 +1,60 @@
+{
+ "run_id": "46733157848",
+ "kind": "session",
+ "started": 1796155440.9118872,
+ "ended": 1796155850.0812342,
+ "live": [
+  "HutchMF"
+ ],
+ "recorded": [
+  "HutchMF"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Agent00": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Zerkaa": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Syndicate": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CohhCarnage": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "HutchMF": {
+   "live": true,
+   "platform": "twitch",
+   "title": "TACO TUESDAY | FEEDING SHORTMERCS AND A VENEZUELAN DEALER TO A DEINOSUCHUS",
+   "viewers": 7758,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
