@@ -1,0 +1,70 @@
+{
+ "run_id": "46709686972",
+ "kind": "session",
+ "started": 1796148100.8209474,
+ "ended": 1796148520.5775523,
+ "live": [
+  "Alanzoka",
+  "AuronPlay",
+  "ohnePixel"
+ ],
+ "recorded": [
+  "Alanzoka",
+  "AuronPlay",
+  "ohnePixel"
+ ],
+ "clips": [],
+ "skipped_candidates": 2,
+ "streamers": {
+  "Squeezie": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "KaiCenat": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Alanzoka": {
+   "live": true,
+   "platform": "twitch",
+   "title": "reta final do gta 6 aproveitem enquanto pode porque em breve tudo chegará ao fim",
+   "viewers": 15021,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "AuronPlay": {
+   "live": true,
+   "platform": "twitch",
+   "title": "HOLAAAAA REVIVÍ  💅 CÓDIGOS PARA SUBS 🌴 GTA VI A 60 FPS Y EN PS5 PRO 🤓 DÍA 9",
+   "viewers": 28532,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "ohnePixel": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🔴[DROPS] GTA 6 FULL PLAYTHROUGH *RARE ENDING*🔴",
+   "viewers": 26159,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

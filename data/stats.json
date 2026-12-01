@@ -1,5 +1,5 @@
 {
- "generated": 1796141187.9385579,
+ "generated": 1796148629.842796,
  "counts": {
   "approved": 54,
   "rejected": 18
@@ -37,22 +37,22 @@
   {
    "name": "Alanzoka",
    "enabled": true,
-   "chunks": 2,
-   "highlight_chunks": 2,
+   "chunks": 3,
+   "highlight_chunks": 3,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 2,
+   "sessions_live": 3,
    "weight": 1.0,
-   "hit_rate": 50.0
+   "hit_rate": 33.3
   },
   {
    "name": "AuronPlay",
    "enabled": true,
-   "chunks": 0,
+   "chunks": 1,
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 0,
+   "sessions_live": 1,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -202,13 +202,13 @@
   {
    "name": "ohnePixel",
    "enabled": true,
-   "chunks": 15,
-   "highlight_chunks": 12,
+   "chunks": 16,
+   "highlight_chunks": 13,
    "approved": 1,
    "rejected": 4,
-   "sessions_live": 2,
+   "sessions_live": 3,
    "weight": 1.0,
-   "hit_rate": 6.7
+   "hit_rate": 6.2
   },
   {
    "name": "sodapoppin",
@@ -329,14 +329,18 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "46677495513",
-  "started": 1796138397.630326,
-  "ended": 1796138503.1371934,
+  "run_id": "46709686972",
+  "started": 1796148100.8209474,
+  "ended": 1796148520.5775523,
   "live": [
-   "NickEh30"
+   "Alanzoka",
+   "AuronPlay",
+   "ohnePixel"
   ],
   "recorded": [
-   "NickEh30"
+   "Alanzoka",
+   "AuronPlay",
+   "ohnePixel"
   ],
   "clips": [],
   "errors": [],
@@ -775,6 +779,23 @@
    ],
    "recorded": [
     "NickEh30"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "46709686972",
+   "started": 1796148100.8209474,
+   "ended": 1796148520.5775523,
+   "kind": "session",
+   "live": [
+    "Alanzoka",
+    "AuronPlay",
+    "ohnePixel"
+   ],
+   "recorded": [
+    "Alanzoka",
+    "AuronPlay",
+    "ohnePixel"
    ],
    "clips": []
   }
