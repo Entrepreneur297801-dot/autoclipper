@@ -1,5 +1,5 @@
 {
- "generated": 1796104991.6624832,
+ "generated": 1796106530.3203366,
  "counts": {
   "approved": 52,
   "rejected": 18
@@ -158,11 +158,11 @@
   {
    "name": "KaiCenat",
    "enabled": true,
-   "chunks": 0,
+   "chunks": 1,
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 0,
+   "sessions_live": 1,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -329,14 +329,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "46573138924",
-  "started": 1796097969.7330017,
-  "ended": 1796098390.1444824,
+  "run_id": "46590350109",
+  "started": 1796106424.3728657,
+  "ended": 1796106529.8753283,
   "live": [
-   "hasanabi"
+   "KaiCenat"
   ],
   "recorded": [
-   "hasanabi"
+   "KaiCenat"
   ],
   "clips": [],
   "errors": [],
@@ -714,6 +714,19 @@
    ],
    "recorded": [
     "hasanabi"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "46590350109",
+   "started": 1796106424.3728657,
+   "ended": 1796106529.8753283,
+   "kind": "session",
+   "live": [
+    "KaiCenat"
+   ],
+   "recorded": [
+    "KaiCenat"
    ],
    "clips": []
   }

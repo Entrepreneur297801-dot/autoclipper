@@ -1,0 +1,60 @@
+{
+ "run_id": "46590350109",
+ "kind": "session",
+ "started": 1796106424.3728657,
+ "ended": 1796106529.8753283,
+ "live": [
+  "KaiCenat"
+ ],
+ "recorded": [
+  "KaiCenat"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Alanzoka": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "AuronPlay": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "ohnePixel": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Squeezie": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "KaiCenat": {
+   "live": true,
+   "platform": "twitch",
+   "title": "OPENING MY $20,000 IRON MAN SUIT",
+   "viewers": 33326,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
