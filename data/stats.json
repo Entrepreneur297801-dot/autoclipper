@@ -1,7 +1,7 @@
 {
- "generated": 1796084058.1149724,
+ "generated": 1796084241.2765014,
  "counts": {
-  "approved": 47,
+  "approved": 48,
   "rejected": 18
  },
  "rejections": [
@@ -37,13 +37,13 @@
   {
    "name": "Alanzoka",
    "enabled": true,
-   "chunks": 0,
-   "highlight_chunks": 0,
-   "approved": 0,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "approved": 1,
    "rejected": 0,
-   "sessions_live": 0,
+   "sessions_live": 1,
    "weight": 1.0,
-   "hit_rate": 0.0
+   "hit_rate": 100.0
   },
   {
    "name": "AuronPlay",
@@ -320,26 +320,28 @@
    "day": "2026-11-30",
    "approved": 36,
    "rejected": 9
+  },
+  {
+   "day": "2026-12-01",
+   "approved": 1,
+   "rejected": 0
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "46400210012",
-  "started": 1796035851.1611204,
-  "ended": 1796038301.8209453,
+  "run_id": "46535115717",
+  "started": 1796083852.2570183,
+  "ended": 1796084239.2206943,
   "live": [
-   "Lacy",
-   "NickEh30",
-   "sodapoppin"
+   "Alanzoka"
   ],
   "recorded": [
-   "NickEh30"
+   "Alanzoka"
   ],
-  "clips": [],
-  "errors": [
-   "recorder for sodapoppin keeps failing; pausing 30 min",
-   "recorder for Lacy keeps failing; pausing 30 min"
+  "clips": [
+   603942523
   ],
+  "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.11.23",
    "streamlink": "streamlink 8.6.3",
@@ -626,16 +628,44 @@
     "NickEh30"
    ],
    "clips": []
+  },
+  {
+   "run_id": "46535115717",
+   "started": 1796083852.2570183,
+   "ended": 1796084239.2206943,
+   "kind": "session",
+   "live": [
+    "Alanzoka"
+   ],
+   "recorded": [
+    "Alanzoka"
+   ],
+   "clips": [
+    603942523
+   ]
   }
  ],
  "internal": {
   "triage": {
    "rejected": 21,
    "accepted": 9,
-   "pending": 2,
+   "pending": 3,
    "reedit": 3
   },
   "by_streamer": [
+   {
+    "streamer": "Alanzoka",
+    "clips": 1,
+    "approved": 1,
+    "rejected": 0,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.3,
+    "accept_rate": 0.0,
+    "approve_rate": 100.0
+   },
    {
     "streamer": "CaseOh",
     "clips": 6,
@@ -770,16 +800,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 44,
-    "approved": 26,
+    "clips": 45,
+    "approved": 27,
     "rejected": 18,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 15,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 30.8,
-    "approve_rate": 59.1
+    "accept_rate": 29.6,
+    "approve_rate": 60.0
    }
   ],
   "by_sub_niche": [
@@ -876,16 +906,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 44,
-    "approved": 26,
+    "clips": 45,
+    "approved": 27,
     "rejected": 18,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 15,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 30.8,
-    "approve_rate": 59.1
+    "accept_rate": 29.6,
+    "approve_rate": 60.0
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -917,8 +947,8 @@
   "by_hour_utc": [
    {
     "hour": 0,
-    "clips": 4,
-    "approved": 2,
+    "clips": 5,
+    "approved": 3,
     "rejected": 2,
     "quarantined": 0,
     "accepted": 0,
@@ -926,7 +956,7 @@
     "posted": 0,
     "score": 0.4,
     "accept_rate": 0.0,
-    "approve_rate": 50.0
+    "approve_rate": 60.0
    },
    {
     "hour": 1,
@@ -1075,16 +1105,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 44,
-    "approved": 26,
+    "clips": 45,
+    "approved": 27,
     "rejected": 18,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 15,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 30.8,
-    "approve_rate": 59.1
+    "accept_rate": 29.6,
+    "approve_rate": 60.0
    },
    {
     "kind": "studio",

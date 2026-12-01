@@ -1,0 +1,226 @@
+{
+ "id": 603942523,
+ "parent_id": null,
+ "streamer": "Alanzoka",
+ "platform": "twitch",
+ "session_id": "Alanzoka-twitch-20261201001053",
+ "start_ts": 1796083856.0,
+ "end_ts": 1796083890.0,
+ "peak_ts": 1796083863.0,
+ "score": 8.277297833043159,
+ "audio_z": 0.16193382441997528,
+ "chat_z": 7.1976605258305035,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 236.0,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "low_confidence": [],
+  "muted_fraction": 0.015,
+  "music_windows": 1,
+  "music_fraction": 0.014,
+  "muted_words": 0,
+  "elapsed_s": 257.0
+ },
+ "transcript": "Você tem que morrer! Hey, eu sou o Laptop. Eu te apreciei. E lembrem -se, eles também. Eles vão estar terminando toda noite. Hoje? Você é o diretor. A operação é a única errada. Ei, espere até você vê tudo isso. E aí, é isso. Olha a volta, olha a volta. Imagina o ca...",
+ "mutes": [],
+ "traits": {
+  "streamer": "Alanzoka",
+  "platform": "twitch",
+  "platform_label": "Twitch",
+  "score": 8.277,
+  "peak_type": "chat",
+  "hour_utc": 0,
+  "duration": 60.0,
+  "audio_z": 0.16,
+  "chat_z": 7.2,
+  "final_duration": 22.87,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "pt",
+  "muted_words": 0,
+  "muted_fraction": 0.015
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0,
+  "punch_windows": [],
+  "punch_zoom": 1.28,
+  "focus": null
+ },
+ "language": "pt",
+ "retries": 0,
+ "created": 1796083947.664388,
+ "updated": 1796084234.348488,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/603942523.mp4",
+ "source_start": 1796083856.0,
+ "source_end": 1796083920.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603942523.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603942523.jpg",
+ "run_id": "46535115717",
+ "kind": "stream",
+ "channel": "main",
+ "sub_niche": null,
+ "platform_label": "Twitch",
+ "source_channel": "alanzoka",
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603942523_1.m4a",
+   "plan": [
+    {
+     "t": 2.6,
+     "sound": "boom"
+    },
+    {
+     "t": 8.6,
+     "sound": "boom"
+    },
+    {
+     "t": 12.0,
+     "sound": "boom"
+    },
+    {
+     "t": 20.37,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603942523_2.m4a",
+   "plan": [
+    {
+     "t": 2.6,
+     "sound": "bonk"
+    },
+    {
+     "t": 8.6,
+     "sound": "bonk"
+    },
+    {
+     "t": 12.0,
+     "sound": "bonk"
+    },
+    {
+     "t": 20.37,
+     "sound": "bonk"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603942523_3.m4a",
+   "plan": [
+    {
+     "t": 2.25,
+     "sound": "gasp"
+    },
+    {
+     "t": 8.25,
+     "sound": "gasp"
+    },
+    {
+     "t": 11.65,
+     "sound": "gasp"
+    },
+    {
+     "t": 20.02,
+     "sound": "gasp"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603942523_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 2.6,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/603942523_5.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 2.6,
+     "sound": "bonk"
+    },
+    {
+     "t": 8.6,
+     "sound": "boom"
+    },
+    {
+     "t": 12.0,
+     "sound": "bonk"
+    },
+    {
+     "t": 20.37,
+     "sound": "boom"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "proven",
+  "techniques": [
+   "jumpcut_soft"
+  ],
+  "pieces": 2,
+  "removed_seconds": 11.13,
+  "punch_ins": 0,
+  "freezes": 0,
+  "focus": null
+ },
+ "ml_score": 0.3273,
+ "queue": null,
+ "mute_terms": [],
+ "halal_review": null,
+ "studio": null
+}
