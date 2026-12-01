@@ -1,5 +1,5 @@
 {
- "generated": 1796097180.895638,
+ "generated": 1796098499.9128304,
  "counts": {
   "approved": 52,
   "rejected": 18
@@ -103,13 +103,13 @@
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 33,
-   "highlight_chunks": 21,
+   "chunks": 34,
+   "highlight_chunks": 22,
    "approved": 2,
    "rejected": 1,
-   "sessions_live": 5,
+   "sessions_live": 6,
    "weight": 1.0,
-   "hit_rate": 6.1
+   "hit_rate": 5.9
   },
   {
    "name": "HutchMF",
@@ -329,20 +329,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "46567459815",
-  "started": 1796095203.0971222,
-  "ended": 1796095569.5422158,
+  "run_id": "46573138924",
+  "started": 1796097969.7330017,
+  "ended": 1796098390.1444824,
   "live": [
-   "CaseOh",
-   "NickEh30",
-   "TheBurntPeanut",
-   "xQc"
+   "hasanabi"
   ],
   "recorded": [
-   "CaseOh",
-   "NickEh30",
-   "TheBurntPeanut",
-   "xQc"
+   "hasanabi"
   ],
   "clips": [],
   "errors": [],
@@ -707,6 +701,19 @@
     "NickEh30",
     "TheBurntPeanut",
     "xQc"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "46573138924",
+   "started": 1796097969.7330017,
+   "ended": 1796098390.1444824,
+   "kind": "session",
+   "live": [
+    "hasanabi"
+   ],
+   "recorded": [
+    "hasanabi"
    ],
    "clips": []
   }

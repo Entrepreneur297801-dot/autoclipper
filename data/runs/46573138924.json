@@ -1,0 +1,60 @@
+{
+ "run_id": "46573138924",
+ "kind": "session",
+ "started": 1796097969.7330017,
+ "ended": 1796098390.1444824,
+ "live": [
+  "hasanabi"
+ ],
+ "recorded": [
+  "hasanabi"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "sodapoppin": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Tfue": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "emiru": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "JENSEN ON THE HILL?!⚠️FLOOD WARNING⚠️RW BLOC W IN SPAIN🚉VINDICATION🚉ISRL UNITY GOVT?🚉GTA6CH4 ENDS🚉🗽CHIRLA AND NILC🗽 !donate",
+   "viewers": 17366,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
