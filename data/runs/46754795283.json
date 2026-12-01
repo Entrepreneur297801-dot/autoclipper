@@ -1,0 +1,67 @@
+{
+ "run_id": "46754795283",
+ "kind": "session",
+ "started": 1796162405.0597765,
+ "ended": 1796162799.4313138,
+ "live": [
+  "NickEh30",
+  "joebartolozzi"
+ ],
+ "recorded": [
+  "NickEh30",
+  "joebartolozzi"
+ ],
+ "clips": [
+  604728051
+ ],
+ "skipped_candidates": 0,
+ "streamers": {
+  "TheBurntPeanut": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "xQc": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CaseOh": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "joebartolozzi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "GTA 6 TUESDAY 84% DONE JOIN JOIN JOIN",
+   "viewers": 12160,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "NickEh30": {
+   "live": true,
+   "platform": "twitch",
+   "title": "FAMILY FRIENDLY GTA 6! (Final Day)",
+   "viewers": 9627,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

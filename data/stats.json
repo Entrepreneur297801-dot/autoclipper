@@ -1,8 +1,8 @@
 {
- "generated": 1796161419.3851423,
+ "generated": 1796162801.1854022,
  "counts": {
   "approved": 55,
-  "rejected": 18
+  "rejected": 19
  },
  "rejections": [
   {
@@ -12,6 +12,10 @@
   {
    "reason": "audio:mostly_muted",
    "n": 2
+  },
+  {
+   "reason": "visual:extreme_gore",
+   "n": 1
   },
   {
    "reason": "visual:gambling",
@@ -147,11 +151,11 @@
   {
    "name": "joebartolozzi",
    "enabled": true,
-   "chunks": 8,
-   "highlight_chunks": 6,
+   "chunks": 9,
+   "highlight_chunks": 7,
    "approved": 0,
-   "rejected": 0,
-   "sessions_live": 1,
+   "rejected": 1,
+   "sessions_live": 2,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -191,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 77,
+   "chunks": 78,
    "highlight_chunks": 8,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 13,
+   "sessions_live": 14,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -324,21 +328,25 @@
   {
    "day": "2026-12-01",
    "approved": 8,
-   "rejected": 0
+   "rejected": 1
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "46733157848",
-  "started": 1796155440.9118872,
-  "ended": 1796155850.0812342,
+  "run_id": "46754795283",
+  "started": 1796162405.0597765,
+  "ended": 1796162799.4313138,
   "live": [
-   "HutchMF"
+   "NickEh30",
+   "joebartolozzi"
   ],
   "recorded": [
-   "HutchMF"
+   "NickEh30",
+   "joebartolozzi"
   ],
-  "clips": [],
+  "clips": [
+   604728051
+  ],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.11.23",
@@ -807,14 +815,31 @@
     "HutchMF"
    ],
    "clips": []
+  },
+  {
+   "run_id": "46754795283",
+   "started": 1796162405.0597765,
+   "ended": 1796162799.4313138,
+   "kind": "session",
+   "live": [
+    "NickEh30",
+    "joebartolozzi"
+   ],
+   "recorded": [
+    "NickEh30",
+    "joebartolozzi"
+   ],
+   "clips": [
+    604728051
+   ]
   }
  ],
  "internal": {
   "triage": {
    "rejected": 24,
    "accepted": 9,
-   "reedit": 4,
-   "pending": 5
+   "pending": 5,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -881,6 +906,19 @@
     "score": 0.3,
     "accept_rate": 40.0,
     "approve_rate": 71.4
+   },
+   {
+    "streamer": "joebartolozzi",
+    "clips": 1,
+    "approved": 0,
+    "rejected": 1,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": null,
+    "accept_rate": null,
+    "approve_rate": 0.0
    },
    {
     "streamer": "Lacy",
@@ -964,16 +1002,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 45,
+    "clips": 46,
     "approved": 27,
-    "rejected": 18,
+    "rejected": 19,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 15,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 29.6,
-    "approve_rate": 60.0
+    "approve_rate": 58.7
    }
   ],
   "by_sub_niche": [
@@ -1083,16 +1121,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 45,
+    "clips": 46,
     "approved": 27,
-    "rejected": 18,
+    "rejected": 19,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 15,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 29.6,
-    "approve_rate": 60.0
+    "approve_rate": 58.7
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1267,16 +1305,16 @@
    },
    {
     "hour": 22,
-    "clips": 6,
+    "clips": 7,
     "approved": 5,
-    "rejected": 1,
+    "rejected": 2,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 3,
     "posted": 0,
     "score": 0.3,
     "accept_rate": 40.0,
-    "approve_rate": 83.3
+    "approve_rate": 71.4
    },
    {
     "hour": 23,
@@ -1295,16 +1333,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 45,
+    "clips": 46,
     "approved": 27,
-    "rejected": 18,
+    "rejected": 19,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 15,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 29.6,
-    "approve_rate": 60.0
+    "approve_rate": 58.7
    },
    {
     "kind": "studio",
@@ -1352,12 +1390,17 @@
     "by_you": 1
    },
    {
-    "reason": "visual:gambling",
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
+   },
+   {
+    "reason": "visual:extreme_gore",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
+    "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
@@ -1367,9 +1410,9 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "visual:alcohol_intoxicants",
     "n": 1,
-    "by_you": 1
+    "by_gate": 1
    }
   ]
  },

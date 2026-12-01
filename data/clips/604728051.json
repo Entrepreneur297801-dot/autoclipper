@@ -1,0 +1,85 @@
+{
+ "id": 604728051,
+ "parent_id": null,
+ "streamer": "joebartolozzi",
+ "platform": "twitch",
+ "session_id": "joebartolozzi-twitch-20261201220007",
+ "start_ts": 1796162413.0,
+ "end_ts": 1796162453.0,
+ "peak_ts": 1796162426.0,
+ "score": 11.623899411013024,
+ "audio_z": 1.24552321434021,
+ "chat_z": 9.324585467942129,
+ "peak_type": "chat",
+ "status": "rejected",
+ "reject_reason": "visual:extreme_gore",
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 3,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 277.6,
+   "hits": {
+    "extreme_gore": [
+     15.0,
+     16.0,
+     17.0
+    ]
+   }
+  },
+  "flagged_at_seconds": [
+   15.0,
+   16.0,
+   17.0
+  ]
+ },
+ "transcript": null,
+ "mutes": null,
+ "traits": {
+  "streamer": "joebartolozzi",
+  "platform": "twitch",
+  "platform_label": "Twitch",
+  "score": 11.624,
+  "peak_type": "chat",
+  "hour_utc": 22,
+  "duration": 60.0,
+  "audio_z": 1.25,
+  "chat_z": 9.32
+ },
+ "render_spec": null,
+ "language": null,
+ "retries": 0,
+ "created": 1796162503.2326915,
+ "updated": 1796162793.9238925,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/604728051.mp4",
+ "source_start": 1796162413.0,
+ "source_end": 1796162483.0,
+ "final_url": null,
+ "thumb_url": null,
+ "run_id": "46754795283",
+ "kind": "stream",
+ "channel": "main",
+ "sub_niche": null,
+ "platform_label": "Twitch",
+ "source_channel": "joe_bartolozzi",
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": null,
+ "sfx_variants": null,
+ "edit_style": null,
+ "ml_score": null,
+ "queue": null,
+ "mute_terms": null,
+ "halal_review": null,
+ "studio": null
+}
