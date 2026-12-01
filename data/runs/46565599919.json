@@ -1,0 +1,75 @@
+{
+ "run_id": "46565599919",
+ "kind": "session",
+ "started": 1796094241.2630432,
+ "ended": 1796094660.7352974,
+ "live": [
+  "CaseOh",
+  "NickEh30",
+  "TheBurntPeanut",
+  "xQc"
+ ],
+ "recorded": [
+  "CaseOh",
+  "NickEh30",
+  "TheBurntPeanut",
+  "xQc"
+ ],
+ "clips": [],
+ "skipped_candidates": 2,
+ "streamers": {
+  "joebartolozzi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "TheBurntPeanut": {
+   "live": true,
+   "platform": "twitch",
+   "title": "AGE OF EMPIRES 2 | JOHN X HABIBI VS COCO & ME | MANY MEN MONDAY | #BUNGULATE",
+   "viewers": 44301,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "xQc": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🐈LIVE🐈CLICK🐈HERE🐈LOCK IN🐈DRAMA🐈NEWS🐈VIDEOS🐈REACTS🐈BEST GAMER 2026🐈BEST STREAMER IN THE W O R L D 🐈",
+   "viewers": 19592,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "CaseOh": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🟨LOSING MY MIND🟨",
+   "viewers": 952,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "NickEh30": {
+   "live": true,
+   "platform": "twitch",
+   "title": "FAMILY FRIENDLY GTA 6! (Day 13)",
+   "viewers": 9714,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
