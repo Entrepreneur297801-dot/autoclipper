@@ -1,0 +1,60 @@
+{
+ "run_id": "46522934055",
+ "kind": "session",
+ "started": 1796084827.5533738,
+ "ended": 1796085181.9002817,
+ "live": [
+  "Alanzoka"
+ ],
+ "recorded": [
+  "Alanzoka"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "AuronPlay": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "ohnePixel": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Squeezie": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "KaiCenat": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Alanzoka": {
+   "live": true,
+   "platform": "twitch",
+   "title": "reta final do gta 6 aproveitem enquanto pode porque em breve tudo chegará ao fim - !progresso",
+   "viewers": 29624,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
