@@ -1,13 +1,13 @@
 {
- "generated": 1796164402.1644635,
+ "generated": 1796169539.367288,
  "counts": {
   "approved": 55,
-  "rejected": 19
+  "rejected": 20
  },
  "rejections": [
   {
    "reason": "visual:awrah_immodesty",
-   "n": 14
+   "n": 15
   },
   {
    "reason": "audio:mostly_muted",
@@ -74,11 +74,11 @@
   {
    "name": "Cinna",
    "enabled": true,
-   "chunks": 0,
-   "highlight_chunks": 0,
+   "chunks": 1,
+   "highlight_chunks": 1,
    "approved": 0,
-   "rejected": 0,
-   "sessions_live": 0,
+   "rejected": 1,
+   "sessions_live": 1,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -328,24 +328,22 @@
   {
    "day": "2026-12-01",
    "approved": 8,
-   "rejected": 1
+   "rejected": 2
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "46754795283",
-  "started": 1796162405.0597765,
-  "ended": 1796162799.4313138,
+  "run_id": "46773250555",
+  "started": 1796169004.4416046,
+  "ended": 1796169425.968183,
   "live": [
-   "NickEh30",
-   "joebartolozzi"
+   "Cinna"
   ],
   "recorded": [
-   "NickEh30",
-   "joebartolozzi"
+   "Cinna"
   ],
   "clips": [
-   604728051
+   604794045
   ],
   "errors": [],
   "tool_versions": {
@@ -832,6 +830,21 @@
    "clips": [
     604728051
    ]
+  },
+  {
+   "run_id": "46773250555",
+   "started": 1796169004.4416046,
+   "ended": 1796169425.968183,
+   "kind": "session",
+   "live": [
+    "Cinna"
+   ],
+   "recorded": [
+    "Cinna"
+   ],
+   "clips": [
+    604794045
+   ]
   }
  ],
  "internal": {
@@ -867,6 +880,19 @@
     "score": 0.7,
     "accept_rate": 0.0,
     "approve_rate": 50.0
+   },
+   {
+    "streamer": "Cinna",
+    "clips": 1,
+    "approved": 0,
+    "rejected": 1,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": null,
+    "accept_rate": null,
+    "approve_rate": 0.0
    },
    {
     "streamer": "hasanabi",
@@ -1002,16 +1028,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 46,
+    "clips": 47,
     "approved": 27,
-    "rejected": 19,
+    "rejected": 20,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 15,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 29.6,
-    "approve_rate": 58.7
+    "approve_rate": 57.4
    }
   ],
   "by_sub_niche": [
@@ -1121,16 +1147,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 46,
+    "clips": 47,
     "approved": 27,
-    "rejected": 19,
+    "rejected": 20,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 15,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 29.6,
-    "approve_rate": 58.7
+    "approve_rate": 57.4
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1318,31 +1344,31 @@
    },
    {
     "hour": 23,
-    "clips": 6,
+    "clips": 7,
     "approved": 4,
-    "rejected": 2,
+    "rejected": 3,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 3,
     "posted": 0,
     "score": 0.3,
     "accept_rate": 25.0,
-    "approve_rate": 66.7
+    "approve_rate": 57.1
    }
   ],
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 46,
+    "clips": 47,
     "approved": 27,
-    "rejected": 19,
+    "rejected": 20,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 15,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 29.6,
-    "approve_rate": 58.7
+    "approve_rate": 57.4
    },
    {
     "kind": "studio",
@@ -1361,8 +1387,8 @@
   "by_rejection_reason": [
    {
     "reason": "visual:awrah_immodesty",
-    "n": 14,
-    "by_gate": 14
+    "n": 15,
+    "by_gate": 15
    },
    {
     "reason": "swipe_left",
