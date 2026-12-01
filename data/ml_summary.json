@@ -1,7 +1,7 @@
 {
- "updated": 1796097177.372996,
- "n_updates": 119,
- "bias": -0.103469,
+ "updated": 1796124164.6061592,
+ "n_updates": 123,
+ "bias": -0.110488,
  "likes": [
   {
    "feature": "src:twitch",
@@ -12,26 +12,6 @@
    "feature": "muted:none",
    "weight": 0.063,
    "n": 59
-  },
-  {
-   "feature": "var:ending=everyone_wins",
-   "weight": 0.061,
-   "n": 4
-  },
-  {
-   "feature": "var:hook_style=mid_action",
-   "weight": 0.061,
-   "n": 4
-  },
-  {
-   "feature": "var:archetype=worker",
-   "weight": 0.059,
-   "n": 2
-  },
-  {
-   "feature": "niche:fast-food-shift-wrong",
-   "weight": 0.059,
-   "n": 2
   },
   {
    "feature": "len:>50s",
@@ -54,6 +34,26 @@
    "n": 11
   },
   {
+   "feature": "var:ending=everyone_wins",
+   "weight": 0.036,
+   "n": 8
+  },
+  {
+   "feature": "var:hook_style=mid_action",
+   "weight": 0.036,
+   "n": 8
+  },
+  {
+   "feature": "var:archetype=worker",
+   "weight": 0.033,
+   "n": 6
+  },
+  {
+   "feature": "niche:fast-food-shift-wrong",
+   "weight": 0.033,
+   "n": 6
+  },
+  {
    "feature": "score:mid",
    "weight": 0.03,
    "n": 21
@@ -66,54 +66,54 @@
  ],
  "dislikes": [
   {
+   "feature": "len:31-40s",
+   "weight": -0.287,
+   "n": 46
+  },
+  {
    "feature": "tech:pan",
    "weight": -0.282,
    "n": 32
   },
   {
-   "feature": "len:31-40s",
-   "weight": -0.272,
-   "n": 42
-  },
-  {
    "feature": "captions:on",
-   "weight": -0.244,
-   "n": 117
+   "weight": -0.254,
+   "n": 121
   },
   {
    "feature": "kind:studio",
-   "weight": -0.215,
-   "n": 34
+   "weight": -0.231,
+   "n": 38
   },
   {
    "feature": "channel:roblox-stories",
-   "weight": -0.215,
-   "n": 34
+   "weight": -0.231,
+   "n": 38
   },
   {
    "feature": "layout:vertical",
-   "weight": -0.215,
-   "n": 34
+   "weight": -0.231,
+   "n": 38
   },
   {
    "feature": "style:studio",
-   "weight": -0.215,
-   "n": 34
+   "weight": -0.231,
+   "n": 38
   },
   {
    "feature": "tech:still",
-   "weight": -0.215,
-   "n": 34
+   "weight": -0.231,
+   "n": 38
   },
   {
    "feature": "tech:zoom_in",
-   "weight": -0.215,
-   "n": 34
+   "weight": -0.231,
+   "n": 38
   },
   {
    "feature": "tech:shake",
-   "weight": -0.158,
-   "n": 22
+   "weight": -0.177,
+   "n": 26
   },
   {
    "feature": "var:twist_timing=last_3_seconds",
@@ -142,12 +142,13 @@
    "1": 1.9405
   },
   "kind:studio": {
-   "1": 2.2551,
-   "3": 0.97,
-   "5": 1.0
+   "1": 2.1874,
+   "3": 0.9409,
+   "5": 1.97
   },
   "niche:fast-food-shift-wrong": {
-   "1": 1.9405
+   "1": 1.8823,
+   "5": 1.0
   },
   "niche:mm2-detective-fail": {
    "1": 0.485,
@@ -183,39 +184,11 @@
   "wrong_streamer": 1
  },
  "custom_tags": {
-  "#Notentertaining": 9,
-  "#Badstorywriting": 6,
-  "#Badstyle": 7
+  "#Notentertaining": 10,
+  "#Badstorywriting": 7,
+  "#Badstyle": 8
  },
  "recent": [
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.176,
-   "note": "#Notentertaining #603067877"
-  },
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.162,
-   "note": "reject #603067877"
-  },
-  {
-   "ts": 1796065168,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.15,
-   "note": "accept #603033354"
-  },
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.222,
-   "note": "reject #603033348"
-  },
   {
    "ts": 1796065168,
    "y": 0.0,
@@ -362,6 +335,34 @@
    "w": 1.0,
    "p": 0.052,
    "note": "reject #604068207"
+  },
+  {
+   "ts": 1796124165,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.099,
+   "note": "#Badstorywriting #604073050"
+  },
+  {
+   "ts": 1796124165,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.091,
+   "note": "#Notentertaining #604073050"
+  },
+  {
+   "ts": 1796124165,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.084,
+   "note": "#Badstyle #604073050"
+  },
+  {
+   "ts": 1796124165,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.078,
+   "note": "reject #604073050"
   }
  ]
 }
