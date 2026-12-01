@@ -1,5 +1,5 @@
 {
- "generated": 1796094775.757969,
+ "generated": 1796095590.1242034,
  "counts": {
   "approved": 49,
   "rejected": 18
@@ -59,13 +59,13 @@
   {
    "name": "CaseOh",
    "enabled": true,
-   "chunks": 26,
+   "chunks": 27,
    "highlight_chunks": 12,
    "approved": 3,
    "rejected": 3,
-   "sessions_live": 4,
+   "sessions_live": 5,
    "weight": 1.0,
-   "hit_rate": 11.5
+   "hit_rate": 11.1
   },
   {
    "name": "Cinna",
@@ -191,11 +191,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 73,
-   "highlight_chunks": 7,
+   "chunks": 74,
+   "highlight_chunks": 8,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 9,
+   "sessions_live": 10,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -268,22 +268,22 @@
   {
    "name": "TheBurntPeanut",
    "enabled": true,
-   "chunks": 1,
-   "highlight_chunks": 1,
+   "chunks": 2,
+   "highlight_chunks": 2,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 1,
+   "sessions_live": 2,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "xQc",
    "enabled": true,
-   "chunks": 1,
-   "highlight_chunks": 1,
+   "chunks": 2,
+   "highlight_chunks": 2,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 1,
+   "sessions_live": 2,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -329,9 +329,9 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "46565599919",
-  "started": 1796094241.2630432,
-  "ended": 1796094660.7352974,
+  "run_id": "46567459815",
+  "started": 1796095203.0971222,
+  "ended": 1796095569.5422158,
   "live": [
    "CaseOh",
    "NickEh30",
@@ -676,6 +676,25 @@
    "run_id": "46565599919",
    "started": 1796094241.2630432,
    "ended": 1796094660.7352974,
+   "kind": "session",
+   "live": [
+    "CaseOh",
+    "NickEh30",
+    "TheBurntPeanut",
+    "xQc"
+   ],
+   "recorded": [
+    "CaseOh",
+    "NickEh30",
+    "TheBurntPeanut",
+    "xQc"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "46567459815",
+   "started": 1796095203.0971222,
+   "ended": 1796095569.5422158,
    "kind": "session",
    "live": [
     "CaseOh",
@@ -1204,12 +1223,12 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "visual:gambling",
     "n": 1,
-    "by_you": 1
+    "by_gate": 1
    },
    {
-    "reason": "visual:gambling",
+    "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
    },
@@ -1219,9 +1238,9 @@
     "by_you": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
-    "by_gate": 1
+    "by_you": 1
    }
   ]
  },
