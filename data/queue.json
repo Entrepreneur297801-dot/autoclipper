@@ -1,5 +1,5 @@
 {
- "generated": 1796084283.0893698,
+ "generated": 1796084285.694273,
  "mode": "manual",
  "poster_enabled": false,
  "items": [
@@ -469,7 +469,7 @@
    "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603033354.jpg",
    "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603033354.mp4",
    "ml_score": 0.1938,
-   "rank": 12,
+   "rank": 11,
    "pin": 11,
    "auto": false,
    "queued_at": 1796063255.59,
@@ -510,7 +510,7 @@
    "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603435791.jpg",
    "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603435791.mp4",
    "ml_score": 0.1313,
-   "rank": 11,
+   "rank": 12,
    "pin": null,
    "auto": false,
    "queued_at": 1796034501.183,
