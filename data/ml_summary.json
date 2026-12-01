@@ -1,27 +1,27 @@
 {
- "updated": 1796065168.2850704,
- "n_updates": 102,
- "bias": -0.085322,
+ "updated": 1796084282.4229457,
+ "n_updates": 107,
+ "bias": -0.092586,
  "likes": [
   {
+   "feature": "var:ending=everyone_wins",
+   "weight": 0.067,
+   "n": 3
+  },
+  {
+   "feature": "var:hook_style=mid_action",
+   "weight": 0.067,
+   "n": 3
+  },
+  {
    "feature": "src:twitch",
-   "weight": 0.079,
-   "n": 32
+   "weight": 0.066,
+   "n": 33
   },
   {
    "feature": "muted:none",
-   "weight": 0.074,
-   "n": 58
-  },
-  {
-   "feature": "len:>50s",
-   "weight": 0.06,
+   "weight": 0.063,
    "n": 59
-  },
-  {
-   "feature": "var:ending=everyone_wins",
-   "weight": 0.059,
-   "n": 2
   },
   {
    "feature": "var:archetype=worker",
@@ -29,14 +29,14 @@
    "n": 2
   },
   {
-   "feature": "var:hook_style=mid_action",
+   "feature": "niche:fast-food-shift-wrong",
    "weight": 0.059,
    "n": 2
   },
   {
-   "feature": "niche:fast-food-shift-wrong",
-   "weight": 0.059,
-   "n": 2
+   "feature": "len:>50s",
+   "weight": 0.05,
+   "n": 60
   },
   {
    "feature": "streamer:JasonTheWeen",
@@ -54,66 +54,61 @@
    "n": 11
   },
   {
-   "feature": "streamer:CaseOh",
-   "weight": 0.037,
-   "n": 29
-  },
-  {
    "feature": "score:mid",
    "weight": 0.03,
    "n": 21
+  },
+  {
+   "feature": "streamer:hasanabi",
+   "weight": 0.025,
+   "n": 3
   }
  ],
  "dislikes": [
   {
-   "feature": "tech:pan",
-   "weight": -0.25,
-   "n": 16
+   "feature": "len:31-40s",
+   "weight": -0.255,
+   "n": 33
   },
   {
-   "feature": "len:31-40s",
-   "weight": -0.245,
-   "n": 30
+   "feature": "tech:pan",
+   "weight": -0.255,
+   "n": 20
   },
   {
    "feature": "captions:on",
-   "weight": -0.226,
-   "n": 101
+   "weight": -0.228,
+   "n": 105
   },
   {
    "feature": "kind:studio",
-   "weight": -0.183,
-   "n": 18
+   "weight": -0.188,
+   "n": 22
   },
   {
    "feature": "channel:roblox-stories",
-   "weight": -0.183,
-   "n": 18
+   "weight": -0.188,
+   "n": 22
   },
   {
    "feature": "layout:vertical",
-   "weight": -0.183,
-   "n": 18
+   "weight": -0.188,
+   "n": 22
   },
   {
    "feature": "style:studio",
-   "weight": -0.183,
-   "n": 18
+   "weight": -0.188,
+   "n": 22
   },
   {
    "feature": "tech:still",
-   "weight": -0.183,
-   "n": 18
+   "weight": -0.188,
+   "n": 22
   },
   {
    "feature": "tech:zoom_in",
-   "weight": -0.183,
-   "n": 18
-  },
-  {
-   "feature": "tech:shake",
-   "weight": -0.154,
-   "n": 15
+   "weight": -0.188,
+   "n": 22
   },
   {
    "feature": "var:hook_style=question_to_viewer",
@@ -121,9 +116,14 @@
    "n": 8
   },
   {
-   "feature": "muted:few",
-   "weight": -0.131,
-   "n": 23
+   "feature": "tech:shake",
+   "weight": -0.146,
+   "n": 16
+  },
+  {
+   "feature": "var:escalation_speed=medium",
+   "weight": -0.138,
+   "n": 10
   }
  ],
  "sound": {
@@ -184,45 +184,10 @@
  },
  "custom_tags": {
   "#Notentertaining": 8,
-  "#Badstorywriting": 4,
-  "#Badstyle": 5
+  "#Badstorywriting": 5,
+  "#Badstyle": 6
  },
  "recent": [
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.459,
-   "note": "reject #603121402"
-  },
-  {
-   "ts": 1796065168,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.389,
-   "note": "accept #603121392"
-  },
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.49,
-   "note": "#Notentertaining #603067898"
-  },
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.416,
-   "note": "reject #603067898"
-  },
-  {
-   "ts": 1796065168,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.355,
-   "note": "accept #602996349"
-  },
   {
    "ts": 1796065168,
    "y": 0.0,
@@ -362,6 +327,41 @@
    "w": 1.0,
    "p": 0.203,
    "note": "accept #603436217"
+  },
+  {
+   "ts": 1796084282,
+   "y": 0.35,
+   "w": 0.5,
+   "p": 0.11,
+   "note": "re-edit #603607021"
+  },
+  {
+   "ts": 1796084282,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.08,
+   "note": "#Badstorywriting #603806905"
+  },
+  {
+   "ts": 1796084282,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.074,
+   "note": "#Badstyle #603806905"
+  },
+  {
+   "ts": 1796084282,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.069,
+   "note": "reject #603806905"
+  },
+  {
+   "ts": 1796084282,
+   "y": 0.0,
+   "w": 0.5,
+   "p": 0.521,
+   "note": "keep rejected #603302194"
   }
  ]
 }

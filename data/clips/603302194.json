@@ -90,5 +90,26 @@
  "source_end": null,
  "final_url": null,
  "thumb_url": null,
- "run_id": "46365752190"
+ "run_id": "46365752190",
+ "kind": "stream",
+ "channel": "main",
+ "sub_niche": null,
+ "platform_label": "Twitch",
+ "source_channel": null,
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": null,
+ "sfx_variants": null,
+ "edit_style": null,
+ "ml_score": null,
+ "queue": null,
+ "mute_terms": null,
+ "halal_review": {
+  "kept": true,
+  "kept_ts": 1796083960.377
+ },
+ "studio": null
 }

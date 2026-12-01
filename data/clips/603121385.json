@@ -89,7 +89,7 @@
  "sound_variant": 1,
  "sfx_variants": null,
  "edit_style": null,
- "ml_score": 0.3408,
+ "ml_score": 0.3267,
  "queue": {
   "queued_at": 1796062897.753,
   "targets": {
@@ -108,7 +108,8 @@
   },
   "auto": false,
   "rank": 4,
-  "value": 0.4835
+  "value": 0.4835,
+  "pin": 4
  },
  "mute_terms": null,
  "halal_review": null,

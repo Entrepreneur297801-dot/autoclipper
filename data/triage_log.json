@@ -1,5 +1,19 @@
 [
  {
+  "ts": 1796084282.7543898,
+  "events": 7,
+  "dashboard_events": 7,
+  "files": 0,
+  "recut_jobs": 0,
+  "studio_jobs": 1,
+  "autopilot_queued": [],
+  "rescored": 10,
+  "notes": [
+   "studio evolution approve: proposal already superseded"
+  ],
+  "run_id": "46543959301"
+ },
+ {
   "ts": 1796065168.9842887,
   "events": 51,
   "dashboard_events": 51,

@@ -225,7 +225,7 @@
   "freezes": 1,
   "focus": null
  },
- "ml_score": 0.3139,
+ "ml_score": 0.3004,
  "queue": {
   "queued_at": 1796063324.662,
   "targets": {
@@ -244,7 +244,8 @@
   },
   "auto": false,
   "rank": 3,
-  "value": 0.4846
+  "value": 0.4846,
+  "pin": 3
  },
  "mute_terms": [],
  "halal_review": null,

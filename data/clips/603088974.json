@@ -114,7 +114,8 @@
   },
   "auto": false,
   "rank": 8,
-  "value": 0.4285
+  "value": 0.4285,
+  "pin": 8
  },
  "mute_terms": null,
  "halal_review": null,

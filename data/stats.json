@@ -1,5 +1,5 @@
 {
- "generated": 1796084241.2765014,
+ "generated": 1796084283.085924,
  "counts": {
   "approved": 48,
   "rejected": 18
@@ -647,10 +647,10 @@
  ],
  "internal": {
   "triage": {
-   "rejected": 21,
+   "rejected": 22,
    "accepted": 9,
-   "pending": 3,
-   "reedit": 3
+   "reedit": 4,
+   "pending": 1
   },
   "by_streamer": [
    {
@@ -792,7 +792,7 @@
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
-    "swiped_left": 6,
+    "swiped_left": 7,
     "posted": 0,
     "score": 0.3,
     "accept_rate": 11.1,
@@ -937,7 +937,7 @@
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
-    "swiped_left": 0,
+    "swiped_left": 1,
     "posted": 0,
     "score": 0.1,
     "accept_rate": 0.0,
@@ -1056,7 +1056,7 @@
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
-    "swiped_left": 0,
+    "swiped_left": 1,
     "posted": 0,
     "score": 0.1,
     "accept_rate": 0.0,
@@ -1123,7 +1123,7 @@
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
-    "swiped_left": 6,
+    "swiped_left": 7,
     "posted": 0,
     "score": 0.3,
     "accept_rate": 11.1,
@@ -1148,8 +1148,8 @@
    },
    {
     "reason": "#Badstorywriting, #Badstyle",
-    "n": 3,
-    "by_you": 3
+    "n": 4,
+    "by_you": 4
    },
    {
     "reason": "audio:mostly_muted",

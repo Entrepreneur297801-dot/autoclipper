@@ -213,7 +213,7 @@
   "freezes": 1,
   "focus": null
  },
- "ml_score": 0.3608,
+ "ml_score": 0.3425,
  "queue": {
   "queued_at": 1796063137.034,
   "targets": {
@@ -237,7 +237,8 @@
    "youtube": 1796086800.0,
    "tiktok": 1796086800.0,
    "instagram": 1796086800.0
-  }
+  },
+  "pin": 0
  },
  "mute_terms": [],
  "halal_review": null,
