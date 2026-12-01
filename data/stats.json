@@ -1,5 +1,5 @@
 {
- "generated": 1796096596.9816127,
+ "generated": 1796096860.1596904,
  "counts": {
   "approved": 50,
   "rejected": 18
@@ -1236,12 +1236,12 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "visual:gambling",
     "n": 1,
-    "by_you": 1
+    "by_gate": 1
    },
    {
-    "reason": "visual:gambling",
+    "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
    },
@@ -1251,9 +1251,9 @@
     "by_you": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
-    "by_gate": 1
+    "by_you": 1
    }
   ]
  },

@@ -300,7 +300,7 @@
   {
    "id": "285a7f994d",
    "created": 1796084057.6507308,
-   "status": "pending",
+   "status": "superseded",
    "ranking": [
     {
      "id": "fast-food-shift-wrong",
@@ -588,6 +588,303 @@
        "hook_style": "countdown"
       },
       "created": 1796084057.6507137
+     }
+    }
+   ],
+   "confidence": "low",
+   "note": "Not enough posted videos yet for most sub-niches, so this ranking leans on your swipes. You can reject it and wait another week."
+  },
+  {
+   "id": "0e77ece017",
+   "created": 1796096859.9445057,
+   "status": "pending",
+   "ranking": [
+    {
+     "id": "fast-food-shift-wrong",
+     "name": "Roblox Fast-Food Shift Gone Wrong",
+     "posts": 0,
+     "videos": 1,
+     "avg_views": 0,
+     "avg_retention": null,
+     "accept_rate": 100.0,
+     "score": 0.25,
+     "basis": "swipes"
+    },
+    {
+     "id": "noob-vs-pro-twist",
+     "name": "1 IQ Noob vs Pro Twist",
+     "posts": 0,
+     "videos": 1,
+     "avg_views": 0,
+     "avg_retention": null,
+     "accept_rate": 0.0,
+     "score": 0.0,
+     "basis": "swipes"
+    },
+    {
+     "id": "adopt-me-scammer-karma",
+     "name": "Adopt Me Scammer Instant Karma",
+     "posts": 0,
+     "videos": 1,
+     "avg_views": 0,
+     "avg_retention": null,
+     "accept_rate": 0.0,
+     "score": 0.0,
+     "basis": "swipes"
+    },
+    {
+     "id": "brookhaven-neighbor-feud",
+     "name": "Brookhaven Neighbor Feud",
+     "posts": 0,
+     "videos": 2,
+     "avg_views": 0,
+     "avg_retention": null,
+     "accept_rate": null,
+     "score": 0.0,
+     "basis": "no data"
+    },
+    {
+     "id": "fake-bacon-hair-millionaire",
+     "name": "Fake Bacon Hair Millionaire",
+     "posts": 0,
+     "videos": 1,
+     "avg_views": 0,
+     "avg_retention": null,
+     "accept_rate": null,
+     "score": 0.0,
+     "basis": "no data"
+    },
+    {
+     "id": "glitched-obby-panic",
+     "name": "Glitched Obby Panic",
+     "posts": 0,
+     "videos": 1,
+     "avg_views": 0,
+     "avg_retention": null,
+     "accept_rate": 0.0,
+     "score": 0.0,
+     "basis": "swipes"
+    },
+    {
+     "id": "mm2-detective-fail",
+     "name": "MM2 Detective Fail",
+     "posts": 0,
+     "videos": 1,
+     "avg_views": 0,
+     "avg_retention": null,
+     "accept_rate": 0.0,
+     "score": 0.0,
+     "basis": "swipes"
+    },
+    {
+     "id": "pacifist-in-chaos-server",
+     "name": "Peaceful Pacifist in Chaos Server",
+     "posts": 0,
+     "videos": 1,
+     "avg_views": 0,
+     "avg_retention": null,
+     "accept_rate": 0.0,
+     "score": 0.0,
+     "basis": "swipes"
+    },
+    {
+     "id": "strict-detention-chaos",
+     "name": "Strict Roblox Detention Chaos",
+     "posts": 0,
+     "videos": 1,
+     "avg_views": 0,
+     "avg_retention": null,
+     "accept_rate": 0.0,
+     "score": 0.0,
+     "basis": "swipes"
+    },
+    {
+     "id": "undercover-admin-trolling",
+     "name": "Undercover Admin Trolling",
+     "posts": 0,
+     "videos": 1,
+     "avg_views": 0,
+     "avg_retention": null,
+     "accept_rate": 0.0,
+     "score": 0.0,
+     "basis": "swipes"
+    }
+   ],
+   "keep": [
+    "fast-food-shift-wrong",
+    "noob-vs-pro-twist",
+    "adopt-me-scammer-karma"
+   ],
+   "replace": [
+    {
+     "old_id": "brookhaven-neighbor-feud",
+     "old_name": "Brookhaven Neighbor Feud",
+     "new": {
+      "id": "fast-food-shift-wrong-m778",
+      "name": "Roblox Fast-Food Shift Gone Wrong (Hyper Voices)",
+      "premise": "A new worker's first shift at a blocky burger restaurant turns into total kitchen chaos.",
+      "setting": "a blocky fast-food restaurant kitchen with burgers, fries and a drive-through window",
+      "variables": {
+       "hook_style": "mid_action",
+       "archetype": "worker",
+       "escalation_speed": "instant_chaos",
+       "twist_timing": "middle",
+       "voice_energy": "hyper",
+       "ending": "everyone_wins"
+      },
+      "template": "fast-food-shift-wrong",
+      "parent": "fast-food-shift-wrong",
+      "mutation": {
+       "voice_energy": "hyper"
+      },
+      "created": 1796096859.9443974
+     }
+    },
+    {
+     "old_id": "fake-bacon-hair-millionaire",
+     "old_name": "Fake Bacon Hair Millionaire",
+     "new": {
+      "id": "noob-vs-pro-twist-m460",
+      "name": "1 IQ Noob vs Pro Twist (Mid Twist + Countdown)",
+      "premise": "A cocky pro laughs at a clueless noob, but the noob accidentally wins every challenge.",
+      "setting": "an obstacle arena with lava pits made of glowing orange blocks",
+      "variables": {
+       "hook_style": "countdown",
+       "archetype": "noob",
+       "escalation_speed": "medium",
+       "twist_timing": "middle",
+       "voice_energy": "hyper",
+       "ending": "role_reversal"
+      },
+      "template": "noob-vs-pro-twist",
+      "parent": "noob-vs-pro-twist",
+      "mutation": {
+       "twist_timing": "middle",
+       "hook_style": "countdown"
+      },
+      "created": 1796096859.944418
+     }
+    },
+    {
+     "old_id": "glitched-obby-panic",
+     "old_name": "Glitched Obby Panic",
+     "new": {
+      "id": "adopt-me-scammer-karma-m302",
+      "name": "Adopt Me Scammer Instant Karma (Win-Win Ending + Slow Burn)",
+      "premise": "A greedy trader tries to scam a kind player out of a rare pet and instantly gets karma in a funny way.",
+      "setting": "a colourful pet-trading plaza with trade booths",
+      "variables": {
+       "hook_style": "question_to_viewer",
+       "archetype": "scammer",
+       "escalation_speed": "slow_burn",
+       "twist_timing": "middle",
+       "voice_energy": "chaotic",
+       "ending": "everyone_wins"
+      },
+      "template": "adopt-me-scammer-karma",
+      "parent": "adopt-me-scammer-karma",
+      "mutation": {
+       "ending": "everyone_wins",
+       "escalation_speed": "slow_burn"
+      },
+      "created": 1796096859.9444394
+     }
+    },
+    {
+     "old_id": "mm2-detective-fail",
+     "old_name": "MM2 Detective Fail",
+     "new": {
+      "id": "fast-food-shift-wrong-m256",
+      "name": "Roblox Fast-Food Shift Gone Wrong (Calm Voices)",
+      "premise": "A new worker's first shift at a blocky burger restaurant turns into total kitchen chaos.",
+      "setting": "a blocky fast-food restaurant kitchen with burgers, fries and a drive-through window",
+      "variables": {
+       "hook_style": "mid_action",
+       "archetype": "worker",
+       "escalation_speed": "instant_chaos",
+       "twist_timing": "middle",
+       "voice_energy": "calm",
+       "ending": "everyone_wins"
+      },
+      "template": "fast-food-shift-wrong",
+      "parent": "fast-food-shift-wrong",
+      "mutation": {
+       "voice_energy": "calm"
+      },
+      "created": 1796096859.9444542
+     }
+    },
+    {
+     "old_id": "pacifist-in-chaos-server",
+     "old_name": "Peaceful Pacifist in Chaos Server",
+     "new": {
+      "id": "noob-vs-pro-twist-m105",
+      "name": "1 IQ Noob vs Pro Twist (Mid Twist)",
+      "premise": "A cocky pro laughs at a clueless noob, but the noob accidentally wins every challenge.",
+      "setting": "an obstacle arena with lava pits made of glowing orange blocks",
+      "variables": {
+       "hook_style": "cold_open_scream",
+       "archetype": "noob",
+       "escalation_speed": "medium",
+       "twist_timing": "middle",
+       "voice_energy": "hyper",
+       "ending": "role_reversal"
+      },
+      "template": "noob-vs-pro-twist",
+      "parent": "noob-vs-pro-twist",
+      "mutation": {
+       "twist_timing": "middle"
+      },
+      "created": 1796096859.944466
+     }
+    },
+    {
+     "old_id": "strict-detention-chaos",
+     "old_name": "Strict Roblox Detention Chaos",
+     "new": {
+      "id": "adopt-me-scammer-karma-m224",
+      "name": "Adopt Me Scammer Instant Karma (Role Reversal)",
+      "premise": "A greedy trader tries to scam a kind player out of a rare pet and instantly gets karma in a funny way.",
+      "setting": "a colourful pet-trading plaza with trade booths",
+      "variables": {
+       "hook_style": "question_to_viewer",
+       "archetype": "scammer",
+       "escalation_speed": "instant_chaos",
+       "twist_timing": "middle",
+       "voice_energy": "chaotic",
+       "ending": "role_reversal"
+      },
+      "template": "adopt-me-scammer-karma",
+      "parent": "adopt-me-scammer-karma",
+      "mutation": {
+       "ending": "role_reversal"
+      },
+      "created": 1796096859.9444766
+     }
+    },
+    {
+     "old_id": "undercover-admin-trolling",
+     "old_name": "Undercover Admin Trolling",
+     "new": {
+      "id": "fast-food-shift-wrong-m728",
+      "name": "Roblox Fast-Food Shift Gone Wrong (Last-Second Twist + Steady)",
+      "premise": "A new worker's first shift at a blocky burger restaurant turns into total kitchen chaos.",
+      "setting": "a blocky fast-food restaurant kitchen with burgers, fries and a drive-through window",
+      "variables": {
+       "hook_style": "mid_action",
+       "archetype": "worker",
+       "escalation_speed": "medium",
+       "twist_timing": "last_3_seconds",
+       "voice_energy": "chaotic",
+       "ending": "everyone_wins"
+      },
+      "template": "fast-food-shift-wrong",
+      "parent": "fast-food-shift-wrong",
+      "mutation": {
+       "twist_timing": "last_3_seconds",
+       "escalation_speed": "medium"
+      },
+      "created": 1796096859.9444885
      }
     }
    ],
