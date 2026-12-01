@@ -1,5 +1,5 @@
 {
- "generated": 1796106567.7952778,
+ "generated": 1796107474.175189,
  "counts": {
   "approved": 52,
   "rejected": 18
@@ -329,23 +329,18 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "46590350109",
-  "started": 1796106424.3728657,
-  "ended": 1796106529.8753283,
-  "live": [
-   "KaiCenat"
-  ],
-  "recorded": [
-   "KaiCenat"
-  ],
-  "clips": [],
-  "errors": [],
+  "run_id": "daily-20261201",
+  "started": 1796107472.1535027,
+  "ended": 1796107473.7125242,
+  "live": null,
+  "recorded": null,
+  "clips": null,
+  "errors": null,
   "tool_versions": {
    "yt-dlp": "2026.11.23",
-   "streamlink": "streamlink 8.6.3",
-   "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+   "streamlink": "streamlink 8.6.3"
   },
-  "kind": "session"
+  "kind": "daily"
  },
  "runs": [
   {
@@ -729,6 +724,15 @@
     "KaiCenat"
    ],
    "clips": []
+  },
+  {
+   "run_id": "daily-20261201",
+   "started": 1796107472.1535027,
+   "ended": 1796107473.7125242,
+   "kind": "daily",
+   "live": null,
+   "recorded": null,
+   "clips": null
   }
  ],
  "internal": {
