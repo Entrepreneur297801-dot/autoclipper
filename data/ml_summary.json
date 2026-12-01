@@ -1,18 +1,8 @@
 {
- "updated": 1796084282.4229457,
- "n_updates": 107,
- "bias": -0.092586,
+ "updated": 1796097177.372996,
+ "n_updates": 119,
+ "bias": -0.103469,
  "likes": [
-  {
-   "feature": "var:ending=everyone_wins",
-   "weight": 0.067,
-   "n": 3
-  },
-  {
-   "feature": "var:hook_style=mid_action",
-   "weight": 0.067,
-   "n": 3
-  },
   {
    "feature": "src:twitch",
    "weight": 0.066,
@@ -22,6 +12,16 @@
    "feature": "muted:none",
    "weight": 0.063,
    "n": 59
+  },
+  {
+   "feature": "var:ending=everyone_wins",
+   "weight": 0.061,
+   "n": 4
+  },
+  {
+   "feature": "var:hook_style=mid_action",
+   "weight": 0.061,
+   "n": 4
   },
   {
    "feature": "var:archetype=worker",
@@ -66,63 +66,63 @@
  ],
  "dislikes": [
   {
-   "feature": "len:31-40s",
-   "weight": -0.255,
-   "n": 33
+   "feature": "tech:pan",
+   "weight": -0.282,
+   "n": 32
   },
   {
-   "feature": "tech:pan",
-   "weight": -0.255,
-   "n": 20
+   "feature": "len:31-40s",
+   "weight": -0.272,
+   "n": 42
   },
   {
    "feature": "captions:on",
-   "weight": -0.228,
-   "n": 105
+   "weight": -0.244,
+   "n": 117
   },
   {
    "feature": "kind:studio",
-   "weight": -0.188,
-   "n": 22
+   "weight": -0.215,
+   "n": 34
   },
   {
    "feature": "channel:roblox-stories",
-   "weight": -0.188,
-   "n": 22
+   "weight": -0.215,
+   "n": 34
   },
   {
    "feature": "layout:vertical",
-   "weight": -0.188,
-   "n": 22
+   "weight": -0.215,
+   "n": 34
   },
   {
    "feature": "style:studio",
-   "weight": -0.188,
-   "n": 22
+   "weight": -0.215,
+   "n": 34
   },
   {
    "feature": "tech:still",
-   "weight": -0.188,
-   "n": 22
+   "weight": -0.215,
+   "n": 34
   },
   {
    "feature": "tech:zoom_in",
-   "weight": -0.188,
-   "n": 22
-  },
-  {
-   "feature": "var:hook_style=question_to_viewer",
-   "weight": -0.147,
-   "n": 8
+   "weight": -0.215,
+   "n": 34
   },
   {
    "feature": "tech:shake",
-   "weight": -0.146,
+   "weight": -0.158,
+   "n": 22
+  },
+  {
+   "feature": "var:twist_timing=last_3_seconds",
+   "weight": -0.15,
    "n": 16
   },
   {
-   "feature": "var:escalation_speed=medium",
-   "weight": -0.138,
+   "feature": "var:hook_style=question_to_viewer",
+   "weight": -0.15,
    "n": 10
   }
  ],
@@ -183,95 +183,11 @@
   "wrong_streamer": 1
  },
  "custom_tags": {
-  "#Notentertaining": 8,
-  "#Badstorywriting": 5,
-  "#Badstyle": 6
+  "#Notentertaining": 9,
+  "#Badstorywriting": 6,
+  "#Badstyle": 7
  },
  "recent": [
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.45,
-   "note": "reject #602996345"
-  },
-  {
-   "ts": 1796065168,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.384,
-   "note": "accept #602996338"
-  },
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.462,
-   "note": "reject #602996330"
-  },
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.382,
-   "note": "reject #603033333"
-  },
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.341,
-   "note": "reject #602996346"
-  },
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.297,
-   "note": "reject #602996325"
-  },
-  {
-   "ts": 1796065168,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.314,
-   "note": "accept #603436210"
-  },
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.341,
-   "note": "#Badstyle #603033361"
-  },
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.298,
-   "note": "#Notentertaining #603033361"
-  },
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.264,
-   "note": "reject #603033361"
-  },
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.236,
-   "note": "#Notentertaining #603067913"
-  },
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.212,
-   "note": "reject #603067913"
-  },
   {
    "ts": 1796065168,
    "y": 0.0,
@@ -362,6 +278,90 @@
    "w": 0.5,
    "p": 0.521,
    "note": "keep rejected #603302194"
+  },
+  {
+   "ts": 1796097177,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.073,
+   "note": "#Badstorywriting #604068207"
+  },
+  {
+   "ts": 1796097177,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.068,
+   "note": "#Notentertaining #604068207"
+  },
+  {
+   "ts": 1796097177,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.064,
+   "note": "#Badstyle #604068207"
+  },
+  {
+   "ts": 1796097177,
+   "y": 0.0,
+   "w": 0.5,
+   "p": 0.056,
+   "note": "keep rejected #603806905"
+  },
+  {
+   "ts": 1796097177,
+   "y": 0.0,
+   "w": 0.5,
+   "p": 0.048,
+   "note": "keep rejected #603450852"
+  },
+  {
+   "ts": 1796097177,
+   "y": 0.0,
+   "w": 0.5,
+   "p": 0.063,
+   "note": "keep rejected #603450853"
+  },
+  {
+   "ts": 1796097177,
+   "y": 0.0,
+   "w": 0.5,
+   "p": 0.079,
+   "note": "keep rejected #603472147"
+  },
+  {
+   "ts": 1796097177,
+   "y": 0.0,
+   "w": 0.5,
+   "p": 0.035,
+   "note": "keep rejected #603435790"
+  },
+  {
+   "ts": 1796097177,
+   "y": 0.0,
+   "w": 0.5,
+   "p": 0.059,
+   "note": "keep rejected #603472146"
+  },
+  {
+   "ts": 1796097177,
+   "y": 0.0,
+   "w": 0.5,
+   "p": 0.052,
+   "note": "keep rejected #603450854"
+  },
+  {
+   "ts": 1796097177,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.091,
+   "note": "reject #603947955"
+  },
+  {
+   "ts": 1796097177,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.052,
+   "note": "reject #604068207"
   }
  ]
 }

@@ -207,7 +207,10 @@
  "ml_score": 0.4465,
  "queue": null,
  "mute_terms": null,
- "halal_review": null,
+ "halal_review": {
+  "kept": true,
+  "kept_ts": 1796096777.316
+ },
  "studio": {
   "title": "Strictest Principal In Roblox 😂",
   "logline": "A super strict principal runs detention, and every rule he makes backfires on him.",

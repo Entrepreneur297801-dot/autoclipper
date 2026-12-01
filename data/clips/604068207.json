@@ -44,11 +44,15 @@
  "sub_niche": "fake-bacon-hair-millionaire",
  "platform_label": "AI Studio",
  "source_channel": null,
- "triage": "pending",
- "triage_ts": null,
- "triage_reason": null,
- "triage_source": null,
- "tags": null,
+ "triage": "rejected",
+ "triage_ts": 1796096846.532,
+ "triage_reason": "swipe_left",
+ "triage_source": "you",
+ "tags": [
+  "#Badstorywriting",
+  "#Notentertaining",
+  "#Badstyle"
+ ],
  "sound_variant": 1,
  "sfx_variants": [
   {

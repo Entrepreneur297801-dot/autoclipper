@@ -215,7 +215,10 @@
  "ml_score": 0.5064,
  "queue": null,
  "mute_terms": null,
- "halal_review": null,
+ "halal_review": {
+  "kept": true,
+  "kept_ts": 1796096781.032
+ },
  "studio": {
   "title": "Scammer Gets Instant Karma",
   "logline": "A greedy trader tries to scam a kind player out of a rare pet and instantly gets karma in a funny way.",

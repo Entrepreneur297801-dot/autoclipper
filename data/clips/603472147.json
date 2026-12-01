@@ -182,7 +182,10 @@
  "ml_score": 0.4953,
  "queue": null,
  "mute_terms": null,
- "halal_review": null,
+ "halal_review": {
+  "kept": true,
+  "kept_ts": 1796096778.2
+ },
  "studio": {
   "title": "Calmest Player In The Craziest Server",
   "logline": "A calm, polite player joins the most chaotic server and politely calms everyone down.",

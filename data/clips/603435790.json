@@ -215,7 +215,10 @@
  "ml_score": 0.3547,
  "queue": null,
  "mute_terms": null,
- "halal_review": null,
+ "halal_review": {
+  "kept": true,
+  "kept_ts": 1796096779.166
+ },
  "studio": {
   "title": "Worst Detective In Roblox 😂",
   "logline": "A confident detective investigates who stole the server's golden trophy and gets every clue wrong. No weapons, no harm: it is a missing-item mystery.",

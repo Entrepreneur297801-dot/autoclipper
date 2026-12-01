@@ -211,7 +211,10 @@
  "ml_score": 0.509,
  "queue": null,
  "mute_terms": null,
- "halal_review": null,
+ "halal_review": {
+  "kept": true,
+  "kept_ts": 1796096780.049
+ },
  "studio": {
   "title": "This Obby Is Glitching",
   "logline": "An obstacle course starts glitching and the players panic as the level does impossible things.",

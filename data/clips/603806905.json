@@ -202,7 +202,10 @@
  "ml_score": 0.0745,
  "queue": null,
  "mute_terms": null,
- "halal_review": null,
+ "halal_review": {
+  "kept": true,
+  "kept_ts": 1796096775.216
+ },
  "studio": {
   "title": "Admin Pretends To Be A Noob 😂",
   "logline": "A secret game admin disguises as a clueless new player and uses silly admin powers to teach rude players a harmless lesson.",

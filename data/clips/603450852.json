@@ -208,7 +208,10 @@
  "ml_score": 0.4305,
  "queue": null,
  "mute_terms": null,
- "halal_review": null,
+ "halal_review": {
+  "kept": true,
+  "kept_ts": 1796096776.149
+ },
  "studio": {
   "title": "Noob Destroys Pro By Accident 😂",
   "logline": "A cocky pro laughs at a clueless noob, but the noob accidentally wins every challenge.",
