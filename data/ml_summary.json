@@ -1,17 +1,12 @@
 {
- "updated": 1796124164.6061592,
- "n_updates": 123,
- "bias": -0.110488,
+ "updated": 1796216247.1879072,
+ "n_updates": 125,
+ "bias": -0.121822,
  "likes": [
   {
    "feature": "src:twitch",
    "weight": 0.066,
    "n": 33
-  },
-  {
-   "feature": "muted:none",
-   "weight": 0.063,
-   "n": 59
   },
   {
    "feature": "len:>50s",
@@ -24,9 +19,9 @@
    "n": 18
   },
   {
-   "feature": "hour:00-03",
-   "weight": 0.041,
-   "n": 15
+   "feature": "muted:none",
+   "weight": 0.04,
+   "n": 61
   },
   {
    "feature": "peak:both",
@@ -62,6 +57,11 @@
    "feature": "streamer:hasanabi",
    "weight": 0.025,
    "n": 3
+  },
+  {
+   "feature": "streamer:CaseOh",
+   "weight": 0.023,
+   "n": 30
   }
  ],
  "dislikes": [
@@ -77,8 +77,8 @@
   },
   {
    "feature": "captions:on",
-   "weight": -0.254,
-   "n": 121
+   "weight": -0.271,
+   "n": 123
   },
   {
    "feature": "kind:studio",
@@ -184,25 +184,11 @@
   "wrong_streamer": 1
  },
  "custom_tags": {
-  "#Notentertaining": 10,
+  "#Notentertaining": 11,
   "#Badstorywriting": 7,
   "#Badstyle": 8
  },
  "recent": [
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.297,
-   "note": "reject #603436219"
-  },
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.269,
-   "note": "reject #603436216"
-  },
   {
    "ts": 1796065168,
    "y": 0.0,
@@ -363,6 +349,20 @@
    "w": 1.0,
    "p": 0.078,
    "note": "reject #604073050"
+  },
+  {
+   "ts": 1796216247,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.307,
+   "note": "#Notentertaining #603942523"
+  },
+  {
+   "ts": 1796216247,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.26,
+   "note": "reject #603942523"
   }
  ]
 }

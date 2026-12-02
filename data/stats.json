@@ -1,5 +1,5 @@
 {
- "generated": 1796208880.3080323,
+ "generated": 1796216248.1257546,
  "counts": {
   "approved": 57,
   "rejected": 20
@@ -854,9 +854,9 @@
  ],
  "internal": {
   "triage": {
-   "rejected": 24,
+   "rejected": 25,
    "accepted": 9,
-   "pending": 7,
+   "pending": 6,
    "reedit": 4
   },
   "by_streamer": [
@@ -867,7 +867,7 @@
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
-    "swiped_left": 0,
+    "swiped_left": 1,
     "posted": 0,
     "score": 0.3,
     "accept_rate": 0.0,
@@ -908,7 +908,7 @@
     "accepted": 1,
     "swiped_left": 1,
     "posted": 0,
-    "score": 0.4,
+    "score": 0.3,
     "accept_rate": 50.0,
     "approve_rate": 66.7
    },
@@ -1038,7 +1038,7 @@
     "rejected": 20,
     "quarantined": 0,
     "accepted": 8,
-    "swiped_left": 15,
+    "swiped_left": 16,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 29.6,
@@ -1157,7 +1157,7 @@
     "rejected": 20,
     "quarantined": 0,
     "accepted": 8,
-    "swiped_left": 15,
+    "swiped_left": 16,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 29.6,
@@ -1198,7 +1198,7 @@
     "rejected": 2,
     "quarantined": 0,
     "accepted": 0,
-    "swiped_left": 2,
+    "swiped_left": 3,
     "posted": 0,
     "score": 0.3,
     "accept_rate": 0.0,
@@ -1369,7 +1369,7 @@
     "rejected": 20,
     "quarantined": 0,
     "accepted": 8,
-    "swiped_left": 15,
+    "swiped_left": 16,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 29.6,
@@ -1402,8 +1402,8 @@
    },
    {
     "reason": "#Notentertaining",
-    "n": 5,
-    "by_you": 5
+    "n": 6,
+    "by_you": 6
    },
    {
     "reason": "#Badstorywriting, #Badstyle",
