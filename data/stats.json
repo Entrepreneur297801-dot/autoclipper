@@ -1,5 +1,5 @@
 {
- "generated": 1796247681.1224432,
+ "generated": 1796249434.0712752,
  "counts": {
   "approved": 59,
   "rejected": 20
@@ -96,24 +96,24 @@
   {
    "name": "emiru",
    "enabled": true,
-   "chunks": 0,
-   "highlight_chunks": 0,
+   "chunks": 2,
+   "highlight_chunks": 1,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 4,
+   "sessions_live": 5,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 34,
-   "highlight_chunks": 22,
+   "chunks": 35,
+   "highlight_chunks": 23,
    "approved": 2,
    "rejected": 1,
-   "sessions_live": 6,
+   "sessions_live": 7,
    "weight": 1.0,
-   "hit_rate": 5.9
+   "hit_rate": 5.7
   },
   {
    "name": "HutchMF",
@@ -221,7 +221,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 8,
+   "sessions_live": 9,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 0,
+   "chunks": 1,
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 1,
+   "sessions_live": 2,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -294,13 +294,13 @@
   {
    "name": "zackrawrr",
    "enabled": true,
-   "chunks": 29,
-   "highlight_chunks": 18,
+   "chunks": 30,
+   "highlight_chunks": 19,
    "approved": 4,
    "rejected": 1,
-   "sessions_live": 4,
+   "sessions_live": 5,
    "weight": 1.0,
-   "hit_rate": 13.8
+   "hit_rate": 13.3
   },
   {
    "name": "Zerkaa",
@@ -338,13 +338,22 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "46947806233",
-  "started": 1796238611.4136615,
-  "ended": 1796238716.9987414,
+  "run_id": "46980389244",
+  "started": 1796248898.9837356,
+  "ended": 1796249317.6265697,
   "live": [
-   "Lacy"
+   "Tfue",
+   "emiru",
+   "hasanabi",
+   "sodapoppin",
+   "zackrawrr"
   ],
-  "recorded": [],
+  "recorded": [
+   "Tfue",
+   "emiru",
+   "hasanabi",
+   "zackrawrr"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -871,6 +880,26 @@
     "Lacy"
    ],
    "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "46980389244",
+   "started": 1796248898.9837356,
+   "ended": 1796249317.6265697,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "emiru",
+    "hasanabi",
+    "sodapoppin",
+    "zackrawrr"
+   ],
+   "recorded": [
+    "Tfue",
+    "emiru",
+    "hasanabi",
+    "zackrawrr"
+   ],
    "clips": []
   }
  ],
