@@ -1,7 +1,7 @@
 {
- "generated": 1796198793.416068,
+ "generated": 1796206239.9458516,
  "counts": {
-  "approved": 56,
+  "approved": 57,
   "rejected": 20
  },
  "rejections": [
@@ -332,7 +332,7 @@
   },
   {
    "day": "2026-12-02",
-   "approved": 1,
+   "approved": 2,
    "rejected": 0
   }
  ],
@@ -856,7 +856,7 @@
   "triage": {
    "rejected": 24,
    "accepted": 9,
-   "pending": 6,
+   "pending": 7,
    "reedit": 4
   },
   "by_streamer": [
@@ -1020,15 +1020,15 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 16,
-    "approved": 16,
+    "clips": 17,
+    "approved": 17,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.2,
-    "accept_rate": 6.2,
+    "accept_rate": 5.9,
     "approve_rate": 100.0
    },
    {
@@ -1139,14 +1139,14 @@
    },
    {
     "sub_niche": "pacifist-in-chaos-server",
-    "clips": 1,
-    "approved": 1,
+    "clips": 2,
+    "approved": 2,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 1,
     "posted": 0,
-    "score": 0.5,
+    "score": 0.3,
     "accept_rate": 0.0,
     "approve_rate": 100.0
    },
@@ -1258,15 +1258,15 @@
    },
    {
     "hour": 10,
-    "clips": 6,
-    "approved": 6,
+    "clips": 7,
+    "approved": 7,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 4,
     "posted": 0,
     "score": 0.3,
-    "accept_rate": 16.7,
+    "accept_rate": 14.3,
     "approve_rate": 100.0
    },
    {
@@ -1377,15 +1377,15 @@
    },
    {
     "kind": "studio",
-    "clips": 16,
-    "approved": 16,
+    "clips": 17,
+    "approved": 17,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.2,
-    "accept_rate": 6.2,
+    "accept_rate": 5.9,
     "approve_rate": 100.0
    }
   ],
