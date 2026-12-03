@@ -1,7 +1,7 @@
 {
- "generated": 1796270600.420498,
+ "generated": 1796271416.8957665,
  "counts": {
-  "approved": 59,
+  "approved": 60,
   "rejected": 20
  },
  "rejections": [
@@ -333,6 +333,11 @@
   {
    "day": "2026-12-02",
    "approved": 4,
+   "rejected": 0
+  },
+  {
+   "day": "2026-12-03",
+   "approved": 1,
    "rejected": 0
   }
  ],
@@ -907,7 +912,7 @@
   "triage": {
    "rejected": 25,
    "accepted": 9,
-   "pending": 8,
+   "pending": 9,
    "reedit": 4
   },
   "by_streamer": [
@@ -1071,15 +1076,15 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 19,
-    "approved": 19,
+    "clips": 20,
+    "approved": 20,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.2,
-    "accept_rate": 5.3,
+    "accept_rate": 5.0,
     "approve_rate": 100.0
    },
    {
@@ -1164,14 +1169,14 @@
    },
    {
     "sub_niche": "mm2-detective-fail",
-    "clips": 1,
-    "approved": 1,
+    "clips": 2,
+    "approved": 2,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 1,
     "posted": 0,
-    "score": 0.4,
+    "score": 0.2,
     "accept_rate": 0.0,
     "approve_rate": 100.0
    },
@@ -1283,16 +1288,16 @@
    },
    {
     "hour": 4,
-    "clips": 5,
-    "approved": 4,
+    "clips": 6,
+    "approved": 5,
     "rejected": 1,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 2,
     "posted": 0,
-    "score": 0.4,
-    "accept_rate": 25.0,
-    "approve_rate": 80.0
+    "score": 0.3,
+    "accept_rate": 20.0,
+    "approve_rate": 83.3
    },
    {
     "hour": 6,
@@ -1428,15 +1433,15 @@
    },
    {
     "kind": "studio",
-    "clips": 19,
-    "approved": 19,
+    "clips": 20,
+    "approved": 20,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.2,
-    "accept_rate": 5.3,
+    "accept_rate": 5.0,
     "approve_rate": 100.0
    }
   ],
