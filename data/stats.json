@@ -1,7 +1,7 @@
 {
- "generated": 1796331443.206422,
+ "generated": 1796335569.418682,
  "counts": {
-  "approved": 62,
+  "approved": 63,
   "rejected": 20
  },
  "rejections": [
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 78,
+   "chunks": 79,
    "highlight_chunks": 8,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 14,
+   "sessions_live": 15,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -283,13 +283,13 @@
   {
    "name": "xQc",
    "enabled": true,
-   "chunks": 2,
-   "highlight_chunks": 2,
-   "approved": 0,
+   "chunks": 3,
+   "highlight_chunks": 3,
+   "approved": 1,
    "rejected": 0,
-   "sessions_live": 2,
+   "sessions_live": 3,
    "weight": 1.0,
-   "hit_rate": 0.0
+   "hit_rate": 33.3
   },
   {
    "name": "zackrawrr",
@@ -337,24 +337,26 @@
   },
   {
    "day": "2026-12-03",
-   "approved": 3,
+   "approved": 4,
    "rejected": 0
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "47124856208",
-  "started": 1796307491.008239,
-  "ended": 1796307910.1571834,
+  "run_id": "47212342037",
+  "started": 1796335189.9157078,
+  "ended": 1796335567.510106,
   "live": [
-   "CohhCarnage",
-   "HutchMF"
+   "NickEh30",
+   "xQc"
   ],
   "recorded": [
-   "CohhCarnage",
-   "HutchMF"
+   "NickEh30",
+   "xQc"
   ],
-  "clips": [],
+  "clips": [
+   606455900
+  ],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.11.23",
@@ -364,34 +366,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "46310539305",
-   "started": 1795986631.7973554,
-   "ended": 1795989091.1464136,
-   "kind": "session",
-   "live": [
-    "HutchMF",
-    "JasonTheWeen",
-    "Lacy",
-    "StableRonaldo",
-    "ohnePixel"
-   ],
-   "recorded": [
-    "HutchMF",
-    "JasonTheWeen",
-    "Lacy",
-    "StableRonaldo",
-    "ohnePixel"
-   ],
-   "clips": [
-    602970318,
-    602970319,
-    602970321,
-    602970326,
-    602970329,
-    602970333
-   ]
-  },
   {
    "run_id": "46311194216",
    "started": 1795989232.425656,
@@ -916,13 +890,30 @@
     "HutchMF"
    ],
    "clips": []
+  },
+  {
+   "run_id": "47212342037",
+   "started": 1796335189.9157078,
+   "ended": 1796335567.510106,
+   "kind": "session",
+   "live": [
+    "NickEh30",
+    "xQc"
+   ],
+   "recorded": [
+    "NickEh30",
+    "xQc"
+   ],
+   "clips": [
+    606455900
+   ]
   }
  ],
  "internal": {
   "triage": {
    "rejected": 25,
    "accepted": 9,
-   "pending": 11,
+   "pending": 12,
    "reedit": 4
   },
   "by_streamer": [
@@ -1070,6 +1061,19 @@
     "approve_rate": 33.3
    },
    {
+    "streamer": "xQc",
+    "clips": 1,
+    "approved": 1,
+    "rejected": 0,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.2,
+    "accept_rate": 0.0,
+    "approve_rate": 100.0
+   },
+   {
     "streamer": "zackrawrr",
     "clips": 5,
     "approved": 4,
@@ -1099,16 +1103,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 47,
-    "approved": 27,
+    "clips": 48,
+    "approved": 28,
     "rejected": 20,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 16,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 29.6,
-    "approve_rate": 57.4
+    "accept_rate": 28.6,
+    "approve_rate": 58.3
    }
   ],
   "by_sub_niche": [
@@ -1218,16 +1222,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 47,
-    "approved": 27,
+    "clips": 48,
+    "approved": 28,
     "rejected": 20,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 16,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 29.6,
-    "approve_rate": 57.4
+    "accept_rate": 28.6,
+    "approve_rate": 58.3
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1415,16 +1419,16 @@
    },
    {
     "hour": 22,
-    "clips": 7,
-    "approved": 5,
+    "clips": 8,
+    "approved": 6,
     "rejected": 2,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 3,
     "posted": 0,
     "score": 0.3,
-    "accept_rate": 40.0,
-    "approve_rate": 71.4
+    "accept_rate": 33.3,
+    "approve_rate": 75.0
    },
    {
     "hour": 23,
@@ -1443,16 +1447,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 47,
-    "approved": 27,
+    "clips": 48,
+    "approved": 28,
     "rejected": 20,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 16,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 29.6,
-    "approve_rate": 57.4
+    "accept_rate": 28.6,
+    "approve_rate": 58.3
    },
    {
     "kind": "studio",
