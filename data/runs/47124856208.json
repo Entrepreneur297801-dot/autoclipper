@@ -1,0 +1,65 @@
+{
+ "run_id": "47124856208",
+ "kind": "session",
+ "started": 1796307491.008239,
+ "ended": 1796307910.1571834,
+ "live": [
+  "CohhCarnage",
+  "HutchMF"
+ ],
+ "recorded": [
+  "CohhCarnage",
+  "HutchMF"
+ ],
+ "clips": [],
+ "skipped_candidates": 1,
+ "streamers": {
+  "Agent00": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Zerkaa": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Syndicate": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CohhCarnage": {
+   "live": true,
+   "platform": "twitch",
+   "title": "GTA 6! Chapter 4! \\o/ - Warhammer 40k: Dawn of War 4 at 10am ET! PC Gamer Show at 3pm ET! - !Beanie is back! \\o/ - !Emberville on Jan. 7th!",
+   "viewers": 7984,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "HutchMF": {
+   "live": true,
+   "platform": "twitch",
+   "title": "THIRSTY THURSDAY | GRINDING THE RUN WITH ROB! WHO AM I KIDDING, WE DONT RUN FOR NOTHING AND NO ONE!",
+   "viewers": 4744,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
