@@ -1,0 +1,263 @@
+{
+ "id": 606650588,
+ "parent_id": null,
+ "streamer": null,
+ "platform": "studio",
+ "session_id": null,
+ "start_ts": null,
+ "end_ts": null,
+ "peak_ts": null,
+ "score": 0.0,
+ "audio_z": null,
+ "chat_z": null,
+ "peak_type": "story",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "flags": {}
+ },
+ "transcript": "One-v-one me, noob. Loser has to wear the default avatar forever. Okay! Which button is jump again? Round one: the lava jump. Watch and learn. Oops, I tripped... and landed on the finish? That was LUCK! Round two, the speed run! I pressed the wrong key and teleported to the end. The noob's keyboard was upside down. He had been playing on hard mode. Teach me, master. Which button is jump?",
+ "mutes": null,
+ "traits": {
+  "final_duration": 33.27,
+  "hour_utc": 3,
+  "shots": 8,
+  "language": "en"
+ },
+ "render_spec": {
+  "layout": "vertical",
+  "captions": true
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1796354659.1722217,
+ "updated": 1796354752.40684,
+ "posted": 0,
+ "source_url": null,
+ "source_start": null,
+ "source_end": null,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/606650588.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/606650588.jpg",
+ "run_id": null,
+ "kind": "studio",
+ "channel": "roblox-stories",
+ "sub_niche": "noob-vs-pro-twist",
+ "platform_label": "AI Studio",
+ "source_channel": null,
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/606650588_1.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 8.87,
+     "sound": "whoosh"
+    },
+    {
+     "t": 16.53,
+     "sound": "boom"
+    },
+    {
+     "t": 20.43,
+     "sound": "whoosh"
+    },
+    {
+     "t": 23.7,
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/606650588_2.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 8.87,
+     "sound": "whoosh"
+    },
+    {
+     "t": 13.2,
+     "sound": "bonk"
+    },
+    {
+     "t": 15.83,
+     "sound": "oof"
+    },
+    {
+     "t": 20.43,
+     "sound": "whoosh"
+    },
+    {
+     "t": 23.7,
+     "sound": "whoosh"
+    },
+    {
+     "t": 29.47,
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/606650588_3.m4a",
+   "plan": [
+    {
+     "t": 15.83,
+     "sound": "applause"
+    },
+    {
+     "t": 20.18,
+     "sound": "gasp"
+    },
+    {
+     "t": 23.45,
+     "sound": "gasp"
+    },
+    {
+     "t": 31.37,
+     "sound": "applause"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/606650588_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 20.53,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/606650588_5.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 8.87,
+     "sound": "whoosh"
+    },
+    {
+     "t": 15.83,
+     "sound": "applause"
+    },
+    {
+     "t": 20.43,
+     "sound": "whoosh"
+    },
+    {
+     "t": 23.7,
+     "sound": "whoosh"
+    },
+    {
+     "t": 29.47,
+     "sound": "whoosh"
+    },
+    {
+     "t": 31.37,
+     "sound": "applause"
+    },
+    {
+     "t": 32.67,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "studio",
+  "techniques": [
+   "bounce",
+   "pan",
+   "shake",
+   "still",
+   "zoom_in"
+  ],
+  "shots": 8,
+  "gap": 0.22,
+  "intensity": 1.0,
+  "captions": true
+ },
+ "ml_score": 0.033,
+ "queue": null,
+ "mute_terms": null,
+ "halal_review": null,
+ "studio": {
+  "title": "Noob Destroys Pro By Accident",
+  "logline": "A cocky pro laughs at a clueless noob, but the noob accidentally wins every challenge.",
+  "hook": "One-v-one me, noob. Loser has to wear the default avatar forever.",
+  "subniche_name": "1 IQ Noob vs Pro Twist",
+  "variables": {
+   "hook_style": "cold_open_scream",
+   "archetype": "noob",
+   "escalation_speed": "medium",
+   "twist_timing": "last_3_seconds",
+   "voice_energy": "hyper",
+   "ending": "role_reversal"
+  },
+  "provider": "builtin",
+  "image_source": [
+   "offline"
+  ],
+  "voice_engine": [
+   "edge-tts"
+  ],
+  "characters": [
+   "Narrator",
+   "Noob",
+   "ProGamer"
+  ],
+  "shots": 8,
+  "dropped_shots": [],
+  "assets_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/shots.json",
+  "script_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/script.json",
+  "asset_prefix": "studio_assets/606650588",
+  "asset_urls": {
+   "img00.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/img00.jpg",
+   "voice00.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/voice00.mp3",
+   "img01.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/img01.jpg",
+   "voice01.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/voice01.mp3",
+   "img02.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/img02.jpg",
+   "voice02.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/voice02.mp3",
+   "img03.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/img03.jpg",
+   "voice03.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/voice03.mp3",
+   "img04.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/img04.jpg",
+   "voice04.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/voice04.mp3",
+   "img05.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/img05.jpg",
+   "voice05.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/voice05.mp3",
+   "img06.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/img06.jpg",
+   "voice06.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/voice06.mp3",
+   "img07.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/img07.jpg",
+   "voice07.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/voice07.mp3",
+   "script.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/script.json",
+   "shots.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/606650588/shots.json"
+  }
+ }
+}
