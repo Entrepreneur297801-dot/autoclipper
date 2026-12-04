@@ -1,0 +1,236 @@
+{
+ "id": 607266216,
+ "parent_id": null,
+ "streamer": null,
+ "platform": "studio",
+ "session_id": null,
+ "start_ts": null,
+ "end_ts": null,
+ "peak_ts": null,
+ "score": 0.0,
+ "audio_z": null,
+ "chat_z": null,
+ "peak_type": "story",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "flags": {}
+ },
+ "transcript": "Just a normal, peaceful day in Roblox. Ew, a bacon hair. Did you get lost on the way to the free items? I just like the simple style. I have a gold jacket. You have... a green shirt. That's nice. Is that your car? The bacon hair... owned the whole server. And the mansion. And the car shop. Being humble is the real flex. Want a ride?",
+ "mutes": null,
+ "traits": {
+  "final_duration": 32.37,
+  "hour_utc": 20,
+  "shots": 7,
+  "language": "en"
+ },
+ "render_spec": {
+  "layout": "vertical",
+  "captions": true
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1796416222.2449152,
+ "updated": 1796416351.6955585,
+ "posted": 0,
+ "source_url": null,
+ "source_start": null,
+ "source_end": null,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/607266216.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/607266216.jpg",
+ "run_id": null,
+ "kind": "studio",
+ "channel": "roblox-stories",
+ "sub_niche": "fake-bacon-hair-millionaire",
+ "platform_label": "AI Studio",
+ "source_channel": null,
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/607266216_1.m4a",
+   "plan": [
+    {
+     "t": 3.6,
+     "sound": "whoosh"
+    },
+    {
+     "t": 20.23,
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/607266216_2.m4a",
+   "plan": [
+    {
+     "t": 3.6,
+     "sound": "whoosh"
+    },
+    {
+     "t": 12.0,
+     "sound": "bonk"
+    },
+    {
+     "t": 15.9,
+     "sound": "oof"
+    },
+    {
+     "t": 20.23,
+     "sound": "whoosh"
+    },
+    {
+     "t": 27.93,
+     "sound": "bonk"
+    },
+    {
+     "t": 30.47,
+     "sound": "oof"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/607266216_3.m4a",
+   "plan": [
+    {
+     "t": 15.9,
+     "sound": "applause"
+    },
+    {
+     "t": 19.98,
+     "sound": "gasp"
+    },
+    {
+     "t": 30.47,
+     "sound": "applause"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/607266216_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 20.33,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/607266216_5.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 3.6,
+     "sound": "whoosh"
+    },
+    {
+     "t": 9.17,
+     "sound": "bonk"
+    },
+    {
+     "t": 15.9,
+     "sound": "applause"
+    },
+    {
+     "t": 20.23,
+     "sound": "whoosh"
+    },
+    {
+     "t": 27.93,
+     "sound": "bonk"
+    },
+    {
+     "t": 30.47,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "studio",
+  "techniques": [
+   "bounce",
+   "pan",
+   "still",
+   "zoom_in"
+  ],
+  "shots": 7,
+  "gap": 0.22,
+  "intensity": 1.0,
+  "captions": true
+ },
+ "ml_score": 0.0415,
+ "queue": null,
+ "mute_terms": null,
+ "halal_review": null,
+ "studio": {
+  "title": "Bacon Hair Was Secretly Rich 😂",
+  "logline": "Everyone mocks a basic-avatar player, who turns out to be secretly rich and humble.",
+  "hook": "Just a normal, peaceful day in Roblox.",
+  "subniche_name": "Fake Bacon Hair Millionaire",
+  "variables": {
+   "hook_style": "fake_out_calm",
+   "archetype": "fake_poor_rich",
+   "escalation_speed": "slow_burn",
+   "twist_timing": "last_3_seconds",
+   "voice_energy": "normal",
+   "ending": "wholesome_lesson"
+  },
+  "provider": "builtin",
+  "image_source": [
+   "offline"
+  ],
+  "voice_engine": [
+   "edge-tts"
+  ],
+  "characters": [
+   "Benji",
+   "Narrator",
+   "Richie"
+  ],
+  "shots": 7,
+  "dropped_shots": [],
+  "assets_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/shots.json",
+  "script_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/script.json",
+  "asset_prefix": "studio_assets/607266216",
+  "asset_urls": {
+   "img00.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/img00.jpg",
+   "voice00.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/voice00.mp3",
+   "img01.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/img01.jpg",
+   "voice01.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/voice01.mp3",
+   "img02.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/img02.jpg",
+   "voice02.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/voice02.mp3",
+   "img03.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/img03.jpg",
+   "voice03.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/voice03.mp3",
+   "img04.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/img04.jpg",
+   "voice04.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/voice04.mp3",
+   "img05.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/img05.jpg",
+   "voice05.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/voice05.mp3",
+   "img06.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/img06.jpg",
+   "voice06.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/voice06.mp3",
+   "script.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/script.json",
+   "shots.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607266216/shots.json"
+  }
+ }
+}
