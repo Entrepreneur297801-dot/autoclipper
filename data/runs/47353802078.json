@@ -1,0 +1,62 @@
+{
+ "run_id": "47353802078",
+ "kind": "session",
+ "started": 1796394502.043654,
+ "ended": 1796394801.8311002,
+ "live": [
+  "CohhCarnage"
+ ],
+ "recorded": [
+  "CohhCarnage"
+ ],
+ "clips": [
+  607049021
+ ],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Agent00": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Zerkaa": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Syndicate": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "HutchMF": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CohhCarnage": {
+   "live": true,
+   "platform": "twitch",
+   "title": "A Great Day for GTA (6)! - Subnautica 2 (with Barry!) at 10am ET! - !Beanie is BACK - !Emberville on Jan 7th!",
+   "viewers": 8388,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

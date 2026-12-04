@@ -1,13 +1,13 @@
 {
- "generated": 1796390340.310988,
+ "generated": 1796394803.3031259,
  "counts": {
   "approved": 65,
-  "rejected": 20
+  "rejected": 21
  },
  "rejections": [
   {
    "reason": "visual:awrah_immodesty",
-   "n": 15
+   "n": 16
   },
   {
    "reason": "audio:mostly_muted",
@@ -85,11 +85,11 @@
   {
    "name": "CohhCarnage",
    "enabled": true,
-   "chunks": 2,
-   "highlight_chunks": 2,
+   "chunks": 3,
+   "highlight_chunks": 3,
    "approved": 0,
-   "rejected": 0,
-   "sessions_live": 2,
+   "rejected": 1,
+   "sessions_live": 3,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -343,21 +343,23 @@
   {
    "day": "2026-12-04",
    "approved": 2,
-   "rejected": 0
+   "rejected": 1
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "47304895496",
-  "started": 1796375835.890347,
-  "ended": 1796375941.5045493,
+  "run_id": "47353802078",
+  "started": 1796394502.043654,
+  "ended": 1796394801.8311002,
   "live": [
-   "NickEh30"
+   "CohhCarnage"
   ],
   "recorded": [
-   "NickEh30"
+   "CohhCarnage"
   ],
-  "clips": [],
+  "clips": [
+   607049021
+  ],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.11.23",
@@ -367,37 +369,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "46334304618",
-   "started": 1796001737.6635947,
-   "ended": 1796005039.3769324,
-   "kind": "session",
-   "live": [
-    "JasonTheWeen",
-    "Lacy",
-    "NickEh30",
-    "StableRonaldo",
-    "emiru",
-    "hasanabi",
-    "sodapoppin",
-    "zackrawrr"
-   ],
-   "recorded": [
-    "JasonTheWeen",
-    "Lacy",
-    "NickEh30",
-    "StableRonaldo",
-    "hasanabi",
-    "zackrawrr"
-   ],
-   "clips": [
-    603121385,
-    603121392,
-    603121402,
-    603121378,
-    603121379
-   ]
-  },
   {
    "run_id": "46344897600",
    "started": 1796008077.990225,
@@ -849,6 +820,21 @@
     "NickEh30"
    ],
    "clips": []
+  },
+  {
+   "run_id": "47353802078",
+   "started": 1796394502.043654,
+   "ended": 1796394801.8311002,
+   "kind": "session",
+   "live": [
+    "CohhCarnage"
+   ],
+   "recorded": [
+    "CohhCarnage"
+   ],
+   "clips": [
+    607049021
+   ]
   }
  ],
  "internal": {
@@ -887,6 +873,19 @@
    },
    {
     "streamer": "Cinna",
+    "clips": 1,
+    "approved": 0,
+    "rejected": 1,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": null,
+    "accept_rate": null,
+    "approve_rate": 0.0
+   },
+   {
+    "streamer": "CohhCarnage",
     "clips": 1,
     "approved": 0,
     "rejected": 1,
@@ -1045,16 +1044,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 48,
+    "clips": 49,
     "approved": 28,
-    "rejected": 20,
+    "rejected": 21,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 16,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.6,
-    "approve_rate": 58.3
+    "approve_rate": 57.1
    }
   ],
   "by_sub_niche": [
@@ -1164,16 +1163,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 48,
+    "clips": 49,
     "approved": 28,
-    "rejected": 20,
+    "rejected": 21,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 16,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.6,
-    "approve_rate": 58.3
+    "approve_rate": 57.1
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1309,16 +1308,16 @@
    },
    {
     "hour": 14,
-    "clips": 1,
+    "clips": 2,
     "approved": 1,
-    "rejected": 0,
+    "rejected": 1,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 0,
     "posted": 0,
     "score": 0.1,
     "accept_rate": 0.0,
-    "approve_rate": 100.0
+    "approve_rate": 50.0
    },
    {
     "hour": 15,
@@ -1402,16 +1401,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 48,
+    "clips": 49,
     "approved": 28,
-    "rejected": 20,
+    "rejected": 21,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 16,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.6,
-    "approve_rate": 58.3
+    "approve_rate": 57.1
    },
    {
     "kind": "studio",
@@ -1430,8 +1429,8 @@
   "by_rejection_reason": [
    {
     "reason": "visual:awrah_immodesty",
-    "n": 15,
-    "by_gate": 15
+    "n": 16,
+    "by_gate": 16
    },
    {
     "reason": "swipe_left",
