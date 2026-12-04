@@ -1,5 +1,5 @@
 {
- "generated": 1796374603.9432502,
+ "generated": 1796375941.9826837,
  "counts": {
   "approved": 65,
   "rejected": 20
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 79,
+   "chunks": 80,
    "highlight_chunks": 8,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 15,
+   "sessions_live": 16,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -348,14 +348,15 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47290664081",
-  "started": 1796369908.0374799,
-  "ended": 1796370013.5361683,
+  "run_id": "47304895496",
+  "started": 1796375835.890347,
+  "ended": 1796375941.5045493,
   "live": [
-   "IShowSpeed",
-   "Lacy"
+   "NickEh30"
   ],
-  "recorded": [],
+  "recorded": [
+   "NickEh30"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -366,38 +367,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "46325532652",
-   "started": 1795996387.3023806,
-   "ended": 1795998928.8986015,
-   "kind": "session",
-   "live": [
-    "JasonTheWeen",
-    "Lacy",
-    "NickEh30",
-    "StableRonaldo",
-    "emiru",
-    "hasanabi",
-    "sodapoppin",
-    "zackrawrr"
-   ],
-   "recorded": [
-    "JasonTheWeen",
-    "Lacy",
-    "NickEh30",
-    "StableRonaldo",
-    "hasanabi",
-    "zackrawrr"
-   ],
-   "clips": [
-    603067876,
-    603067877,
-    603067897,
-    603067901,
-    603067898,
-    603067913
-   ]
-  },
   {
    "run_id": "46334304618",
    "started": 1796001737.6635947,
@@ -866,6 +835,19 @@
     "Lacy"
    ],
    "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "47304895496",
+   "started": 1796375835.890347,
+   "ended": 1796375941.5045493,
+   "kind": "session",
+   "live": [
+    "NickEh30"
+   ],
+   "recorded": [
+    "NickEh30"
+   ],
    "clips": []
   }
  ],
