@@ -1,0 +1,55 @@
+{
+ "run_id": "47372654414",
+ "kind": "session",
+ "started": 1796400699.4960515,
+ "ended": 1796400805.2704835,
+ "live": [
+  "sodapoppin"
+ ],
+ "recorded": [],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "hasanabi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Tfue": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "emiru": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "youtube",
+   "title": "WoW Forever getting Pre-BiS, farming - Sodapoppin Live",
+   "viewers": 0,
+   "error": null
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
