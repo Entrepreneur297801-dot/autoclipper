@@ -1,5 +1,5 @@
 {
- "generated": 1796337447.7960966,
+ "generated": 1796342545.5649529,
  "counts": {
   "approved": 63,
   "rejected": 20
@@ -74,11 +74,11 @@
   {
    "name": "Cinna",
    "enabled": true,
-   "chunks": 1,
-   "highlight_chunks": 1,
+   "chunks": 2,
+   "highlight_chunks": 2,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 1,
+   "sessions_live": 2,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -343,20 +343,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47212342037",
-  "started": 1796335189.9157078,
-  "ended": 1796335567.510106,
+  "run_id": "47231254062",
+  "started": 1796342007.0406742,
+  "ended": 1796342434.821898,
   "live": [
-   "NickEh30",
-   "xQc"
+   "Cinna"
   ],
   "recorded": [
-   "NickEh30",
-   "xQc"
+   "Cinna"
   ],
-  "clips": [
-   606455900
-  ],
+  "clips": [],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.11.23",
@@ -366,34 +362,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "46311194216",
-   "started": 1795989232.425656,
-   "ended": 1795992530.208015,
-   "kind": "session",
-   "live": [
-    "HutchMF",
-    "JasonTheWeen",
-    "Lacy",
-    "StableRonaldo",
-    "ohnePixel"
-   ],
-   "recorded": [
-    "HutchMF",
-    "JasonTheWeen",
-    "Lacy",
-    "StableRonaldo",
-    "ohnePixel"
-   ],
-   "clips": [
-    602996325,
-    602996330,
-    602996345,
-    602996338,
-    602996346,
-    602996349
-   ]
-  },
   {
    "run_id": "46320281654",
    "started": 1795992933.226538,
@@ -907,6 +875,19 @@
    "clips": [
     606455900
    ]
+  },
+  {
+   "run_id": "47231254062",
+   "started": 1796342007.0406742,
+   "ended": 1796342434.821898,
+   "kind": "session",
+   "live": [
+    "Cinna"
+   ],
+   "recorded": [
+    "Cinna"
+   ],
+   "clips": []
   }
  ],
  "internal": {
