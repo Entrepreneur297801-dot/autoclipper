@@ -1,0 +1,80 @@
+{
+ "run_id": "47442826102",
+ "kind": "session",
+ "started": 1796425173.3126051,
+ "ended": 1796425611.88996,
+ "live": [
+  "Tfue",
+  "emiru",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "recorded": [
+  "Tfue",
+  "emiru",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "clips": [],
+ "skipped_candidates": 4,
+ "streamers": {
+  "zackrawrr": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[DROPS ON] UNBANNED GTA 6 PC GAME SHOW FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247",
+   "viewers": 42959,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🗽DOHA🗽NEW TWITCH CEO🗽IS IT OVER?!🗽HUANG GETS DEPOSED🗽🗽",
+   "viewers": 29265,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "twitch",
+   "title": "Almost done gearing doing profs now | !merch !podcast !gamersupps !starforge !youtube",
+   "viewers": 15214,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "WIPE HYPE!!!!",
+   "viewers": 15116,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "EGG :D ❄️⛄ REACTS + DAILIES + VARIETY GAMING ❄️⛄ GTA VI GRIND 53% ❄️⛄ I AM HERE PLAYING VIDEO GAME ONCE AGAIN ❄️⛄ MAYBE SOME TFT.. @EMIRU247",
+   "viewers": 12933,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

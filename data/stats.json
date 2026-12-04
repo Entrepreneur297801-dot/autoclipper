@@ -1,8 +1,8 @@
 {
- "generated": 1796422856.087514,
+ "generated": 1796425614.7170205,
  "counts": {
-  "rejected": 21,
-  "approved": 67
+  "approved": 67,
+  "rejected": 21
  },
  "rejections": [
   {
@@ -14,15 +14,15 @@
    "n": 2
   },
   {
+   "reason": "visual:extreme_gore",
+   "n": 1
+  },
+  {
    "reason": "visual:gambling",
    "n": 1
   },
   {
    "reason": "visual:alcohol_intoxicants",
-   "n": 1
-  },
-  {
-   "reason": "visual:extreme_gore",
    "n": 1
   }
  ],
@@ -96,24 +96,24 @@
   {
    "name": "emiru",
    "enabled": true,
-   "chunks": 2,
-   "highlight_chunks": 1,
+   "chunks": 4,
+   "highlight_chunks": 2,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 5,
+   "sessions_live": 6,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 35,
-   "highlight_chunks": 23,
+   "chunks": 36,
+   "highlight_chunks": 24,
    "approved": 2,
    "rejected": 1,
-   "sessions_live": 7,
+   "sessions_live": 8,
    "weight": 1.0,
-   "hit_rate": 5.7
+   "hit_rate": 5.6
   },
   {
    "name": "HutchMF",
@@ -217,11 +217,11 @@
   {
    "name": "sodapoppin",
    "enabled": true,
-   "chunks": 0,
-   "highlight_chunks": 0,
+   "chunks": 2,
+   "highlight_chunks": 1,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 10,
+   "sessions_live": 11,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 1,
+   "chunks": 3,
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 2,
+   "sessions_live": 3,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -294,13 +294,13 @@
   {
    "name": "zackrawrr",
    "enabled": true,
-   "chunks": 30,
-   "highlight_chunks": 19,
+   "chunks": 31,
+   "highlight_chunks": 20,
    "approved": 4,
    "rejected": 1,
-   "sessions_live": 5,
+   "sessions_live": 6,
    "weight": 1.0,
-   "hit_rate": 13.3
+   "hit_rate": 12.9
   },
   {
    "name": "Zerkaa",
@@ -348,14 +348,22 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47433388699",
-  "started": 1796421463.8139195,
-  "ended": 1796421569.1951263,
+  "run_id": "47442826102",
+  "started": 1796425173.3126051,
+  "ended": 1796425611.88996,
   "live": [
-   "NickEh30"
+   "Tfue",
+   "emiru",
+   "hasanabi",
+   "sodapoppin",
+   "zackrawrr"
   ],
   "recorded": [
-   "NickEh30"
+   "Tfue",
+   "emiru",
+   "hasanabi",
+   "sodapoppin",
+   "zackrawrr"
   ],
   "clips": [],
   "errors": [],
@@ -367,21 +375,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "46385257722",
-   "started": 1796033236.254207,
-   "ended": 1796035691.967342,
-   "kind": "session",
-   "live": [
-    "Lacy",
-    "NickEh30",
-    "sodapoppin"
-   ],
-   "recorded": [
-    "NickEh30"
-   ],
-   "clips": []
-  },
   {
    "run_id": "46400210012",
    "started": 1796035851.1611204,
@@ -789,14 +782,35 @@
     "NickEh30"
    ],
    "clips": []
+  },
+  {
+   "run_id": "47442826102",
+   "started": 1796425173.3126051,
+   "ended": 1796425611.88996,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "emiru",
+    "hasanabi",
+    "sodapoppin",
+    "zackrawrr"
+   ],
+   "recorded": [
+    "Tfue",
+    "emiru",
+    "hasanabi",
+    "sodapoppin",
+    "zackrawrr"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 25,
-   "reedit": 4,
+   "pending": 16,
    "accepted": 9,
-   "pending": 16
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1412,9 +1426,14 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
+   },
+   {
+    "reason": "visual:extreme_gore",
+    "n": 1,
+    "by_gate": 1
    },
    {
     "reason": "visual:gambling",
@@ -1422,17 +1441,12 @@
     "by_gate": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
-    "n": 1,
-    "by_gate": 1
-   },
-   {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
    {
-    "reason": "visual:extreme_gore",
+    "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
    }
