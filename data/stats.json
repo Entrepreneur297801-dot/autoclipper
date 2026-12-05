@@ -1,7 +1,7 @@
 {
- "generated": 1796478001.5786724,
+ "generated": 1796481075.420017,
  "counts": {
-  "approved": 69,
+  "approved": 70,
   "rejected": 21
  },
  "rejections": [
@@ -347,7 +347,7 @@
   },
   {
    "day": "2026-12-05",
-   "approved": 2,
+   "approved": 3,
    "rejected": 0
   }
  ],
@@ -801,7 +801,7 @@
  "internal": {
   "triage": {
    "rejected": 25,
-   "pending": 18,
+   "pending": 19,
    "accepted": 9,
    "reedit": 4
   },
@@ -992,15 +992,15 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 28,
-    "approved": 28,
+    "clips": 29,
+    "approved": 29,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 3.6,
+    "accept_rate": 3.4,
     "approve_rate": 100.0
    },
    {
@@ -1072,14 +1072,14 @@
    },
    {
     "sub_niche": "glitched-obby-panic",
-    "clips": 2,
-    "approved": 2,
+    "clips": 3,
+    "approved": 3,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 1,
     "posted": 0,
-    "score": 0.3,
+    "score": 0.2,
     "accept_rate": 0.0,
     "approve_rate": 100.0
    },
@@ -1282,8 +1282,8 @@
    },
    {
     "hour": 14,
-    "clips": 3,
-    "approved": 2,
+    "clips": 4,
+    "approved": 3,
     "rejected": 1,
     "quarantined": 0,
     "accepted": 0,
@@ -1291,7 +1291,7 @@
     "posted": 0,
     "score": 0.1,
     "accept_rate": 0.0,
-    "approve_rate": 66.7
+    "approve_rate": 75.0
    },
    {
     "hour": 15,
@@ -1388,15 +1388,15 @@
    },
    {
     "kind": "studio",
-    "clips": 28,
-    "approved": 28,
+    "clips": 29,
+    "approved": 29,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 3.6,
+    "accept_rate": 3.4,
     "approve_rate": 100.0
    }
   ],
