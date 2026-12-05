@@ -1,0 +1,255 @@
+{
+ "id": 607701367,
+ "parent_id": null,
+ "streamer": null,
+ "platform": "studio",
+ "session_id": null,
+ "start_ts": null,
+ "end_ts": null,
+ "peak_ts": null,
+ "score": 0.0,
+ "audio_z": null,
+ "chat_z": null,
+ "peak_type": "story",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "flags": {}
+ },
+ "transcript": "What would YOU do in this situation? Psst. Want to trade your legendary pet for this... amazing rock? A rock? Is it a special rock? Hmm... I don't know. My pet is my best friend. Fine! The rock AND a sticker. Final offer! Plot twist: the trade window was upside down the whole time. WAIT! I just traded MY legendary pet for the rock?! Thanks for the pet! It's very honest.",
+ "mutes": null,
+ "traits": {
+  "final_duration": 29.97,
+  "hour_utc": 8,
+  "shots": 8,
+  "language": "en"
+ },
+ "render_spec": {
+  "layout": "vertical",
+  "captions": true
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1796459737.4504042,
+ "updated": 1796459849.8132315,
+ "posted": 0,
+ "source_url": null,
+ "source_start": null,
+ "source_end": null,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/607701367.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/607701367.jpg",
+ "run_id": null,
+ "kind": "studio",
+ "channel": "roblox-stories",
+ "sub_niche": "adopt-me-scammer-karma",
+ "platform_label": "AI Studio",
+ "source_channel": null,
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 5,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/607701367_1.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 2.6,
+     "sound": "whoosh"
+    },
+    {
+     "t": 18.87,
+     "sound": "boom"
+    },
+    {
+     "t": 22.83,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/607701367_2.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 2.6,
+     "sound": "whoosh"
+    },
+    {
+     "t": 10.13,
+     "sound": "bonk"
+    },
+    {
+     "t": 14.07,
+     "sound": "oof"
+    },
+    {
+     "t": 18.17,
+     "sound": "oof"
+    },
+    {
+     "t": 22.73,
+     "sound": "bonk"
+    },
+    {
+     "t": 28.07,
+     "sound": "oof"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/607701367_3.m4a",
+   "plan": [
+    {
+     "t": 14.07,
+     "sound": "applause"
+    },
+    {
+     "t": 18.17,
+     "sound": "applause"
+    },
+    {
+     "t": 22.48,
+     "sound": "gasp"
+    },
+    {
+     "t": 28.07,
+     "sound": "applause"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/607701367_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 18.87,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/607701367_5.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 2.6,
+     "sound": "whoosh"
+    },
+    {
+     "t": 7.03,
+     "sound": "bonk"
+    },
+    {
+     "t": 14.07,
+     "sound": "applause"
+    },
+    {
+     "t": 18.17,
+     "sound": "applause"
+    },
+    {
+     "t": 22.73,
+     "sound": "bonk"
+    },
+    {
+     "t": 28.07,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "studio",
+  "techniques": [
+   "bounce",
+   "pan",
+   "shake",
+   "still",
+   "zoom_in"
+  ],
+  "shots": 8,
+  "gap": 0.22,
+  "intensity": 1.0,
+  "captions": true
+ },
+ "ml_score": 0.0418,
+ "queue": null,
+ "mute_terms": null,
+ "halal_review": null,
+ "studio": {
+  "title": "Scammer Gets Instant Karma",
+  "logline": "A greedy trader tries to scam a kind player out of a rare pet and instantly gets karma in a funny way.",
+  "hook": "What would YOU do in this situation?",
+  "subniche_name": "Adopt Me Scammer Instant Karma",
+  "variables": {
+   "hook_style": "question_to_viewer",
+   "archetype": "scammer",
+   "escalation_speed": "instant_chaos",
+   "twist_timing": "middle",
+   "voice_energy": "chaotic",
+   "ending": "instant_karma"
+  },
+  "provider": "builtin",
+  "image_source": [
+   "offline"
+  ],
+  "voice_engine": [
+   "edge-tts"
+  ],
+  "characters": [
+   "Narrator",
+   "Scammy",
+   "Tommy"
+  ],
+  "shots": 8,
+  "dropped_shots": [],
+  "assets_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/shots.json",
+  "script_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/script.json",
+  "asset_prefix": "studio_assets/607701367",
+  "asset_urls": {
+   "img00.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/img00.jpg",
+   "voice00.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/voice00.mp3",
+   "img01.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/img01.jpg",
+   "voice01.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/voice01.mp3",
+   "img02.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/img02.jpg",
+   "voice02.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/voice02.mp3",
+   "img03.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/img03.jpg",
+   "voice03.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/voice03.mp3",
+   "img04.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/img04.jpg",
+   "voice04.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/voice04.mp3",
+   "img05.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/img05.jpg",
+   "voice05.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/voice05.mp3",
+   "img06.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/img06.jpg",
+   "voice06.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/voice06.mp3",
+   "img07.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/img07.jpg",
+   "voice07.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/voice07.mp3",
+   "script.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/script.json",
+   "shots.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/607701367/shots.json"
+  }
+ }
+}
