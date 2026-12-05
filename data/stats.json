@@ -1,5 +1,5 @@
 {
- "generated": 1796488968.0889664,
+ "generated": 1796490298.310846,
  "counts": {
   "approved": 70,
   "rejected": 22
@@ -221,7 +221,7 @@
    "highlight_chunks": 1,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 11,
+   "sessions_live": 12,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 4,
-   "highlight_chunks": 1,
+   "chunks": 5,
+   "highlight_chunks": 2,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 4,
+   "sessions_live": 5,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -353,18 +353,17 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47538614140",
-  "started": 1796485968.3989015,
-  "ended": 1796486346.5563698,
+  "run_id": "47544741203",
+  "started": 1796489764.064535,
+  "ended": 1796490185.9126856,
   "live": [
-   "NickEh30"
+   "Tfue",
+   "sodapoppin"
   ],
   "recorded": [
-   "NickEh30"
+   "Tfue"
   ],
-  "clips": [
-   607963684
-  ],
+  "clips": [],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.11.23",
@@ -374,19 +373,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "46619497961",
-   "started": 1796118331.131717,
-   "ended": 1796118436.6282046,
-   "kind": "session",
-   "live": [
-    "NickEh30"
-   ],
-   "recorded": [
-    "NickEh30"
-   ],
-   "clips": []
-  },
   {
    "run_id": "46619804745",
    "started": 1796118576.696821,
@@ -807,6 +793,20 @@
    "clips": [
     607963684
    ]
+  },
+  {
+   "run_id": "47544741203",
+   "started": 1796489764.064535,
+   "ended": 1796490185.9126856,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "sodapoppin"
+   ],
+   "recorded": [
+    "Tfue"
+   ],
+   "clips": []
   }
  ],
  "internal": {
