@@ -1,8 +1,8 @@
 {
- "generated": 1796485167.1450772,
+ "generated": 1796486347.6930137,
  "counts": {
   "approved": 70,
-  "rejected": 21
+  "rejected": 22
  },
  "rejections": [
   {
@@ -11,7 +11,7 @@
   },
   {
    "reason": "audio:mostly_muted",
-   "n": 2
+   "n": 3
   },
   {
    "reason": "visual:extreme_gore",
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 83,
-   "highlight_chunks": 8,
+   "chunks": 84,
+   "highlight_chunks": 9,
    "approved": 0,
-   "rejected": 1,
-   "sessions_live": 19,
+   "rejected": 2,
+   "sessions_live": 20,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -348,23 +348,23 @@
   {
    "day": "2026-12-05",
    "approved": 3,
-   "rejected": 0
+   "rejected": 1
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "47533032628",
-  "started": 1796482472.869696,
-  "ended": 1796482895.0287576,
+  "run_id": "47538614140",
+  "started": 1796485968.3989015,
+  "ended": 1796486346.5563698,
   "live": [
-   "CohhCarnage",
-   "HutchMF"
+   "NickEh30"
   ],
   "recorded": [
-   "CohhCarnage",
-   "HutchMF"
+   "NickEh30"
   ],
-  "clips": [],
+  "clips": [
+   607963684
+  ],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.11.23",
@@ -374,15 +374,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "daily-20261201",
-   "started": 1796107472.1535027,
-   "ended": 1796107473.7125242,
-   "kind": "daily",
-   "live": null,
-   "recorded": null,
-   "clips": null
-  },
   {
    "run_id": "46619497961",
    "started": 1796118331.131717,
@@ -801,6 +792,21 @@
     "HutchMF"
    ],
    "clips": []
+  },
+  {
+   "run_id": "47538614140",
+   "started": 1796485968.3989015,
+   "ended": 1796486346.5563698,
+   "kind": "session",
+   "live": [
+    "NickEh30"
+   ],
+   "recorded": [
+    "NickEh30"
+   ],
+   "clips": [
+    607963684
+   ]
   }
  ],
  "internal": {
@@ -930,9 +936,9 @@
    },
    {
     "streamer": "NickEh30",
-    "clips": 1,
+    "clips": 2,
     "approved": 0,
-    "rejected": 1,
+    "rejected": 2,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 0,
@@ -1010,16 +1016,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 49,
+    "clips": 50,
     "approved": 28,
-    "rejected": 21,
+    "rejected": 22,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 16,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.6,
-    "approve_rate": 57.1
+    "approve_rate": 56.0
    }
   ],
   "by_sub_niche": [
@@ -1129,16 +1135,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 49,
+    "clips": 50,
     "approved": 28,
-    "rejected": 21,
+    "rejected": 22,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 16,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.6,
-    "approve_rate": 57.1
+    "approve_rate": 56.0
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1300,16 +1306,16 @@
    },
    {
     "hour": 15,
-    "clips": 2,
+    "clips": 3,
     "approved": 2,
-    "rejected": 0,
+    "rejected": 1,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 0,
     "posted": 0,
     "score": 0.1,
     "accept_rate": 0.0,
-    "approve_rate": 100.0
+    "approve_rate": 66.7
    },
    {
     "hour": 16,
@@ -1380,16 +1386,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 49,
+    "clips": 50,
     "approved": 28,
-    "rejected": 21,
+    "rejected": 22,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 16,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.6,
-    "approve_rate": 57.1
+    "approve_rate": 56.0
    },
    {
     "kind": "studio",
@@ -1428,8 +1434,8 @@
    },
    {
     "reason": "audio:mostly_muted",
-    "n": 2,
-    "by_gate": 2
+    "n": 3,
+    "by_gate": 3
    },
    {
     "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
