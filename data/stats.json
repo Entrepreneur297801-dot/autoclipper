@@ -1,5 +1,5 @@
 {
- "generated": 1796510374.8502998,
+ "generated": 1796511654.3315387,
  "counts": {
   "approved": 71,
   "rejected": 22
@@ -107,13 +107,13 @@
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 36,
-   "highlight_chunks": 24,
+   "chunks": 37,
+   "highlight_chunks": 25,
    "approved": 2,
    "rejected": 1,
-   "sessions_live": 8,
+   "sessions_live": 9,
    "weight": 1.0,
-   "hit_rate": 5.6
+   "hit_rate": 5.4
   },
   {
    "name": "HutchMF",
@@ -217,11 +217,11 @@
   {
    "name": "sodapoppin",
    "enabled": true,
-   "chunks": 2,
-   "highlight_chunks": 1,
+   "chunks": 3,
+   "highlight_chunks": 2,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 12,
+   "sessions_live": 13,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -294,13 +294,13 @@
   {
    "name": "zackrawrr",
    "enabled": true,
-   "chunks": 31,
-   "highlight_chunks": 20,
+   "chunks": 32,
+   "highlight_chunks": 21,
    "approved": 4,
    "rejected": 1,
-   "sessions_live": 6,
+   "sessions_live": 7,
    "weight": 1.0,
-   "hit_rate": 12.9
+   "hit_rate": 12.5
   },
   {
    "name": "Zerkaa",
@@ -353,16 +353,18 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47573616299",
-  "started": 1796507618.198123,
-  "ended": 1796508038.7874029,
+  "run_id": "47579147432",
+  "started": 1796511121.0469973,
+  "ended": 1796511542.0016165,
   "live": [
-   "NickEh30",
-   "xQc"
+   "hasanabi",
+   "sodapoppin",
+   "zackrawrr"
   ],
   "recorded": [
-   "NickEh30",
-   "xQc"
+   "hasanabi",
+   "sodapoppin",
+   "zackrawrr"
   ],
   "clips": [],
   "errors": [],
@@ -374,23 +376,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "46754795283",
-   "started": 1796162405.0597765,
-   "ended": 1796162799.4313138,
-   "kind": "session",
-   "live": [
-    "NickEh30",
-    "joebartolozzi"
-   ],
-   "recorded": [
-    "NickEh30",
-    "joebartolozzi"
-   ],
-   "clips": [
-    604728051
-   ]
-  },
   {
    "run_id": "46773250555",
    "started": 1796169004.4416046,
@@ -807,6 +792,23 @@
    "recorded": [
     "NickEh30",
     "xQc"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "47579147432",
+   "started": 1796511121.0469973,
+   "ended": 1796511542.0016165,
+   "kind": "session",
+   "live": [
+    "hasanabi",
+    "sodapoppin",
+    "zackrawrr"
+   ],
+   "recorded": [
+    "hasanabi",
+    "sodapoppin",
+    "zackrawrr"
    ],
    "clips": []
   }
