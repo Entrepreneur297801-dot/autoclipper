@@ -1,5 +1,5 @@
 {
- "generated": 1796481722.8769307,
+ "generated": 1796483033.8204715,
  "counts": {
   "approved": 70,
   "rejected": 21
@@ -85,11 +85,11 @@
   {
    "name": "CohhCarnage",
    "enabled": true,
-   "chunks": 3,
-   "highlight_chunks": 3,
+   "chunks": 4,
+   "highlight_chunks": 4,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 3,
+   "sessions_live": 4,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -118,13 +118,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 23,
-   "highlight_chunks": 15,
+   "chunks": 24,
+   "highlight_chunks": 16,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 7,
+   "sessions_live": 8,
    "weight": 1.0,
-   "hit_rate": 21.7
+   "hit_rate": 20.8
   },
   {
    "name": "IShowSpeed",
@@ -353,14 +353,17 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47523250500",
-  "started": 1796476116.3117912,
-  "ended": 1796476221.8092663,
+  "run_id": "47533032628",
+  "started": 1796482472.869696,
+  "ended": 1796482895.0287576,
   "live": [
-   "IShowSpeed",
-   "Lacy"
+   "CohhCarnage",
+   "HutchMF"
   ],
-  "recorded": [],
+  "recorded": [
+   "CohhCarnage",
+   "HutchMF"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -371,19 +374,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "46590350109",
-   "started": 1796106424.3728657,
-   "ended": 1796106529.8753283,
-   "kind": "session",
-   "live": [
-    "KaiCenat"
-   ],
-   "recorded": [
-    "KaiCenat"
-   ],
-   "clips": []
-  },
   {
    "run_id": "daily-20261201",
    "started": 1796107472.1535027,
@@ -795,6 +785,21 @@
     "Lacy"
    ],
    "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "47533032628",
+   "started": 1796482472.869696,
+   "ended": 1796482895.0287576,
+   "kind": "session",
+   "live": [
+    "CohhCarnage",
+    "HutchMF"
+   ],
+   "recorded": [
+    "CohhCarnage",
+    "HutchMF"
+   ],
    "clips": []
   }
  ],

@@ -1,0 +1,65 @@
+{
+ "run_id": "47533032628",
+ "kind": "session",
+ "started": 1796482472.869696,
+ "ended": 1796482895.0287576,
+ "live": [
+  "CohhCarnage",
+  "HutchMF"
+ ],
+ "recorded": [
+  "CohhCarnage",
+  "HutchMF"
+ ],
+ "clips": [],
+ "skipped_candidates": 1,
+ "streamers": {
+  "Agent00": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Zerkaa": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Syndicate": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CohhCarnage": {
+   "live": true,
+   "platform": "twitch",
+   "title": "A Great Day for GTA (6)! - !Beanie is BACK - !Emberville on Jan 7th!",
+   "viewers": 8823,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "HutchMF": {
+   "live": true,
+   "platform": "twitch",
+   "title": "SLURRRRRRP SATURDAY | WE WILL MAKE $20 MIL FROM LENNY TODAY!!!",
+   "viewers": 1514,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
