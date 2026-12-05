@@ -1,0 +1,65 @@
+{
+ "run_id": "47477118686",
+ "kind": "session",
+ "started": 1796443847.900372,
+ "ended": 1796444275.2829473,
+ "live": [
+  "Tfue",
+  "emiru"
+ ],
+ "recorded": [
+  "Tfue",
+  "emiru"
+ ],
+ "clips": [],
+ "skipped_candidates": 1,
+ "streamers": {
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "hasanabi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "sodapoppin": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "WIPE HYPE!!!!",
+   "viewers": 10477,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "EGG :D ❄️⛄ I AM HERE PLAYING VIDEO GAME ONCE AGAIN ❄️⛄ Checking out Petit Planet on the Epic Games Store! #EpicPartner @EMIRU247",
+   "viewers": 10793,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

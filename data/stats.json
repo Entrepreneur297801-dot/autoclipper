@@ -1,5 +1,5 @@
 {
- "generated": 1796442786.9606438,
+ "generated": 1796444396.5782332,
  "counts": {
   "approved": 68,
   "rejected": 21
@@ -96,11 +96,11 @@
   {
    "name": "emiru",
    "enabled": true,
-   "chunks": 4,
-   "highlight_chunks": 2,
+   "chunks": 5,
+   "highlight_chunks": 3,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 6,
+   "sessions_live": 7,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 3,
-   "highlight_chunks": 0,
+   "chunks": 4,
+   "highlight_chunks": 1,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 3,
+   "sessions_live": 4,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -353,20 +353,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47471095040",
-  "started": 1796439892.0752652,
-  "ended": 1796440313.1318574,
+  "run_id": "47477118686",
+  "started": 1796443847.900372,
+  "ended": 1796444275.2829473,
   "live": [
-   "CaseOh",
-   "NickEh30",
-   "TheBurntPeanut",
-   "joebartolozzi"
+   "Tfue",
+   "emiru"
   ],
   "recorded": [
-   "CaseOh",
-   "NickEh30",
-   "TheBurntPeanut",
-   "joebartolozzi"
+   "Tfue",
+   "emiru"
   ],
   "clips": [],
   "errors": [],
@@ -378,19 +374,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "46522934055",
-   "started": 1796084827.5533738,
-   "ended": 1796085181.9002817,
-   "kind": "session",
-   "live": [
-    "Alanzoka"
-   ],
-   "recorded": [
-    "Alanzoka"
-   ],
-   "clips": []
-  },
   {
    "run_id": "46556114120",
    "started": 1796089714.5575836,
@@ -808,6 +791,21 @@
     "NickEh30",
     "TheBurntPeanut",
     "joebartolozzi"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "47477118686",
+   "started": 1796443847.900372,
+   "ended": 1796444275.2829473,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "emiru"
+   ],
+   "recorded": [
+    "Tfue",
+    "emiru"
    ],
    "clips": []
   }
