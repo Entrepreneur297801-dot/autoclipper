@@ -1,0 +1,75 @@
+{
+ "run_id": "47471095040",
+ "kind": "session",
+ "started": 1796439892.0752652,
+ "ended": 1796440313.1318574,
+ "live": [
+  "CaseOh",
+  "NickEh30",
+  "TheBurntPeanut",
+  "joebartolozzi"
+ ],
+ "recorded": [
+  "CaseOh",
+  "NickEh30",
+  "TheBurntPeanut",
+  "joebartolozzi"
+ ],
+ "clips": [],
+ "skipped_candidates": 1,
+ "streamers": {
+  "xQc": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "TheBurntPeanut": {
+   "live": true,
+   "platform": "twitch",
+   "title": "DEBAUCHERY & MAGIC | CLOAKZY X JOHN | PARTY GAMES | ROB RUN LATER | #BUNGULATE",
+   "viewers": 32738,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "CaseOh": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🟨LOSING MY MIND🟨",
+   "viewers": 4392,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "joebartolozzi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "LAS VEGAS DEGEN ACTIVITES W/JYNXZI, LOSPOLLOSTV, STABLERONALDO.",
+   "viewers": 34325,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "NickEh30": {
+   "live": true,
+   "platform": "kick",
+   "title": "Official NickEh30 Fortnite Stream (24/7)",
+   "viewers": 0,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
