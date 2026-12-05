@@ -1,5 +1,5 @@
 {
- "generated": 1796496143.7920911,
+ "generated": 1796497592.3530593,
  "counts": {
   "approved": 70,
   "rejected": 22
@@ -162,11 +162,11 @@
   {
    "name": "KaiCenat",
    "enabled": true,
-   "chunks": 1,
+   "chunks": 2,
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 1,
+   "sessions_live": 2,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -206,13 +206,13 @@
   {
    "name": "ohnePixel",
    "enabled": true,
-   "chunks": 16,
-   "highlight_chunks": 13,
+   "chunks": 17,
+   "highlight_chunks": 14,
    "approved": 1,
    "rejected": 4,
-   "sessions_live": 3,
+   "sessions_live": 4,
    "weight": 1.0,
-   "hit_rate": 6.2
+   "hit_rate": 5.9
   },
   {
    "name": "sodapoppin",
@@ -353,15 +353,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47544741203",
-  "started": 1796489764.064535,
-  "ended": 1796490185.9126856,
+  "run_id": "47556643573",
+  "started": 1796497045.8602357,
+  "ended": 1796497482.8608162,
   "live": [
-   "Tfue",
-   "sodapoppin"
+   "KaiCenat",
+   "ohnePixel"
   ],
   "recorded": [
-   "Tfue"
+   "KaiCenat",
+   "ohnePixel"
   ],
   "clips": [],
   "errors": [],
@@ -373,19 +374,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "46619804745",
-   "started": 1796118576.696821,
-   "ended": 1796118682.4048617,
-   "kind": "session",
-   "live": [
-    "NickEh30"
-   ],
-   "recorded": [
-    "NickEh30"
-   ],
-   "clips": []
-  },
   {
    "run_id": "46677495513",
    "started": 1796138397.630326,
@@ -805,6 +793,21 @@
    ],
    "recorded": [
     "Tfue"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "47556643573",
+   "started": 1796497045.8602357,
+   "ended": 1796497482.8608162,
+   "kind": "session",
+   "live": [
+    "KaiCenat",
+    "ohnePixel"
+   ],
+   "recorded": [
+    "KaiCenat",
+    "ohnePixel"
    ],
    "clips": []
   }

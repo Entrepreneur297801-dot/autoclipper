@@ -1,0 +1,65 @@
+{
+ "run_id": "47556643573",
+ "kind": "session",
+ "started": 1796497045.8602357,
+ "ended": 1796497482.8608162,
+ "live": [
+  "KaiCenat",
+  "ohnePixel"
+ ],
+ "recorded": [
+  "KaiCenat",
+  "ohnePixel"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Alanzoka": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "AuronPlay": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Squeezie": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "ohnePixel": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🔴(FREE GOLD SKIN DROP) DRAKE LIVE EVENT🔴",
+   "viewers": 27711,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "KaiCenat": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🎄BEAUTIFUL SATURDAY🎄CLICK HERE🎄",
+   "viewers": 36058,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
