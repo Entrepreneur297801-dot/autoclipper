@@ -1,5 +1,5 @@
 {
- "generated": 1796473347.0103478,
+ "generated": 1796476222.3541899,
  "counts": {
   "approved": 69,
   "rejected": 21
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 4,
+   "sessions_live": 5,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -177,7 +177,7 @@
    "highlight_chunks": 31,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 16,
+   "sessions_live": 17,
    "weight": 1.0,
    "hit_rate": 9.1
   },
@@ -353,15 +353,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47506976015",
-  "started": 1796464815.0173771,
-  "ended": 1796464920.5415242,
+  "run_id": "47523250500",
+  "started": 1796476116.3117912,
+  "ended": 1796476221.8092663,
   "live": [
-   "NickEh30"
+   "IShowSpeed",
+   "Lacy"
   ],
-  "recorded": [
-   "NickEh30"
-  ],
+  "recorded": [],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -372,19 +371,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "46573138924",
-   "started": 1796097969.7330017,
-   "ended": 1796098390.1444824,
-   "kind": "session",
-   "live": [
-    "hasanabi"
-   ],
-   "recorded": [
-    "hasanabi"
-   ],
-   "clips": []
-  },
   {
    "run_id": "46590350109",
    "started": 1796106424.3728657,
@@ -797,6 +783,18 @@
    "recorded": [
     "NickEh30"
    ],
+   "clips": []
+  },
+  {
+   "run_id": "47523250500",
+   "started": 1796476116.3117912,
+   "ended": 1796476221.8092663,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy"
+   ],
+   "recorded": [],
    "clips": []
   }
  ],
