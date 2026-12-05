@@ -1,0 +1,62 @@
+{
+ "run_id": "47461501273",
+ "kind": "session",
+ "started": 1796434210.184637,
+ "ended": 1796434575.8705485,
+ "live": [
+  "IShowSpeed",
+  "Lacy",
+  "StableRonaldo"
+ ],
+ "recorded": [
+  "StableRonaldo"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "JasonTheWeen": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "IShowSpeed": {
+   "live": true,
+   "platform": "youtube",
+   "title": "ASIA TOUR",
+   "viewers": 0,
+   "error": null
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "youtube",
+   "title": ".",
+   "viewers": 0,
+   "error": null
+  },
+  "StableRonaldo": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🟩 VEGAS 🟩 JOE BART X JYNXZI X LOS POLLOS 🟩 GAMBLING IT ALL 🟩 IRL 🟩 GOOD VIBES JOIN UP 🟩 [twitter/insta stableronaldo] !po !com !sub",
+   "viewers": 46185,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

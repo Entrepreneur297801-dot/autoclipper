@@ -1,8 +1,8 @@
 {
- "generated": 1796430226.2798383,
+ "generated": 1796434670.629826,
  "counts": {
-  "approved": 67,
-  "rejected": 21
+  "rejected": 21,
+  "approved": 67
  },
  "rejections": [
   {
@@ -14,15 +14,15 @@
    "n": 2
   },
   {
-   "reason": "visual:extreme_gore",
-   "n": 1
-  },
-  {
    "reason": "visual:gambling",
    "n": 1
   },
   {
    "reason": "visual:alcohol_intoxicants",
+   "n": 1
+  },
+  {
+   "reason": "visual:extreme_gore",
    "n": 1
   }
  ],
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 2,
+   "sessions_live": 3,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -177,7 +177,7 @@
    "highlight_chunks": 31,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 14,
+   "sessions_live": 15,
    "weight": 1.0,
    "hit_rate": 9.1
   },
@@ -239,13 +239,13 @@
   {
    "name": "StableRonaldo",
    "enabled": true,
-   "chunks": 51,
-   "highlight_chunks": 28,
+   "chunks": 52,
+   "highlight_chunks": 29,
    "approved": 1,
    "rejected": 2,
-   "sessions_live": 6,
+   "sessions_live": 7,
    "weight": 1.0,
-   "hit_rate": 2.0
+   "hit_rate": 1.9
   },
   {
    "name": "Syndicate",
@@ -348,22 +348,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47442826102",
-  "started": 1796425173.3126051,
-  "ended": 1796425611.88996,
+  "run_id": "47461501273",
+  "started": 1796434210.184637,
+  "ended": 1796434575.8705485,
   "live": [
-   "Tfue",
-   "emiru",
-   "hasanabi",
-   "sodapoppin",
-   "zackrawrr"
+   "IShowSpeed",
+   "Lacy",
+   "StableRonaldo"
   ],
   "recorded": [
-   "Tfue",
-   "emiru",
-   "hasanabi",
-   "sodapoppin",
-   "zackrawrr"
+   "StableRonaldo"
   ],
   "clips": [],
   "errors": [],
@@ -375,21 +369,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "46400210012",
-   "started": 1796035851.1611204,
-   "ended": 1796038301.8209453,
-   "kind": "session",
-   "live": [
-    "Lacy",
-    "NickEh30",
-    "sodapoppin"
-   ],
-   "recorded": [
-    "NickEh30"
-   ],
-   "clips": []
-  },
   {
    "run_id": "46535115717",
    "started": 1796083852.2570183,
@@ -803,14 +782,29 @@
     "zackrawrr"
    ],
    "clips": []
+  },
+  {
+   "run_id": "47461501273",
+   "started": 1796434210.184637,
+   "ended": 1796434575.8705485,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy",
+    "StableRonaldo"
+   ],
+   "recorded": [
+    "StableRonaldo"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 25,
-   "pending": 16,
+   "reedit": 4,
    "accepted": 9,
-   "reedit": 4
+   "pending": 16
   },
   "by_streamer": [
    {
@@ -1426,14 +1420,9 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
-   },
-   {
-    "reason": "visual:extreme_gore",
-    "n": 1,
-    "by_gate": 1
    },
    {
     "reason": "visual:gambling",
@@ -1441,12 +1430,17 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "visual:alcohol_intoxicants",
+    "n": 1,
+    "by_gate": 1
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
+    "reason": "visual:extreme_gore",
     "n": 1,
     "by_gate": 1
    }
