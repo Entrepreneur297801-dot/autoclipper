@@ -1,0 +1,267 @@
+{
+ "id": 608128972,
+ "parent_id": null,
+ "streamer": null,
+ "platform": "studio",
+ "session_id": null,
+ "start_ts": null,
+ "end_ts": null,
+ "peak_ts": null,
+ "score": 0.0,
+ "audio_z": null,
+ "chat_z": null,
+ "peak_type": "story",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "flags": {}
+ },
+ "transcript": "What would YOU do in this situation? Who stole the golden trophy? I will solve this in ten seconds. Detective, the trophy case is empty! Clue one: a crumb. The thief is clearly a cookie. I was racing laps outside the whole time! Suspicious! Nobody races that innocently! The detective had put the trophy in his own pocket to keep it safe. Case closed. I'm the detective now.",
+ "mutes": null,
+ "traits": {
+  "final_duration": 34.07,
+  "hour_utc": 20,
+  "shots": 8,
+  "language": "en"
+ },
+ "render_spec": {
+  "layout": "vertical",
+  "captions": true
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1796502498.4704792,
+ "updated": 1796502636.0494294,
+ "posted": 0,
+ "source_url": null,
+ "source_start": null,
+ "source_end": null,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/608128972.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/608128972.jpg",
+ "run_id": null,
+ "kind": "studio",
+ "channel": "roblox-stories",
+ "sub_niche": "mm2-detective-fail",
+ "platform_label": "AI Studio",
+ "source_channel": null,
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/608128972_1.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 3.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 11.8,
+     "sound": "whoosh"
+    },
+    {
+     "t": 16.83,
+     "sound": "whoosh"
+    },
+    {
+     "t": 20.0,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/608128972_2.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 3.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 11.8,
+     "sound": "whoosh"
+    },
+    {
+     "t": 16.23,
+     "sound": "oof"
+    },
+    {
+     "t": 20.0,
+     "sound": "bonk"
+    },
+    {
+     "t": 25.13,
+     "sound": "whoosh"
+    },
+    {
+     "t": 30.1,
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/608128972_3.m4a",
+   "plan": [
+    {
+     "t": 16.23,
+     "sound": "applause"
+    },
+    {
+     "t": 19.65,
+     "sound": "gasp"
+    },
+    {
+     "t": 24.88,
+     "sound": "gasp"
+    },
+    {
+     "t": 29.85,
+     "sound": "gasp"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/608128972_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 25.23,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/608128972_5.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 3.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 8.6,
+     "sound": "bonk"
+    },
+    {
+     "t": 11.8,
+     "sound": "whoosh"
+    },
+    {
+     "t": 16.23,
+     "sound": "applause"
+    },
+    {
+     "t": 20.0,
+     "sound": "boom"
+    },
+    {
+     "t": 25.13,
+     "sound": "whoosh"
+    },
+    {
+     "t": 30.1,
+     "sound": "whoosh"
+    },
+    {
+     "t": 32.17,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "studio",
+  "techniques": [
+   "pan",
+   "shake",
+   "still",
+   "zoom_in"
+  ],
+  "shots": 8,
+  "gap": 0.22,
+  "intensity": 1.0,
+  "captions": true
+ },
+ "ml_score": 0.0263,
+ "queue": null,
+ "mute_terms": null,
+ "halal_review": null,
+ "studio": {
+  "title": "Worst Detective In Roblox",
+  "logline": "A confident detective investigates who stole the server's golden trophy and gets every clue wrong. No weapons, no harm: it is a missing-item mystery.",
+  "hook": "What would YOU do in this situation?",
+  "subniche_name": "MM2 Detective Fail",
+  "variables": {
+   "hook_style": "question_to_viewer",
+   "archetype": "detective",
+   "escalation_speed": "medium",
+   "twist_timing": "last_3_seconds",
+   "voice_energy": "normal",
+   "ending": "role_reversal"
+  },
+  "provider": "builtin",
+  "image_source": [
+   "offline"
+  ],
+  "voice_engine": [
+   "edge-tts"
+  ],
+  "characters": [
+   "Turbo",
+   "Detective Dan",
+   "Narrator",
+   "Noob"
+  ],
+  "shots": 8,
+  "dropped_shots": [],
+  "assets_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/shots.json",
+  "script_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/script.json",
+  "asset_prefix": "studio_assets/608128972",
+  "asset_urls": {
+   "img00.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/img00.jpg",
+   "voice00.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/voice00.mp3",
+   "img01.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/img01.jpg",
+   "voice01.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/voice01.mp3",
+   "img02.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/img02.jpg",
+   "voice02.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/voice02.mp3",
+   "img03.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/img03.jpg",
+   "voice03.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/voice03.mp3",
+   "img04.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/img04.jpg",
+   "voice04.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/voice04.mp3",
+   "img05.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/img05.jpg",
+   "voice05.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/voice05.mp3",
+   "img06.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/img06.jpg",
+   "voice06.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/voice06.mp3",
+   "img07.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/img07.jpg",
+   "voice07.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/voice07.mp3",
+   "script.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/script.json",
+   "shots.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608128972/shots.json"
+  }
+ }
+}
