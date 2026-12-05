@@ -1,0 +1,65 @@
+{
+ "run_id": "47573616299",
+ "kind": "session",
+ "started": 1796507618.198123,
+ "ended": 1796508038.7874029,
+ "live": [
+  "NickEh30",
+  "xQc"
+ ],
+ "recorded": [
+  "NickEh30",
+  "xQc"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "TheBurntPeanut": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CaseOh": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "joebartolozzi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "xQc": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🤡LIVE🤡CLICK🤡HERE🤡LOCK IN🤡DRAMA🤡NEWS🤡VIDEOS🤡RAGEBAIT FREE🤡BROADCAST🤡GAMES🤡REACTS🤡STUFF🤡",
+   "viewers": 21775,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "NickEh30": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[RERUN] FREE GOLD SKIN DROPS - NEW SEASON COUNTDOWN | use code NickEh30 #EpicPartner",
+   "viewers": 28163,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
