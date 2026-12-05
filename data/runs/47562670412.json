@@ -1,0 +1,61 @@
+{
+ "run_id": "47562670412",
+ "kind": "session",
+ "started": 1796500807.0994267,
+ "ended": 1796501232.6056976,
+ "live": [
+  "IShowSpeed",
+  "Lacy"
+ ],
+ "recorded": [
+  "Lacy"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "JasonTheWeen": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "StableRonaldo": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "IShowSpeed": {
+   "live": true,
+   "platform": "youtube",
+   "title": "irl stream in China 🇨🇳",
+   "viewers": 0,
+   "error": null
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "twitch",
+   "title": "⭐ (GOLD SKIN DROPS) DRAKE CONCERT FORTNITE LIVE EVENT ⭐ NEW INFINITE SEASON! ⭐ MARLON FUNERAL LATER ⭐ BIG DAY ⭐",
+   "viewers": 20723,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.11.23",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

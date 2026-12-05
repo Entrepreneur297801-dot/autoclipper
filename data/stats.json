@@ -1,8 +1,8 @@
 {
- "generated": 1796500166.199767,
+ "generated": 1796501354.964293,
  "counts": {
-  "rejected": 22,
-  "approved": 70
+  "approved": 70,
+  "rejected": 22
  },
  "rejections": [
   {
@@ -14,15 +14,15 @@
    "n": 3
   },
   {
+   "reason": "visual:extreme_gore",
+   "n": 1
+  },
+  {
    "reason": "visual:gambling",
    "n": 1
   },
   {
    "reason": "visual:alcohol_intoxicants",
-   "n": 1
-  },
-  {
-   "reason": "visual:extreme_gore",
    "n": 1
   }
  ],
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 5,
+   "sessions_live": 6,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -173,13 +173,13 @@
   {
    "name": "Lacy",
    "enabled": true,
-   "chunks": 55,
-   "highlight_chunks": 31,
+   "chunks": 56,
+   "highlight_chunks": 32,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 17,
+   "sessions_live": 18,
    "weight": 1.0,
-   "hit_rate": 9.1
+   "hit_rate": 8.9
   },
   {
    "name": "Marlon",
@@ -353,16 +353,15 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47556643573",
-  "started": 1796497045.8602357,
-  "ended": 1796497482.8608162,
+  "run_id": "47562670412",
+  "started": 1796500807.0994267,
+  "ended": 1796501232.6056976,
   "live": [
-   "KaiCenat",
-   "ohnePixel"
+   "IShowSpeed",
+   "Lacy"
   ],
   "recorded": [
-   "KaiCenat",
-   "ohnePixel"
+   "Lacy"
   ],
   "clips": [],
   "errors": [],
@@ -374,19 +373,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "46677495513",
-   "started": 1796138397.630326,
-   "ended": 1796138503.1371934,
-   "kind": "session",
-   "live": [
-    "NickEh30"
-   ],
-   "recorded": [
-    "NickEh30"
-   ],
-   "clips": []
-  },
   {
    "run_id": "46709686972",
    "started": 1796148100.8209474,
@@ -810,14 +796,28 @@
     "ohnePixel"
    ],
    "clips": []
+  },
+  {
+   "run_id": "47562670412",
+   "started": 1796500807.0994267,
+   "ended": 1796501232.6056976,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy"
+   ],
+   "recorded": [
+    "Lacy"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 25,
-   "reedit": 4,
+   "pending": 19,
    "accepted": 9,
-   "pending": 19
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1446,9 +1446,14 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
+   },
+   {
+    "reason": "visual:extreme_gore",
+    "n": 1,
+    "by_gate": 1
    },
    {
     "reason": "visual:gambling",
@@ -1456,17 +1461,12 @@
     "by_gate": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
-    "n": 1,
-    "by_gate": 1
-   },
-   {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
    {
-    "reason": "visual:extreme_gore",
+    "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
    }
