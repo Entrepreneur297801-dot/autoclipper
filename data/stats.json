@@ -1,5 +1,5 @@
 {
- "generated": 1796559362.5667071,
+ "generated": 1796562569.8243232,
  "counts": {
   "approved": 74,
   "rejected": 22
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 8,
+   "sessions_live": 9,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -177,7 +177,7 @@
    "highlight_chunks": 32,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 20,
+   "sessions_live": 21,
    "weight": 1.0,
    "hit_rate": 8.8
   },
@@ -358,17 +358,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47635884129",
-  "started": 1796551159.4758353,
-  "ended": 1796551583.9786339,
+  "run_id": "47652584756",
+  "started": 1796562489.0319767,
+  "ended": 1796562569.467773,
   "live": [
-   "NickEh30",
-   "xQc"
+   "IShowSpeed",
+   "Lacy"
   ],
-  "recorded": [
-   "NickEh30",
-   "xQc"
-  ],
+  "recorded": [],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -379,23 +376,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47212342037",
-   "started": 1796335189.9157078,
-   "ended": 1796335567.510106,
-   "kind": "session",
-   "live": [
-    "NickEh30",
-    "xQc"
-   ],
-   "recorded": [
-    "NickEh30",
-    "xQc"
-   ],
-   "clips": [
-    606455900
-   ]
-  },
   {
    "run_id": "47231254062",
    "started": 1796342007.0406742,
@@ -810,6 +790,18 @@
     "NickEh30",
     "xQc"
    ],
+   "clips": []
+  },
+  {
+   "run_id": "47652584756",
+   "started": 1796562489.0319767,
+   "ended": 1796562569.467773,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy"
+   ],
+   "recorded": [],
    "clips": []
   }
  ],
