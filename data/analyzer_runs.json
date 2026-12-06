@@ -1,5 +1,16 @@
 [
  {
+  "ts": 1796528991.9207292,
+  "applied": 0,
+  "report": {
+   "ts": 1796528991.920727,
+   "samples": 0,
+   "changes": {},
+   "insights": {},
+   "note": "need at least 10 posted clips with stats (have 0); no changes made"
+  }
+ },
+ {
   "ts": 1795997677.3494694,
   "applied": 0,
   "report": {
