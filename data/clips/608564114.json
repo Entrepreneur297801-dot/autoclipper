@@ -1,0 +1,247 @@
+{
+ "id": 608564114,
+ "parent_id": null,
+ "streamer": null,
+ "platform": "studio",
+ "session_id": null,
+ "start_ts": null,
+ "end_ts": null,
+ "peak_ts": null,
+ "score": 0.0,
+ "audio_z": null,
+ "chat_z": null,
+ "peak_type": "story",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "flags": {}
+ },
+ "transcript": "Larry built a fence one block taller than mine. This means WAR. It's just a fence, Gary. Then I'll build a SECOND floor! Then I'll build a third floor and a slide! Both houses got so tall they joined together at the top. My house now has a helipad and a ball pit! So... we're roommates now? Best neighbours ever!",
+ "mutes": null,
+ "traits": {
+  "final_duration": 25.13,
+  "hour_utc": 8,
+  "shots": 8,
+  "language": "en"
+ },
+ "render_spec": {
+  "layout": "vertical",
+  "captions": true
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1796546011.686437,
+ "updated": 1796546105.0614161,
+ "posted": 0,
+ "source_url": null,
+ "source_start": null,
+ "source_end": null,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/608564114.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/608564114.jpg",
+ "run_id": null,
+ "kind": "studio",
+ "channel": "roblox-stories",
+ "sub_niche": "brookhaven-neighbor-feud",
+ "platform_label": "AI Studio",
+ "source_channel": null,
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/608564114_1.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 10.13,
+     "sound": "whoosh"
+    },
+    {
+     "t": 13.37,
+     "sound": "whoosh"
+    },
+    {
+     "t": 17.47,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/608564114_2.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 9.53,
+     "sound": "oof"
+    },
+    {
+     "t": 13.37,
+     "sound": "whoosh"
+    },
+    {
+     "t": 17.47,
+     "sound": "bonk"
+    },
+    {
+     "t": 20.43,
+     "sound": "bonk"
+    },
+    {
+     "t": 23.23,
+     "sound": "oof"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/608564114_3.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "gasp"
+    },
+    {
+     "t": 9.53,
+     "sound": "applause"
+    },
+    {
+     "t": 13.12,
+     "sound": "gasp"
+    },
+    {
+     "t": 17.12,
+     "sound": "gasp"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/608564114_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/608564114_5.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 7.57,
+     "sound": "bonk"
+    },
+    {
+     "t": 9.53,
+     "sound": "applause"
+    },
+    {
+     "t": 13.37,
+     "sound": "whoosh"
+    },
+    {
+     "t": 17.47,
+     "sound": "bonk"
+    },
+    {
+     "t": 20.43,
+     "sound": "bonk"
+    },
+    {
+     "t": 23.23,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "studio",
+  "techniques": [
+   "bounce",
+   "pan",
+   "shake",
+   "still",
+   "zoom_in"
+  ],
+  "shots": 8,
+  "gap": 0.22,
+  "intensity": 1.0,
+  "captions": true
+ },
+ "ml_score": 0.0608,
+ "queue": null,
+ "mute_terms": null,
+ "halal_review": null,
+ "studio": {
+  "title": "Neighbour Feud Gets Out Of Hand",
+  "logline": "Two neighbours try to out-build each other's houses and the feud escalates absurdly.",
+  "hook": "Larry built a fence one block taller than mine. This means WAR.",
+  "subniche_name": "Brookhaven Neighbor Feud",
+  "variables": {
+   "hook_style": "mid_action",
+   "archetype": "neighbor",
+   "escalation_speed": "instant_chaos",
+   "twist_timing": "middle",
+   "voice_energy": "hyper",
+   "ending": "everyone_wins"
+  },
+  "provider": "builtin",
+  "image_source": [
+   "offline"
+  ],
+  "voice_engine": [
+   "edge-tts"
+  ],
+  "characters": [
+   "Narrator",
+   "Gary",
+   "Larry"
+  ],
+  "shots": 8,
+  "dropped_shots": [],
+  "assets_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/shots.json",
+  "script_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/script.json",
+  "asset_prefix": "studio_assets/608564114",
+  "asset_urls": {
+   "img00.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/img00.jpg",
+   "voice00.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/voice00.mp3",
+   "img01.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/img01.jpg",
+   "voice01.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/voice01.mp3",
+   "img02.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/img02.jpg",
+   "voice02.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/voice02.mp3",
+   "img03.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/img03.jpg",
+   "voice03.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/voice03.mp3",
+   "img04.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/img04.jpg",
+   "voice04.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/voice04.mp3",
+   "img05.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/img05.jpg",
+   "voice05.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/voice05.mp3",
+   "img06.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/img06.jpg",
+   "voice06.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/voice06.mp3",
+   "img07.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/img07.jpg",
+   "voice07.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/voice07.mp3",
+   "script.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/script.json",
+   "shots.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/608564114/shots.json"
+  }
+ }
+}
