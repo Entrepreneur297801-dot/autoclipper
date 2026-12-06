@@ -1,0 +1,71 @@
+{
+ "run_id": "47591959333",
+ "kind": "session",
+ "started": 1796519693.942823,
+ "ended": 1796520114.667771,
+ "live": [
+  "IShowSpeed",
+  "JasonTheWeen",
+  "Lacy",
+  "StableRonaldo"
+ ],
+ "recorded": [
+  "JasonTheWeen",
+  "Lacy",
+  "StableRonaldo"
+ ],
+ "clips": [],
+ "skipped_candidates": 1,
+ "streamers": {
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "IShowSpeed": {
+   "live": true,
+   "platform": "youtube",
+   "title": "irl stream in China 🇨🇳",
+   "viewers": 0,
+   "error": null
+  },
+  "JasonTheWeen": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🔴MARLON'S FUNERAL🔴TODAYS THE DAY....🔴LLM🔴HARVARD PROFESSOR🔴EPICNESS🔴",
+   "viewers": 10456,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "twitch",
+   "title": "⭐ GOLD SKIN DROPS ⭐ NEW INFINITE SEASON ⭐ FUTURE FNCS CHOMP ⭐ LONG LIVE KING MARLON ⭐ !Clipping !YoungLa",
+   "viewers": 15469,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "StableRonaldo": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🟩 VEGAS DAY 2 🟩 JOE BART JYNXZI LOS POLLOS 🟩 WILL WE LOSE 🟩 LETS FIND OUT 🟩 PLEASE 🟩 [twitter/insta stableronaldo] !po !com !sub",
+   "viewers": 45268,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

@@ -1,8 +1,8 @@
 {
- "generated": 1796518161.4914691,
+ "generated": 1796520238.5420144,
  "counts": {
-  "rejected": 22,
-  "approved": 71
+  "approved": 71,
+  "rejected": 22
  },
  "rejections": [
   {
@@ -14,15 +14,15 @@
    "n": 3
   },
   {
+   "reason": "visual:extreme_gore",
+   "n": 1
+  },
+  {
    "reason": "visual:gambling",
    "n": 1
   },
   {
    "reason": "visual:alcohol_intoxicants",
-   "n": 1
-  },
-  {
-   "reason": "visual:extreme_gore",
    "n": 1
   }
  ],
@@ -133,20 +133,20 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 6,
+   "sessions_live": 7,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "JasonTheWeen",
    "enabled": true,
-   "chunks": 54,
+   "chunks": 55,
    "highlight_chunks": 40,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 7,
+   "sessions_live": 8,
    "weight": 1.0,
-   "hit_rate": 9.3
+   "hit_rate": 9.1
   },
   {
    "name": "joebartolozzi",
@@ -173,13 +173,13 @@
   {
    "name": "Lacy",
    "enabled": true,
-   "chunks": 56,
+   "chunks": 57,
    "highlight_chunks": 32,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 18,
+   "sessions_live": 19,
    "weight": 1.0,
-   "hit_rate": 8.9
+   "hit_rate": 8.8
   },
   {
    "name": "Marlon",
@@ -239,11 +239,11 @@
   {
    "name": "StableRonaldo",
    "enabled": true,
-   "chunks": 53,
+   "chunks": 54,
    "highlight_chunks": 30,
    "approved": 1,
    "rejected": 2,
-   "sessions_live": 8,
+   "sessions_live": 9,
    "weight": 1.0,
    "hit_rate": 1.9
   },
@@ -353,44 +353,30 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47579147432",
-  "started": 1796511121.0469973,
-  "ended": 1796511542.0016165,
+  "run_id": "47591959333",
+  "started": 1796519693.942823,
+  "ended": 1796520114.667771,
   "live": [
-   "hasanabi",
-   "sodapoppin",
-   "zackrawrr"
+   "IShowSpeed",
+   "JasonTheWeen",
+   "Lacy",
+   "StableRonaldo"
   ],
   "recorded": [
-   "hasanabi",
-   "sodapoppin",
-   "zackrawrr"
+   "JasonTheWeen",
+   "Lacy",
+   "StableRonaldo"
   ],
   "clips": [],
   "errors": [],
   "tool_versions": {
-   "yt-dlp": "2026.11.23",
+   "yt-dlp": "2026.12.06",
    "streamlink": "streamlink 8.6.3",
    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
   },
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "46773250555",
-   "started": 1796169004.4416046,
-   "ended": 1796169425.968183,
-   "kind": "session",
-   "live": [
-    "Cinna"
-   ],
-   "recorded": [
-    "Cinna"
-   ],
-   "clips": [
-    604794045
-   ]
-  },
   {
    "run_id": "46900232671",
    "started": 1796220934.3373003,
@@ -811,14 +797,32 @@
     "zackrawrr"
    ],
    "clips": []
+  },
+  {
+   "run_id": "47591959333",
+   "started": 1796519693.942823,
+   "ended": 1796520114.667771,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "JasonTheWeen",
+    "Lacy",
+    "StableRonaldo"
+   ],
+   "recorded": [
+    "JasonTheWeen",
+    "Lacy",
+    "StableRonaldo"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 25,
-   "reedit": 4,
+   "pending": 20,
    "accepted": 9,
-   "pending": 20
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1447,9 +1451,14 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
+   },
+   {
+    "reason": "visual:extreme_gore",
+    "n": 1,
+    "by_gate": 1
    },
    {
     "reason": "visual:gambling",
@@ -1457,17 +1466,12 @@
     "by_gate": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
-    "n": 1,
-    "by_gate": 1
-   },
-   {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
    {
-    "reason": "visual:extreme_gore",
+    "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
    }
