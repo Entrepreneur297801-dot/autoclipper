@@ -1,0 +1,75 @@
+{
+ "run_id": "47712703721",
+ "kind": "session",
+ "started": 1796597600.1937308,
+ "ended": 1796598032.7628522,
+ "live": [
+  "Tfue",
+  "emiru",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "recorded": [
+  "Tfue",
+  "emiru",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "clips": [],
+ "skipped_candidates": 2,
+ "streamers": {
+  "hasanabi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "zackrawrr": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[DROPS ON] UNBANNED FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247",
+   "viewers": 43315,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "twitch",
+   "title": "idk lmao | !merch !podcast !gamersupps !starforge !youtube",
+   "viewers": 17402,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "Hungover Beaming",
+   "viewers": 13600,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "HELLO :D ❄️ SUB SUNDAY ❄️ LUNA SNOW COSPLAY ❄️ VARIETY GAMING WEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE ❄️ @EMIRU247",
+   "viewers": 13322,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
