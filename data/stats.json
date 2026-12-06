@@ -1,5 +1,5 @@
 {
- "generated": 1796582335.5464475,
+ "generated": 1796583954.071101,
  "counts": {
   "approved": 75,
   "rejected": 22
@@ -52,11 +52,11 @@
   {
    "name": "AuronPlay",
    "enabled": true,
-   "chunks": 1,
-   "highlight_chunks": 0,
+   "chunks": 2,
+   "highlight_chunks": 1,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 1,
+   "sessions_live": 2,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -358,15 +358,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47675791102",
-  "started": 1796576110.5777943,
-  "ended": 1796576216.0811708,
+  "run_id": "47688243602",
+  "started": 1796583422.5379624,
+  "ended": 1796583850.064067,
   "live": [
-   "Tfue",
-   "sodapoppin"
+   "AuronPlay"
   ],
   "recorded": [
-   "Tfue"
+   "AuronPlay"
   ],
   "clips": [],
   "errors": [],
@@ -378,21 +377,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47353802078",
-   "started": 1796394502.043654,
-   "ended": 1796394801.8311002,
-   "kind": "session",
-   "live": [
-    "CohhCarnage"
-   ],
-   "recorded": [
-    "CohhCarnage"
-   ],
-   "clips": [
-    607049021
-   ]
-  },
   {
    "run_id": "47372654414",
    "started": 1796400699.4960515,
@@ -805,6 +789,19 @@
    ],
    "recorded": [
     "Tfue"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "47688243602",
+   "started": 1796583422.5379624,
+   "ended": 1796583850.064067,
+   "kind": "session",
+   "live": [
+    "AuronPlay"
+   ],
+   "recorded": [
+    "AuronPlay"
    ],
    "clips": []
   }
