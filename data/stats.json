@@ -1,7 +1,7 @@
 {
- "generated": 1796546149.1552904,
+ "generated": 1796547916.1988127,
  "counts": {
-  "approved": 73,
+  "approved": 74,
   "rejected": 22
  },
  "rejections": [
@@ -30,13 +30,13 @@
   {
    "name": "Agent00",
    "enabled": true,
-   "chunks": 2,
-   "highlight_chunks": 2,
-   "approved": 0,
+   "chunks": 3,
+   "highlight_chunks": 3,
+   "approved": 1,
    "rejected": 0,
-   "sessions_live": 2,
+   "sessions_live": 3,
    "weight": 1.0,
-   "hit_rate": 0.0
+   "hit_rate": 33.3
   },
   {
    "name": "Alanzoka",
@@ -352,20 +352,21 @@
   },
   {
    "day": "2026-12-06",
-   "approved": 2,
+   "approved": 3,
    "rejected": 0
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "47622036192",
-  "started": 1796541446.5233798,
-  "ended": 1796541552.042508,
+  "run_id": "47630495874",
+  "started": 1796547493.7401807,
+  "ended": 1796547914.4204805,
   "live": [
-   "IShowSpeed",
-   "Lacy"
+   "Agent00"
   ],
-  "recorded": [],
+  "recorded": [
+   "Agent00"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -376,26 +377,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "46980389244",
-   "started": 1796248898.9837356,
-   "ended": 1796249317.6265697,
-   "kind": "session",
-   "live": [
-    "Tfue",
-    "emiru",
-    "hasanabi",
-    "sodapoppin",
-    "zackrawrr"
-   ],
-   "recorded": [
-    "Tfue",
-    "emiru",
-    "hasanabi",
-    "zackrawrr"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47124856208",
    "started": 1796307491.008239,
@@ -815,16 +796,42 @@
    ],
    "recorded": [],
    "clips": []
+  },
+  {
+   "run_id": "47630495874",
+   "started": 1796547493.7401807,
+   "ended": 1796547914.4204805,
+   "kind": "session",
+   "live": [
+    "Agent00"
+   ],
+   "recorded": [
+    "Agent00"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 25,
-   "pending": 22,
+   "pending": 23,
    "accepted": 9,
    "reedit": 4
   },
   "by_streamer": [
+   {
+    "streamer": "Agent00",
+    "clips": 1,
+    "approved": 1,
+    "rejected": 0,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.2,
+    "accept_rate": 0.0,
+    "approve_rate": 100.0
+   },
    {
     "streamer": "Alanzoka",
     "clips": 1,
@@ -1024,16 +1031,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 50,
-    "approved": 28,
+    "clips": 51,
+    "approved": 29,
     "rejected": 22,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 16,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 28.6,
-    "approve_rate": 56.0
+    "accept_rate": 27.6,
+    "approve_rate": 56.9
    }
   ],
   "by_sub_niche": [
@@ -1143,16 +1150,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 50,
-    "approved": 28,
+    "clips": 51,
+    "approved": 29,
     "rejected": 22,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 16,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 28.6,
-    "approve_rate": 56.0
+    "accept_rate": 27.6,
+    "approve_rate": 56.9
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1262,8 +1269,8 @@
    },
    {
     "hour": 8,
-    "clips": 3,
-    "approved": 3,
+    "clips": 4,
+    "approved": 4,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1394,16 +1401,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 50,
-    "approved": 28,
+    "clips": 51,
+    "approved": 29,
     "rejected": 22,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 16,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 28.6,
-    "approve_rate": 56.0
+    "accept_rate": 27.6,
+    "approve_rate": 56.9
    },
    {
     "kind": "studio",
