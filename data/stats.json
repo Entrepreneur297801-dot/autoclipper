@@ -1,5 +1,5 @@
 {
- "generated": 1796586362.048508,
+ "generated": 1796587295.777552,
  "counts": {
   "approved": 75,
   "rejected": 22
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 9,
+   "sessions_live": 10,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -177,7 +177,7 @@
    "highlight_chunks": 32,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 21,
+   "sessions_live": 22,
    "weight": 1.0,
    "hit_rate": 8.8
   },
@@ -358,15 +358,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47688243602",
-  "started": 1796583422.5379624,
-  "ended": 1796583850.064067,
+  "run_id": "47694683584",
+  "started": 1796587189.8363996,
+  "ended": 1796587295.3371952,
   "live": [
-   "AuronPlay"
+   "IShowSpeed",
+   "Lacy"
   ],
-  "recorded": [
-   "AuronPlay"
-  ],
+  "recorded": [],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -377,17 +376,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47372654414",
-   "started": 1796400699.4960515,
-   "ended": 1796400805.2704835,
-   "kind": "session",
-   "live": [
-    "sodapoppin"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "47406158359",
    "started": 1796411711.9718113,
@@ -803,6 +791,18 @@
    "recorded": [
     "AuronPlay"
    ],
+   "clips": []
+  },
+  {
+   "run_id": "47694683584",
+   "started": 1796587189.8363996,
+   "ended": 1796587295.3371952,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy"
+   ],
+   "recorded": [],
    "clips": []
   }
  ],
