@@ -1,8 +1,8 @@
 {
- "generated": 1796575166.4720442,
+ "generated": 1796576216.3304365,
  "counts": {
-  "approved": 75,
-  "rejected": 22
+  "rejected": 22,
+  "approved": 75
  },
  "rejections": [
   {
@@ -14,15 +14,15 @@
    "n": 3
   },
   {
-   "reason": "visual:extreme_gore",
-   "n": 1
-  },
-  {
    "reason": "visual:gambling",
    "n": 1
   },
   {
    "reason": "visual:alcohol_intoxicants",
+   "n": 1
+  },
+  {
+   "reason": "visual:extreme_gore",
    "n": 1
   }
  ],
@@ -221,7 +221,7 @@
    "highlight_chunks": 2,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 13,
+   "sessions_live": 14,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 5,
+   "chunks": 6,
    "highlight_chunks": 2,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 5,
+   "sessions_live": 6,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -358,14 +358,15 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47669517434",
-  "started": 1796572405.7114615,
-  "ended": 1796572820.4585357,
+  "run_id": "47675791102",
+  "started": 1796576110.5777943,
+  "ended": 1796576216.0811708,
   "live": [
-   "NickEh30"
+   "Tfue",
+   "sodapoppin"
   ],
   "recorded": [
-   "NickEh30"
+   "Tfue"
   ],
   "clips": [],
   "errors": [],
@@ -377,19 +378,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47304895496",
-   "started": 1796375835.890347,
-   "ended": 1796375941.5045493,
-   "kind": "session",
-   "live": [
-    "NickEh30"
-   ],
-   "recorded": [
-    "NickEh30"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47353802078",
    "started": 1796394502.043654,
@@ -805,14 +793,28 @@
     "NickEh30"
    ],
    "clips": []
+  },
+  {
+   "run_id": "47675791102",
+   "started": 1796576110.5777943,
+   "ended": 1796576216.0811708,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "sodapoppin"
+   ],
+   "recorded": [
+    "Tfue"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 25,
-   "pending": 24,
+   "reedit": 4,
    "accepted": 9,
-   "reedit": 4
+   "pending": 24
   },
   "by_streamer": [
    {
@@ -1454,14 +1456,9 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
-   },
-   {
-    "reason": "visual:extreme_gore",
-    "n": 1,
-    "by_gate": 1
    },
    {
     "reason": "visual:gambling",
@@ -1469,12 +1466,17 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "visual:alcohol_intoxicants",
+    "n": 1,
+    "by_gate": 1
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
+    "reason": "visual:extreme_gore",
     "n": 1,
     "by_gate": 1
    }
