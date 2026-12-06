@@ -1,5 +1,5 @@
 {
- "generated": 1796563956.483138,
+ "generated": 1796566273.569649,
  "counts": {
   "approved": 74,
   "rejected": 22
@@ -85,11 +85,11 @@
   {
    "name": "CohhCarnage",
    "enabled": true,
-   "chunks": 4,
+   "chunks": 5,
    "highlight_chunks": 4,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 4,
+   "sessions_live": 5,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -358,14 +358,15 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47652584756",
-  "started": 1796562489.0319767,
-  "ended": 1796562569.467773,
+  "run_id": "47659019410",
+  "started": 1796566167.7305925,
+  "ended": 1796566273.1556678,
   "live": [
-   "IShowSpeed",
-   "Lacy"
+   "CohhCarnage"
   ],
-  "recorded": [],
+  "recorded": [
+   "CohhCarnage"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -376,19 +377,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47231254062",
-   "started": 1796342007.0406742,
-   "ended": 1796342434.821898,
-   "kind": "session",
-   "live": [
-    "Cinna"
-   ],
-   "recorded": [
-    "Cinna"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47290664081",
    "started": 1796369908.0374799,
@@ -802,6 +790,19 @@
     "Lacy"
    ],
    "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "47659019410",
+   "started": 1796566167.7305925,
+   "ended": 1796566273.1556678,
+   "kind": "session",
+   "live": [
+    "CohhCarnage"
+   ],
+   "recorded": [
+    "CohhCarnage"
+   ],
    "clips": []
   }
  ],
