@@ -1,0 +1,60 @@
+{
+ "run_id": "47700513654",
+ "kind": "session",
+ "started": 1796590518.6091864,
+ "ended": 1796590624.0860417,
+ "live": [
+  "HutchMF"
+ ],
+ "recorded": [
+  "HutchMF"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Agent00": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Zerkaa": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Syndicate": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CohhCarnage": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "HutchMF": {
+   "live": true,
+   "platform": "twitch",
+   "title": "EAGLES DEPRESSION WAITING ROOM | LETS RUN DEM POCKETS IN WOBWUN!",
+   "viewers": 10482,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

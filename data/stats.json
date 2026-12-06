@@ -1,5 +1,5 @@
 {
- "generated": 1796589668.3317165,
+ "generated": 1796590624.4196305,
  "counts": {
   "approved": 76,
   "rejected": 22
@@ -118,13 +118,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 26,
+   "chunks": 27,
    "highlight_chunks": 18,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 10,
+   "sessions_live": 11,
    "weight": 1.0,
-   "hit_rate": 19.2
+   "hit_rate": 18.5
   },
   {
    "name": "IShowSpeed",
@@ -358,14 +358,15 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47694683584",
-  "started": 1796587189.8363996,
-  "ended": 1796587295.3371952,
+  "run_id": "47700513654",
+  "started": 1796590518.6091864,
+  "ended": 1796590624.0860417,
   "live": [
-   "IShowSpeed",
-   "Lacy"
+   "HutchMF"
   ],
-  "recorded": [],
+  "recorded": [
+   "HutchMF"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -376,18 +377,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47406158359",
-   "started": 1796411711.9718113,
-   "ended": 1796411817.5166821,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "47423686603",
    "started": 1796417896.373282,
@@ -803,6 +792,19 @@
     "Lacy"
    ],
    "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "47700513654",
+   "started": 1796590518.6091864,
+   "ended": 1796590624.0860417,
+   "kind": "session",
+   "live": [
+    "HutchMF"
+   ],
+   "recorded": [
+    "HutchMF"
+   ],
    "clips": []
   }
  ],
