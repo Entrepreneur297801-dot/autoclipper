@@ -1,5 +1,5 @@
 {
- "generated": 1796648365.7126164,
+ "generated": 1796650373.595513,
  "counts": {
   "approved": 79,
   "rejected": 22
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 11,
+   "sessions_live": 12,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -177,7 +177,7 @@
    "highlight_chunks": 33,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 23,
+   "sessions_live": 24,
    "weight": 1.0,
    "hit_rate": 8.6
   },
@@ -363,11 +363,12 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47799824373",
-  "started": 1796639152.5056365,
-  "ended": 1796639258.1194413,
+  "run_id": "47831193487",
+  "started": 1796650267.6173189,
+  "ended": 1796650373.2504945,
   "live": [
-   "sodapoppin"
+   "IShowSpeed",
+   "Lacy"
   ],
   "recorded": [],
   "clips": [],
@@ -380,21 +381,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47493395787",
-   "started": 1796455203.1275845,
-   "ended": 1796455624.9076567,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy",
-    "StableRonaldo"
-   ],
-   "recorded": [
-    "StableRonaldo"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47501669973",
    "started": 1796461076.1737578,
@@ -804,6 +790,18 @@
    "kind": "session",
    "live": [
     "sodapoppin"
+   ],
+   "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "47831193487",
+   "started": 1796650267.6173189,
+   "ended": 1796650373.2504945,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy"
    ],
    "recorded": [],
    "clips": []
