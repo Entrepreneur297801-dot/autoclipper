@@ -1,5 +1,5 @@
 {
- "generated": 1796680246.5187376,
+ "generated": 1796681753.621087,
  "counts": {
   "approved": 79,
   "rejected": 22
@@ -107,13 +107,13 @@
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 37,
-   "highlight_chunks": 25,
+   "chunks": 38,
+   "highlight_chunks": 26,
    "approved": 2,
    "rejected": 1,
-   "sessions_live": 9,
+   "sessions_live": 10,
    "weight": 1.0,
-   "hit_rate": 5.4
+   "hit_rate": 5.3
   },
   {
    "name": "HutchMF",
@@ -217,11 +217,11 @@
   {
    "name": "sodapoppin",
    "enabled": true,
-   "chunks": 4,
-   "highlight_chunks": 3,
+   "chunks": 5,
+   "highlight_chunks": 4,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 17,
+   "sessions_live": 18,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 8,
+   "chunks": 9,
    "highlight_chunks": 3,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 8,
+   "sessions_live": 9,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -363,14 +363,18 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47917860989",
-  "started": 1796677291.1874375,
-  "ended": 1796677396.806123,
+  "run_id": "47930222841",
+  "started": 1796681203.3814077,
+  "ended": 1796681638.9726098,
   "live": [
-   "NickEh30"
+   "Tfue",
+   "hasanabi",
+   "sodapoppin"
   ],
   "recorded": [
-   "NickEh30"
+   "Tfue",
+   "hasanabi",
+   "sodapoppin"
   ],
   "clips": [],
   "errors": [],
@@ -382,18 +386,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47523250500",
-   "started": 1796476116.3117912,
-   "ended": 1796476221.8092663,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "47533032628",
    "started": 1796482472.869696,
@@ -804,6 +796,23 @@
    ],
    "recorded": [
     "NickEh30"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "47930222841",
+   "started": 1796681203.3814077,
+   "ended": 1796681638.9726098,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "hasanabi",
+    "sodapoppin"
+   ],
+   "recorded": [
+    "Tfue",
+    "hasanabi",
+    "sodapoppin"
    ],
    "clips": []
   }

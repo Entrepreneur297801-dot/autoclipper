@@ -1,0 +1,70 @@
+{
+ "run_id": "47930222841",
+ "kind": "session",
+ "started": 1796681203.3814077,
+ "ended": 1796681638.9726098,
+ "live": [
+  "Tfue",
+  "hasanabi",
+  "sodapoppin"
+ ],
+ "recorded": [
+  "Tfue",
+  "hasanabi",
+  "sodapoppin"
+ ],
+ "clips": [],
+ "skipped_candidates": 1,
+ "streamers": {
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "emiru": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🗽BACK IN THE US of A🗽DOHA DRAMA🗽CHUCK ANNOUNCES RETIREMENT🗽ISRL'S EISENKOT FORMS NEW GOVT🗽F16 FRIENDLY FIRE🗽",
+   "viewers": 32935,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "twitch",
+   "title": "helloooo | !merch !podcast !gamersupps !starforge !youtube",
+   "viewers": 16357,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "WIPE DAY!!! FROM RAGS TO RICHES",
+   "viewers": 13607,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
