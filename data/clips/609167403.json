@@ -1,0 +1,270 @@
+{
+ "id": 609167403,
+ "parent_id": null,
+ "streamer": "JasonTheWeen",
+ "platform": "twitch",
+ "session_id": "JasonTheWeen-twitch-20261207011901",
+ "start_ts": 1796606346.0,
+ "end_ts": 1796606380.0,
+ "peak_ts": 1796606353.0,
+ "score": 6.426824624925601,
+ "audio_z": -0.5754901766777039,
+ "chat_z": 6.127952688724727,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 160.0,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "low_confidence": [],
+  "muted_fraction": 0.022,
+  "music_windows": 0,
+  "music_fraction": 0.0,
+  "muted_words": 3,
+  "elapsed_s": 181.1
+ },
+ "transcript": "to talk about can you recite John 3 16 from the Bible I rather not someone who actually practices would tell it better than me I'm still here what the **** do you even do like you can't do anything your piece of **** your piece of **** demon AI with no feelings and they honestly if you were in front of me right now I just spit on you that's enough I'm not",
+ "mutes": [
+  {
+   "s": 22.25,
+   "e": 22.47,
+   "text": "***"
+  },
+  {
+   "s": 25.03,
+   "e": 25.31,
+   "text": "***"
+  },
+  {
+   "s": 26.19,
+   "e": 26.43,
+   "text": "***"
+  }
+ ],
+ "traits": {
+  "streamer": "JasonTheWeen",
+  "platform": "twitch",
+  "platform_label": "Twitch",
+  "score": 6.427,
+  "peak_type": "chat",
+  "hour_utc": 1,
+  "duration": 60.0,
+  "audio_z": -0.58,
+  "chat_z": 6.13,
+  "final_duration": 28.14,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 3,
+  "muted_fraction": 0.022
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0,
+  "punch_windows": [],
+  "punch_zoom": 1.28,
+  "focus": null
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1796606438.5543628,
+ "updated": 1796606648.470813,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/609167403.mp4",
+ "source_start": 1796606346.0,
+ "source_end": 1796606410.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/609167403.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/609167403.jpg",
+ "run_id": "47728050893",
+ "kind": "stream",
+ "channel": "main",
+ "sub_niche": null,
+ "platform_label": "Twitch",
+ "source_channel": "jasontheween",
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/609167403_1.m4a",
+   "plan": [
+    {
+     "t": 2.2,
+     "sound": "boom"
+    },
+    {
+     "t": 8.0,
+     "sound": "boom"
+    },
+    {
+     "t": 13.52,
+     "sound": "boom"
+    },
+    {
+     "t": 27.94,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/609167403_2.m4a",
+   "plan": [
+    {
+     "t": 2.2,
+     "sound": "bonk"
+    },
+    {
+     "t": 8.0,
+     "sound": "bonk"
+    },
+    {
+     "t": 13.52,
+     "sound": "bonk"
+    },
+    {
+     "t": 26.24,
+     "sound": "oof"
+    },
+    {
+     "t": 27.94,
+     "sound": "bonk"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/609167403_3.m4a",
+   "plan": [
+    {
+     "t": 1.85,
+     "sound": "gasp"
+    },
+    {
+     "t": 7.65,
+     "sound": "gasp"
+    },
+    {
+     "t": 13.17,
+     "sound": "gasp"
+    },
+    {
+     "t": 26.24,
+     "sound": "applause"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/609167403_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 8.0,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/609167403_5.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 2.2,
+     "sound": "bonk"
+    },
+    {
+     "t": 8.0,
+     "sound": "boom"
+    },
+    {
+     "t": 13.52,
+     "sound": "bonk"
+    },
+    {
+     "t": 16.02,
+     "sound": "bonk"
+    },
+    {
+     "t": 26.24,
+     "sound": "applause"
+    },
+    {
+     "t": 27.94,
+     "sound": "boom"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "proven",
+  "techniques": [
+   "jumpcut_soft"
+  ],
+  "pieces": 3,
+  "removed_seconds": 5.86,
+  "punch_ins": 0,
+  "freezes": 0,
+  "focus": null
+ },
+ "ml_score": 0.194,
+ "queue": null,
+ "mute_terms": [
+  {
+   "s": 22.25,
+   "e": 22.47,
+   "term": "fuck"
+  },
+  {
+   "s": 25.03,
+   "e": 25.31,
+   "term": "shit"
+  },
+  {
+   "s": 26.19,
+   "e": 26.43,
+   "term": "shit"
+  }
+ ],
+ "halal_review": null,
+ "studio": null
+}

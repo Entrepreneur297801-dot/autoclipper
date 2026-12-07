@@ -1,0 +1,68 @@
+{
+ "run_id": "47728050893",
+ "kind": "session",
+ "started": 1796606340.2104642,
+ "ended": 1796606748.8585813,
+ "live": [
+  "IShowSpeed",
+  "JasonTheWeen",
+  "Lacy"
+ ],
+ "recorded": [
+  "JasonTheWeen",
+  "Lacy"
+ ],
+ "clips": [
+  609167403
+ ],
+ "skipped_candidates": 0,
+ "streamers": {
+  "StableRonaldo": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "IShowSpeed": {
+   "live": true,
+   "platform": "youtube",
+   "title": "irl stream in China 🇨🇳",
+   "viewers": 0,
+   "error": null
+  },
+  "JasonTheWeen": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🔴HELLO🔴SICK AF🔴REVIEWING NOSTALGIA LUNCH EATS🔴THE REVIEWER🔴NEW FORTNITE SEASON W THE GUYS🔴#EpicPartner🔴#fortniteissoepic",
+   "viewers": 17137,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🔴 BEAT ME IN A 1V1 = CHRISTMAS GIFT 🔴 STEELERS vs TEXANS WATCHPARTY 🔴 COREMAS SKI TRIP SOON 🔴 !clipping !youngla",
+   "viewers": 14764,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

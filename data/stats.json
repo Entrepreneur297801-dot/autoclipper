@@ -1,8 +1,8 @@
 {
- "generated": 1796604529.6184335,
+ "generated": 1796606862.9831629,
  "counts": {
   "rejected": 22,
-  "approved": 76
+  "approved": 77
  },
  "rejections": [
   {
@@ -133,20 +133,20 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 10,
+   "sessions_live": 11,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "JasonTheWeen",
    "enabled": true,
-   "chunks": 55,
-   "highlight_chunks": 40,
-   "approved": 5,
+   "chunks": 56,
+   "highlight_chunks": 41,
+   "approved": 6,
    "rejected": 2,
-   "sessions_live": 8,
+   "sessions_live": 9,
    "weight": 1.0,
-   "hit_rate": 9.1
+   "hit_rate": 10.7
   },
   {
    "name": "joebartolozzi",
@@ -173,13 +173,13 @@
   {
    "name": "Lacy",
    "enabled": true,
-   "chunks": 57,
-   "highlight_chunks": 32,
+   "chunks": 58,
+   "highlight_chunks": 33,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 22,
+   "sessions_live": 23,
    "weight": 1.0,
-   "hit_rate": 8.8
+   "hit_rate": 8.6
   },
   {
    "name": "Marlon",
@@ -354,26 +354,30 @@
    "day": "2026-12-06",
    "approved": 5,
    "rejected": 0
+  },
+  {
+   "day": "2026-12-07",
+   "approved": 1,
+   "rejected": 0
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "47712703721",
-  "started": 1796597600.1937308,
-  "ended": 1796598032.7628522,
+  "run_id": "47728050893",
+  "started": 1796606340.2104642,
+  "ended": 1796606748.8585813,
   "live": [
-   "Tfue",
-   "emiru",
-   "sodapoppin",
-   "zackrawrr"
+   "IShowSpeed",
+   "JasonTheWeen",
+   "Lacy"
   ],
   "recorded": [
-   "Tfue",
-   "emiru",
-   "sodapoppin",
-   "zackrawrr"
+   "JasonTheWeen",
+   "Lacy"
   ],
-  "clips": [],
+  "clips": [
+   609167403
+  ],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.06",
@@ -383,27 +387,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47442826102",
-   "started": 1796425173.3126051,
-   "ended": 1796425611.88996,
-   "kind": "session",
-   "live": [
-    "Tfue",
-    "emiru",
-    "hasanabi",
-    "sodapoppin",
-    "zackrawrr"
-   ],
-   "recorded": [
-    "Tfue",
-    "emiru",
-    "hasanabi",
-    "sodapoppin",
-    "zackrawrr"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47461501273",
    "started": 1796434210.184637,
@@ -818,6 +801,24 @@
     "zackrawrr"
    ],
    "clips": []
+  },
+  {
+   "run_id": "47728050893",
+   "started": 1796606340.2104642,
+   "ended": 1796606748.8585813,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "JasonTheWeen",
+    "Lacy"
+   ],
+   "recorded": [
+    "JasonTheWeen",
+    "Lacy"
+   ],
+   "clips": [
+    609167403
+   ]
   }
  ],
  "internal": {
@@ -825,7 +826,7 @@
    "rejected": 25,
    "reedit": 4,
    "accepted": 9,
-   "pending": 25
+   "pending": 26
   },
   "by_streamer": [
    {
@@ -921,16 +922,16 @@
    },
    {
     "streamer": "JasonTheWeen",
-    "clips": 7,
-    "approved": 5,
+    "clips": 8,
+    "approved": 6,
     "rejected": 2,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 2,
     "posted": 0,
     "score": 0.3,
-    "accept_rate": 40.0,
-    "approve_rate": 71.4
+    "accept_rate": 33.3,
+    "approve_rate": 75.0
    },
    {
     "streamer": "joebartolozzi",
@@ -1040,16 +1041,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 51,
-    "approved": 29,
+    "clips": 52,
+    "approved": 30,
     "rejected": 22,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 16,
     "posted": 0,
-    "score": 0.4,
-    "accept_rate": 27.6,
-    "approve_rate": 56.9
+    "score": 0.3,
+    "accept_rate": 26.7,
+    "approve_rate": 57.7
    }
   ],
   "by_sub_niche": [
@@ -1159,16 +1160,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 51,
-    "approved": 29,
+    "clips": 52,
+    "approved": 30,
     "rejected": 22,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 16,
     "posted": 0,
-    "score": 0.4,
-    "accept_rate": 27.6,
-    "approve_rate": 56.9
+    "score": 0.3,
+    "accept_rate": 26.7,
+    "approve_rate": 57.7
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1213,16 +1214,16 @@
    },
    {
     "hour": 1,
-    "clips": 5,
-    "approved": 3,
+    "clips": 6,
+    "approved": 4,
     "rejected": 2,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 1,
     "posted": 0,
     "score": 0.3,
-    "accept_rate": 66.7,
-    "approve_rate": 60.0
+    "accept_rate": 50.0,
+    "approve_rate": 66.7
    },
    {
     "hour": 2,
@@ -1410,16 +1411,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 51,
-    "approved": 29,
+    "clips": 52,
+    "approved": 30,
     "rejected": 22,
     "quarantined": 0,
     "accepted": 8,
     "swiped_left": 16,
     "posted": 0,
-    "score": 0.4,
-    "accept_rate": 27.6,
-    "approve_rate": 56.9
+    "score": 0.3,
+    "accept_rate": 26.7,
+    "approve_rate": 57.7
    },
    {
     "kind": "studio",
