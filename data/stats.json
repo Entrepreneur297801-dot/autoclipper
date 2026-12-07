@@ -1,8 +1,8 @@
 {
- "generated": 1796632451.4227808,
+ "generated": 1796634819.4230156,
  "counts": {
-  "approved": 78,
-  "rejected": 22
+  "rejected": 22,
+  "approved": 79
  },
  "rejections": [
   {
@@ -14,15 +14,15 @@
    "n": 3
   },
   {
-   "reason": "visual:extreme_gore",
-   "n": 1
-  },
-  {
    "reason": "visual:gambling",
    "n": 1
   },
   {
    "reason": "visual:alcohol_intoxicants",
+   "n": 1
+  },
+  {
+   "reason": "visual:extreme_gore",
    "n": 1
   }
  ],
@@ -357,7 +357,7 @@
   },
   {
    "day": "2026-12-07",
-   "approved": 2,
+   "approved": 3,
    "rejected": 0
   }
  ],
@@ -821,9 +821,9 @@
  "internal": {
   "triage": {
    "rejected": 25,
-   "pending": 27,
+   "reedit": 4,
    "accepted": 9,
-   "reedit": 4
+   "pending": 28
   },
   "by_streamer": [
    {
@@ -1025,15 +1025,15 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 35,
-    "approved": 35,
+    "clips": 36,
+    "approved": 36,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 2.9,
+    "accept_rate": 2.8,
     "approve_rate": 100.0
    },
    {
@@ -1079,14 +1079,14 @@
    },
    {
     "sub_niche": "fake-bacon-hair-millionaire",
-    "clips": 3,
-    "approved": 3,
+    "clips": 4,
+    "approved": 4,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 1,
     "posted": 0,
-    "score": 0.1,
+    "score": 0.0,
     "accept_rate": 0.0,
     "approve_rate": 100.0
    },
@@ -1288,6 +1288,19 @@
     "approve_rate": 100.0
    },
    {
+    "hour": 9,
+    "clips": 1,
+    "approved": 1,
+    "rejected": 0,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": 0.0,
+    "accept_rate": 0.0,
+    "approve_rate": 100.0
+   },
+   {
     "hour": 10,
     "clips": 8,
     "approved": 8,
@@ -1421,15 +1434,15 @@
    },
    {
     "kind": "studio",
-    "clips": 35,
-    "approved": 35,
+    "clips": 36,
+    "approved": 36,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 2.9,
+    "accept_rate": 2.8,
     "approve_rate": 100.0
    }
   ],
@@ -1465,14 +1478,9 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
-   },
-   {
-    "reason": "visual:extreme_gore",
-    "n": 1,
-    "by_gate": 1
    },
    {
     "reason": "visual:gambling",
@@ -1480,12 +1488,17 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "visual:alcohol_intoxicants",
+    "n": 1,
+    "by_gate": 1
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
+    "reason": "visual:extreme_gore",
     "n": 1,
     "by_gate": 1
    }
