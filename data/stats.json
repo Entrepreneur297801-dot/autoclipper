@@ -1,5 +1,5 @@
 {
- "generated": 1796614296.5848107,
+ "generated": 1796617937.2796397,
  "counts": {
   "approved": 78,
   "rejected": 22
@@ -96,11 +96,11 @@
   {
    "name": "emiru",
    "enabled": true,
-   "chunks": 6,
-   "highlight_chunks": 4,
+   "chunks": 7,
+   "highlight_chunks": 5,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 8,
+   "sessions_live": 9,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -221,7 +221,7 @@
    "highlight_chunks": 3,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 15,
+   "sessions_live": 16,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 7,
+   "chunks": 8,
    "highlight_chunks": 3,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 7,
+   "sessions_live": 8,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -363,18 +363,17 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47739739884",
-  "started": 1796612689.7933507,
-  "ended": 1796613121.9380279,
+  "run_id": "47748511601",
+  "started": 1796617338.9988935,
+  "ended": 1796617695.6677063,
   "live": [
-   "CaseOh",
-   "NickEh30",
-   "xQc"
+   "Tfue",
+   "emiru",
+   "sodapoppin"
   ],
   "recorded": [
-   "CaseOh",
-   "NickEh30",
-   "xQc"
+   "Tfue",
+   "emiru"
   ],
   "clips": [],
   "errors": [],
@@ -386,25 +385,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47471095040",
-   "started": 1796439892.0752652,
-   "ended": 1796440313.1318574,
-   "kind": "session",
-   "live": [
-    "CaseOh",
-    "NickEh30",
-    "TheBurntPeanut",
-    "joebartolozzi"
-   ],
-   "recorded": [
-    "CaseOh",
-    "NickEh30",
-    "TheBurntPeanut",
-    "joebartolozzi"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47477118686",
    "started": 1796443847.900372,
@@ -818,6 +798,22 @@
     "CaseOh",
     "NickEh30",
     "xQc"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "47748511601",
+   "started": 1796617338.9988935,
+   "ended": 1796617695.6677063,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "emiru",
+    "sodapoppin"
+   ],
+   "recorded": [
+    "Tfue",
+    "emiru"
    ],
    "clips": []
   }

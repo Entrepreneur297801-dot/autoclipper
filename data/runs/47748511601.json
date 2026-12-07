@@ -1,0 +1,66 @@
+{
+ "run_id": "47748511601",
+ "kind": "session",
+ "started": 1796617338.9988935,
+ "ended": 1796617695.6677063,
+ "live": [
+  "Tfue",
+  "emiru",
+  "sodapoppin"
+ ],
+ "recorded": [
+  "Tfue",
+  "emiru"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "hasanabi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "youtube",
+   "title": "WoW Forever getting Pre-BiS, farming - Sodapoppin Live",
+   "viewers": 0,
+   "error": null
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "Hungover Beaming",
+   "viewers": 12716,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "HELLO :D ❄️ SUB SUNDAY ❄️ LUNA SNOW COSPLAY ❄️ VARIETY GAMING WEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE ❄️ @EMIRU247",
+   "viewers": 12244,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
