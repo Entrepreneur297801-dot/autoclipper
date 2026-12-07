@@ -1,5 +1,5 @@
 {
- "generated": 1796684692.1905828,
+ "generated": 1796686006.8889027,
  "counts": {
   "approved": 79,
   "rejected": 22
@@ -74,11 +74,11 @@
   {
    "name": "Cinna",
    "enabled": true,
-   "chunks": 2,
-   "highlight_chunks": 2,
+   "chunks": 3,
+   "highlight_chunks": 3,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 2,
+   "sessions_live": 3,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -363,18 +363,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47930222841",
-  "started": 1796681203.3814077,
-  "ended": 1796681638.9726098,
+  "run_id": "47942561879",
+  "started": 1796685414.407671,
+  "ended": 1796685831.9863594,
   "live": [
-   "Tfue",
-   "hasanabi",
-   "sodapoppin"
+   "Cinna"
   ],
   "recorded": [
-   "Tfue",
-   "hasanabi",
-   "sodapoppin"
+   "Cinna"
   ],
   "clips": [],
   "errors": [],
@@ -386,21 +382,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47533032628",
-   "started": 1796482472.869696,
-   "ended": 1796482895.0287576,
-   "kind": "session",
-   "live": [
-    "CohhCarnage",
-    "HutchMF"
-   ],
-   "recorded": [
-    "CohhCarnage",
-    "HutchMF"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47538614140",
    "started": 1796485968.3989015,
@@ -813,6 +794,19 @@
     "Tfue",
     "hasanabi",
     "sodapoppin"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "47942561879",
+   "started": 1796685414.407671,
+   "ended": 1796685831.9863594,
+   "kind": "session",
+   "live": [
+    "Cinna"
+   ],
+   "recorded": [
+    "Cinna"
    ],
    "clips": []
   }

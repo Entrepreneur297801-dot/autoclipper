@@ -1,0 +1,32 @@
+{
+ "run_id": "47942561879",
+ "kind": "session",
+ "started": 1796685414.407671,
+ "ended": 1796685831.9863594,
+ "live": [
+  "Cinna"
+ ],
+ "recorded": [
+  "Cinna"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Cinna": {
+   "live": true,
+   "platform": "twitch",
+   "title": "HELLO ⭐️ TODAY IS A GOOD DAY ⭐️ GAMES ⭐️ !po",
+   "viewers": 6141,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
