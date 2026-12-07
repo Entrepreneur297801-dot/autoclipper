@@ -1,5 +1,5 @@
 {
- "generated": 1796611612.3144794,
+ "generated": 1796613222.6146727,
  "counts": {
   "approved": 78,
   "rejected": 22
@@ -63,13 +63,13 @@
   {
    "name": "CaseOh",
    "enabled": true,
-   "chunks": 28,
+   "chunks": 29,
    "highlight_chunks": 12,
    "approved": 3,
    "rejected": 3,
-   "sessions_live": 6,
+   "sessions_live": 7,
    "weight": 1.0,
-   "hit_rate": 10.7
+   "hit_rate": 10.3
   },
   {
    "name": "Cinna",
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 88,
+   "chunks": 89,
    "highlight_chunks": 10,
    "approved": 0,
    "rejected": 2,
-   "sessions_live": 24,
+   "sessions_live": 25,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -283,13 +283,13 @@
   {
    "name": "xQc",
    "enabled": true,
-   "chunks": 5,
-   "highlight_chunks": 5,
+   "chunks": 6,
+   "highlight_chunks": 6,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 5,
+   "sessions_live": 6,
    "weight": 1.0,
-   "hit_rate": 20.0
+   "hit_rate": 16.7
   },
   {
    "name": "zackrawrr",
@@ -363,21 +363,20 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47728050893",
-  "started": 1796606340.2104642,
-  "ended": 1796606748.8585813,
+  "run_id": "47739739884",
+  "started": 1796612689.7933507,
+  "ended": 1796613121.9380279,
   "live": [
-   "IShowSpeed",
-   "JasonTheWeen",
-   "Lacy"
+   "CaseOh",
+   "NickEh30",
+   "xQc"
   ],
   "recorded": [
-   "JasonTheWeen",
-   "Lacy"
+   "CaseOh",
+   "NickEh30",
+   "xQc"
   ],
-  "clips": [
-   609167403
-  ],
+  "clips": [],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.06",
@@ -387,21 +386,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47461501273",
-   "started": 1796434210.184637,
-   "ended": 1796434575.8705485,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy",
-    "StableRonaldo"
-   ],
-   "recorded": [
-    "StableRonaldo"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47471095040",
    "started": 1796439892.0752652,
@@ -819,6 +803,23 @@
    "clips": [
     609167403
    ]
+  },
+  {
+   "run_id": "47739739884",
+   "started": 1796612689.7933507,
+   "ended": 1796613121.9380279,
+   "kind": "session",
+   "live": [
+    "CaseOh",
+    "NickEh30",
+    "xQc"
+   ],
+   "recorded": [
+    "CaseOh",
+    "NickEh30",
+    "xQc"
+   ],
+   "clips": []
   }
  ],
  "internal": {
