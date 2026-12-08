@@ -1,0 +1,70 @@
+{
+ "run_id": "47984604447",
+ "kind": "session",
+ "started": 1796703153.6640537,
+ "ended": 1796703579.6538265,
+ "live": [
+  "Tfue",
+  "emiru",
+  "hasanabi"
+ ],
+ "recorded": [
+  "Tfue",
+  "emiru",
+  "hasanabi"
+ ],
+ "clips": [],
+ "skipped_candidates": 1,
+ "streamers": {
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "sodapoppin": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🗽BACK IN THE US of A🗽DOHA DRAMA🗽CHUCK ANNOUNCES RETIREMENT🗽ISRL'S EISENKOT FORMS NEW GOVT🗽F16 FRIENDLY FIRE🗽",
+   "viewers": 13956,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "WIPE DAY!!! FROM RAGS TO RICHES",
+   "viewers": 14854,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "HI :3 ❄️⛄ HANGING OUT + VARIETY GAMING ❄️⛄ GTA VI 55% ❄️⛄ LOW ENERGY CHILLLING YEA YEAH YEA ❄️⛄ @EMIRU247",
+   "viewers": 13656,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

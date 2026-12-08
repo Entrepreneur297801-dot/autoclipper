@@ -1,5 +1,5 @@
 {
- "generated": 1796700672.8047583,
+ "generated": 1796703690.4022932,
  "counts": {
   "approved": 80,
   "rejected": 22
@@ -96,24 +96,24 @@
   {
    "name": "emiru",
    "enabled": true,
-   "chunks": 7,
-   "highlight_chunks": 5,
+   "chunks": 8,
+   "highlight_chunks": 6,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 9,
+   "sessions_live": 10,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 38,
-   "highlight_chunks": 26,
+   "chunks": 39,
+   "highlight_chunks": 27,
    "approved": 2,
    "rejected": 1,
-   "sessions_live": 10,
+   "sessions_live": 11,
    "weight": 1.0,
-   "hit_rate": 5.3
+   "hit_rate": 5.1
   },
   {
    "name": "HutchMF",
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 9,
+   "chunks": 10,
    "highlight_chunks": 3,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 9,
+   "sessions_live": 10,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -368,16 +368,18 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47975536410",
-  "started": 1796698989.2785096,
-  "ended": 1796699407.693953,
+  "run_id": "47984604447",
+  "started": 1796703153.6640537,
+  "ended": 1796703579.6538265,
   "live": [
-   "CaseOh",
-   "NickEh30"
+   "Tfue",
+   "emiru",
+   "hasanabi"
   ],
   "recorded": [
-   "CaseOh",
-   "NickEh30"
+   "Tfue",
+   "emiru",
+   "hasanabi"
   ],
   "clips": [],
   "errors": [],
@@ -389,21 +391,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47556643573",
-   "started": 1796497045.8602357,
-   "ended": 1796497482.8608162,
-   "kind": "session",
-   "live": [
-    "KaiCenat",
-    "ohnePixel"
-   ],
-   "recorded": [
-    "KaiCenat",
-    "ohnePixel"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47562670412",
    "started": 1796500807.0994267,
@@ -812,6 +799,23 @@
    "recorded": [
     "CaseOh",
     "NickEh30"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "47984604447",
+   "started": 1796703153.6640537,
+   "ended": 1796703579.6538265,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "emiru",
+    "hasanabi"
+   ],
+   "recorded": [
+    "Tfue",
+    "emiru",
+    "hasanabi"
    ],
    "clips": []
   }
