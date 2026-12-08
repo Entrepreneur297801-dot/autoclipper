@@ -1,7 +1,7 @@
 {
- "generated": 1796719453.3377502,
+ "generated": 1796719976.572256,
  "counts": {
-  "approved": 80,
+  "approved": 81,
   "rejected": 22
  },
  "rejections": [
@@ -362,7 +362,7 @@
   },
   {
    "day": "2026-12-08",
-   "approved": 1,
+   "approved": 2,
    "rejected": 0
   }
  ],
@@ -823,7 +823,7 @@
  "internal": {
   "triage": {
    "rejected": 25,
-   "pending": 29,
+   "pending": 30,
    "accepted": 9,
    "reedit": 4
   },
@@ -1027,15 +1027,15 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 37,
-    "approved": 37,
+    "clips": 38,
+    "approved": 38,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 2.7,
+    "accept_rate": 2.6,
     "approve_rate": 100.0
    },
    {
@@ -1094,15 +1094,15 @@
    },
    {
     "sub_niche": "fast-food-shift-wrong",
-    "clips": 4,
-    "approved": 4,
+    "clips": 5,
+    "approved": 5,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 1,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 25.0,
+    "accept_rate": 20.0,
     "approve_rate": 100.0
    },
    {
@@ -1278,8 +1278,8 @@
    },
    {
     "hour": 8,
-    "clips": 4,
-    "approved": 4,
+    "clips": 5,
+    "approved": 5,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1436,15 +1436,15 @@
    },
    {
     "kind": "studio",
-    "clips": 37,
-    "approved": 37,
+    "clips": 38,
+    "approved": 38,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 2.7,
+    "accept_rate": 2.6,
     "approve_rate": 100.0
    }
   ],
