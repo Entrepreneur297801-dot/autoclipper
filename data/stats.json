@@ -1,5 +1,5 @@
 {
- "generated": 1796735857.194023,
+ "generated": 1796740567.4372373,
  "counts": {
   "approved": 81,
   "rejected": 22
@@ -85,11 +85,11 @@
   {
    "name": "CohhCarnage",
    "enabled": true,
-   "chunks": 5,
-   "highlight_chunks": 4,
+   "chunks": 6,
+   "highlight_chunks": 5,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 5,
+   "sessions_live": 6,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -368,18 +368,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47984604447",
-  "started": 1796703153.6640537,
-  "ended": 1796703579.6538265,
+  "run_id": "48081235902",
+  "started": 1796740135.0317655,
+  "ended": 1796740433.6941378,
   "live": [
-   "Tfue",
-   "emiru",
-   "hasanabi"
+   "CohhCarnage"
   ],
   "recorded": [
-   "Tfue",
-   "emiru",
-   "hasanabi"
+   "CohhCarnage"
   ],
   "clips": [],
   "errors": [],
@@ -391,20 +387,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47562670412",
-   "started": 1796500807.0994267,
-   "ended": 1796501232.6056976,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy"
-   ],
-   "recorded": [
-    "Lacy"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47568079835",
    "started": 1796504125.9449706,
@@ -816,6 +798,19 @@
     "Tfue",
     "emiru",
     "hasanabi"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "48081235902",
+   "started": 1796740135.0317655,
+   "ended": 1796740433.6941378,
+   "kind": "session",
+   "live": [
+    "CohhCarnage"
+   ],
+   "recorded": [
+    "CohhCarnage"
    ],
    "clips": []
   }
