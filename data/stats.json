@@ -1,8 +1,8 @@
 {
- "generated": 1796696321.7257035,
+ "generated": 1796698002.2629123,
  "counts": {
-  "approved": 79,
-  "rejected": 22
+  "rejected": 22,
+  "approved": 80
  },
  "rejections": [
   {
@@ -14,15 +14,15 @@
    "n": 3
   },
   {
-   "reason": "visual:extreme_gore",
-   "n": 1
-  },
-  {
    "reason": "visual:gambling",
    "n": 1
   },
   {
    "reason": "visual:alcohol_intoxicants",
+   "n": 1
+  },
+  {
+   "reason": "visual:extreme_gore",
    "n": 1
   }
  ],
@@ -358,6 +358,11 @@
   {
    "day": "2026-12-07",
    "approved": 3,
+   "rejected": 0
+  },
+  {
+   "day": "2026-12-08",
+   "approved": 1,
    "rejected": 0
   }
  ],
@@ -810,9 +815,9 @@
  "internal": {
   "triage": {
    "rejected": 25,
-   "pending": 28,
+   "reedit": 4,
    "accepted": 9,
-   "reedit": 4
+   "pending": 29
   },
   "by_streamer": [
    {
@@ -1014,15 +1019,15 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 36,
-    "approved": 36,
+    "clips": 37,
+    "approved": 37,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 2.8,
+    "accept_rate": 2.7,
     "approve_rate": 100.0
    },
    {
@@ -1133,8 +1138,8 @@
    },
    {
     "sub_niche": "pacifist-in-chaos-server",
-    "clips": 3,
-    "approved": 3,
+    "clips": 4,
+    "approved": 4,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1213,8 +1218,8 @@
    },
    {
     "hour": 2,
-    "clips": 3,
-    "approved": 3,
+    "clips": 4,
+    "approved": 4,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1423,15 +1428,15 @@
    },
    {
     "kind": "studio",
-    "clips": 36,
-    "approved": 36,
+    "clips": 37,
+    "approved": 37,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 2.8,
+    "accept_rate": 2.7,
     "approve_rate": 100.0
    }
   ],
@@ -1467,14 +1472,9 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
-   },
-   {
-    "reason": "visual:extreme_gore",
-    "n": 1,
-    "by_gate": 1
    },
    {
     "reason": "visual:gambling",
@@ -1482,12 +1482,17 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "visual:alcohol_intoxicants",
+    "n": 1,
+    "by_gate": 1
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
+    "reason": "visual:extreme_gore",
     "n": 1,
     "by_gate": 1
    }
