@@ -1,0 +1,70 @@
+{
+ "run_id": "48171580182",
+ "kind": "session",
+ "started": 1796767381.545,
+ "ended": 1796767748.699924,
+ "live": [
+  "Tfue",
+  "hasanabi",
+  "zackrawrr"
+ ],
+ "recorded": [
+  "Tfue",
+  "hasanabi",
+  "zackrawrr"
+ ],
+ "clips": [],
+ "skipped_candidates": 1,
+ "streamers": {
+  "sodapoppin": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "emiru": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "zackrawrr": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[DROPS ON] UNBANNED FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247",
+   "viewers": 43735,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🗽AOC FOR SENATE🗽2028 DRAMA🗽ZOHRAN TAX THE RICH RALLY🗽SPEED IN CHINA🗽JACKY LIANGS MURDER🗽NBCUNI ISRL AD SAGA🗽",
+   "viewers": 32066,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "LAMBO TODAY OR I WIPE",
+   "viewers": 12590,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
