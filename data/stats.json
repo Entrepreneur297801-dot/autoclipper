@@ -1,5 +1,5 @@
 {
- "generated": 1796698041.1574876,
+ "generated": 1796699522.228822,
  "counts": {
   "approved": 80,
   "rejected": 22
@@ -63,13 +63,13 @@
   {
    "name": "CaseOh",
    "enabled": true,
-   "chunks": 29,
+   "chunks": 30,
    "highlight_chunks": 12,
    "approved": 3,
    "rejected": 3,
-   "sessions_live": 7,
+   "sessions_live": 8,
    "weight": 1.0,
-   "hit_rate": 10.3
+   "hit_rate": 10.0
   },
   {
    "name": "Cinna",
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 91,
-   "highlight_chunks": 10,
+   "chunks": 92,
+   "highlight_chunks": 11,
    "approved": 0,
    "rejected": 2,
-   "sessions_live": 27,
+   "sessions_live": 28,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -368,14 +368,17 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "47961589915",
-  "started": 1796692866.6076121,
-  "ended": 1796692972.29717,
+  "run_id": "47975536410",
+  "started": 1796698989.2785096,
+  "ended": 1796699407.693953,
   "live": [
-   "IShowSpeed",
-   "Lacy"
+   "CaseOh",
+   "NickEh30"
   ],
-  "recorded": [],
+  "recorded": [
+   "CaseOh",
+   "NickEh30"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -386,20 +389,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47544741203",
-   "started": 1796489764.064535,
-   "ended": 1796490185.9126856,
-   "kind": "session",
-   "live": [
-    "Tfue",
-    "sodapoppin"
-   ],
-   "recorded": [
-    "Tfue"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47556643573",
    "started": 1796497045.8602357,
@@ -809,6 +798,21 @@
     "Lacy"
    ],
    "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "47975536410",
+   "started": 1796698989.2785096,
+   "ended": 1796699407.693953,
+   "kind": "session",
+   "live": [
+    "CaseOh",
+    "NickEh30"
+   ],
+   "recorded": [
+    "CaseOh",
+    "NickEh30"
+   ],
    "clips": []
   }
  ],

@@ -1,0 +1,65 @@
+{
+ "run_id": "47975536410",
+ "kind": "session",
+ "started": 1796698989.2785096,
+ "ended": 1796699407.693953,
+ "live": [
+  "CaseOh",
+  "NickEh30"
+ ],
+ "recorded": [
+  "CaseOh",
+  "NickEh30"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "TheBurntPeanut": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "xQc": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CaseOh": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🟨LOSING MY MIND🟨",
+   "viewers": 0,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "joebartolozzi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "NickEh30": {
+   "live": true,
+   "platform": "twitch",
+   "title": "NEW FORTNITE SEASON | use code NickEh30 #EpicPartner",
+   "viewers": 3647,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
