@@ -1,0 +1,255 @@
+{
+ "id": 611195980,
+ "parent_id": null,
+ "streamer": null,
+ "platform": "studio",
+ "session_id": null,
+ "start_ts": null,
+ "end_ts": null,
+ "peak_ts": null,
+ "score": 0.0,
+ "audio_z": null,
+ "chat_z": null,
+ "peak_type": "story",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "flags": {}
+ },
+ "transcript": "Just a normal, peaceful day in Roblox. Look at this noob in a grey hoodie. Zero items, zero skill. Hi! I'm new. How do I jump? Bro, be nice. Everyone starts somewhere. Watch me take his spawn spot. Too easy! Oh no... my spawn spot... anyway, gravity is now off. The noob in the grey hoodie... was the ADMIN the whole time. Good. Now you're the one with zero items.",
+ "mutes": null,
+ "traits": {
+  "final_duration": 35.3,
+  "hour_utc": 9,
+  "shots": 8,
+  "language": "en"
+ },
+ "render_spec": {
+  "layout": "vertical",
+  "captions": true
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1796809198.9161558,
+ "updated": 1796809310.502763,
+ "posted": 0,
+ "source_url": null,
+ "source_start": null,
+ "source_end": null,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/611195980.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/611195980.jpg",
+ "run_id": null,
+ "kind": "studio",
+ "channel": "roblox-stories",
+ "sub_niche": "undercover-admin-trolling",
+ "platform_label": "AI Studio",
+ "source_channel": null,
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/611195980_1.m4a",
+   "plan": [
+    {
+     "t": 3.3,
+     "sound": "whoosh"
+    },
+    {
+     "t": 21.33,
+     "sound": "whoosh"
+    },
+    {
+     "t": 26.93,
+     "sound": "whoosh"
+    },
+    {
+     "t": 30.93,
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/611195980_2.m4a",
+   "plan": [
+    {
+     "t": 3.3,
+     "sound": "whoosh"
+    },
+    {
+     "t": 13.2,
+     "sound": "bonk"
+    },
+    {
+     "t": 20.73,
+     "sound": "oof"
+    },
+    {
+     "t": 26.93,
+     "sound": "whoosh"
+    },
+    {
+     "t": 30.93,
+     "sound": "whoosh"
+    },
+    {
+     "t": 33.4,
+     "sound": "oof"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/611195980_3.m4a",
+   "plan": [
+    {
+     "t": 20.73,
+     "sound": "applause"
+    },
+    {
+     "t": 26.68,
+     "sound": "gasp"
+    },
+    {
+     "t": 30.68,
+     "sound": "gasp"
+    },
+    {
+     "t": 33.4,
+     "sound": "applause"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/611195980_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 27.03,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/611195980_5.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 3.3,
+     "sound": "whoosh"
+    },
+    {
+     "t": 8.63,
+     "sound": "bonk"
+    },
+    {
+     "t": 17.27,
+     "sound": "bonk"
+    },
+    {
+     "t": 20.73,
+     "sound": "applause"
+    },
+    {
+     "t": 26.93,
+     "sound": "whoosh"
+    },
+    {
+     "t": 30.93,
+     "sound": "whoosh"
+    },
+    {
+     "t": 33.4,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "studio",
+  "techniques": [
+   "bounce",
+   "pan",
+   "still",
+   "zoom_in"
+  ],
+  "shots": 8,
+  "gap": 0.22,
+  "intensity": 1.0,
+  "captions": true
+ },
+ "ml_score": 0.0385,
+ "queue": null,
+ "mute_terms": null,
+ "halal_review": null,
+ "studio": {
+  "title": "Admin Pretends To Be A Noob 😂",
+  "logline": "A secret game admin disguises as a clueless new player and uses silly admin powers to teach rude players a harmless lesson.",
+  "hook": "Just a normal, peaceful day in Roblox.",
+  "subniche_name": "Undercover Admin Trolling",
+  "variables": {
+   "hook_style": "fake_out_calm",
+   "archetype": "undercover_admin",
+   "escalation_speed": "medium",
+   "twist_timing": "last_3_seconds",
+   "voice_energy": "hyper",
+   "ending": "role_reversal"
+  },
+  "provider": "builtin",
+  "image_source": [
+   "offline"
+  ],
+  "voice_engine": [
+   "edge-tts"
+  ],
+  "characters": [
+   "Admin",
+   "Narrator",
+   "Noob",
+   "ProGamer"
+  ],
+  "shots": 8,
+  "dropped_shots": [],
+  "assets_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/shots.json",
+  "script_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/script.json",
+  "asset_prefix": "studio_assets/611195980",
+  "asset_urls": {
+   "img00.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/img00.jpg",
+   "voice00.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/voice00.mp3",
+   "img01.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/img01.jpg",
+   "voice01.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/voice01.mp3",
+   "img02.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/img02.jpg",
+   "voice02.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/voice02.mp3",
+   "img03.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/img03.jpg",
+   "voice03.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/voice03.mp3",
+   "img04.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/img04.jpg",
+   "voice04.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/voice04.mp3",
+   "img05.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/img05.jpg",
+   "voice05.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/voice05.mp3",
+   "img06.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/img06.jpg",
+   "voice06.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/voice06.mp3",
+   "img07.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/img07.jpg",
+   "voice07.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/voice07.mp3",
+   "script.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/script.json",
+   "shots.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/611195980/shots.json"
+  }
+ }
+}
