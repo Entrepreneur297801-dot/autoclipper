@@ -1,5 +1,5 @@
 {
- "generated": 1796773890.0918393,
+ "generated": 1796775515.876194,
  "counts": {
   "approved": 83,
   "rejected": 22
@@ -41,13 +41,13 @@
   {
    "name": "Alanzoka",
    "enabled": true,
-   "chunks": 3,
-   "highlight_chunks": 3,
+   "chunks": 4,
+   "highlight_chunks": 4,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 3,
+   "sessions_live": 4,
    "weight": 1.0,
-   "hit_rate": 33.3
+   "hit_rate": 25.0
   },
   {
    "name": "AuronPlay",
@@ -368,18 +368,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "48171580182",
-  "started": 1796767381.545,
-  "ended": 1796767748.699924,
+  "run_id": "48193255992",
+  "started": 1796774977.8453546,
+  "ended": 1796775403.1913247,
   "live": [
-   "Tfue",
-   "hasanabi",
-   "zackrawrr"
+   "Alanzoka"
   ],
   "recorded": [
-   "Tfue",
-   "hasanabi",
-   "zackrawrr"
+   "Alanzoka"
   ],
   "clips": [],
   "errors": [],
@@ -391,24 +387,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47591959333",
-   "started": 1796519693.942823,
-   "ended": 1796520114.667771,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "JasonTheWeen",
-    "Lacy",
-    "StableRonaldo"
-   ],
-   "recorded": [
-    "JasonTheWeen",
-    "Lacy",
-    "StableRonaldo"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47600695957",
    "started": 1796525827.8408175,
@@ -814,6 +792,19 @@
     "Tfue",
     "hasanabi",
     "zackrawrr"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "48193255992",
+   "started": 1796774977.8453546,
+   "ended": 1796775403.1913247,
+   "kind": "session",
+   "live": [
+    "Alanzoka"
+   ],
+   "recorded": [
+    "Alanzoka"
    ],
    "clips": []
   }
