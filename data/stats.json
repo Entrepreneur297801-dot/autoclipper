@@ -1,5 +1,5 @@
 {
- "generated": 1796852232.1251667,
+ "generated": 1796855299.3900893,
  "counts": {
   "approved": 87,
   "rejected": 22
@@ -96,24 +96,24 @@
   {
    "name": "emiru",
    "enabled": true,
-   "chunks": 8,
-   "highlight_chunks": 6,
+   "chunks": 10,
+   "highlight_chunks": 7,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 10,
+   "sessions_live": 11,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 40,
+   "chunks": 41,
    "highlight_chunks": 28,
    "approved": 2,
    "rejected": 1,
-   "sessions_live": 12,
+   "sessions_live": 13,
    "weight": 1.0,
-   "hit_rate": 5.0
+   "hit_rate": 4.9
   },
   {
    "name": "HutchMF",
@@ -217,11 +217,11 @@
   {
    "name": "sodapoppin",
    "enabled": true,
-   "chunks": 5,
-   "highlight_chunks": 4,
+   "chunks": 6,
+   "highlight_chunks": 5,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 18,
+   "sessions_live": 19,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 12,
+   "chunks": 13,
    "highlight_chunks": 3,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 12,
+   "sessions_live": 13,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -294,13 +294,13 @@
   {
    "name": "zackrawrr",
    "enabled": true,
-   "chunks": 34,
+   "chunks": 35,
    "highlight_chunks": 22,
    "approved": 4,
    "rejected": 1,
-   "sessions_live": 9,
+   "sessions_live": 10,
    "weight": 1.0,
-   "hit_rate": 11.8
+   "hit_rate": 11.4
   },
   {
    "name": "Zerkaa",
@@ -373,16 +373,22 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "48398872678",
-  "started": 1796848442.2986557,
-  "ended": 1796848862.5135553,
+  "run_id": "48418698226",
+  "started": 1796854762.2382483,
+  "ended": 1796855186.0025709,
   "live": [
-   "Agent00",
-   "HutchMF"
+   "Tfue",
+   "emiru",
+   "hasanabi",
+   "sodapoppin",
+   "zackrawrr"
   ],
   "recorded": [
-   "Agent00",
-   "HutchMF"
+   "Tfue",
+   "emiru",
+   "hasanabi",
+   "sodapoppin",
+   "zackrawrr"
   ],
   "clips": [],
   "errors": [],
@@ -394,19 +400,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47669517434",
-   "started": 1796572405.7114615,
-   "ended": 1796572820.4585357,
-   "kind": "session",
-   "live": [
-    "NickEh30"
-   ],
-   "recorded": [
-    "NickEh30"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47675791102",
    "started": 1796576110.5777943,
@@ -810,6 +803,27 @@
    "recorded": [
     "Agent00",
     "HutchMF"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "48418698226",
+   "started": 1796854762.2382483,
+   "ended": 1796855186.0025709,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "emiru",
+    "hasanabi",
+    "sodapoppin",
+    "zackrawrr"
+   ],
+   "recorded": [
+    "Tfue",
+    "emiru",
+    "hasanabi",
+    "sodapoppin",
+    "zackrawrr"
    ],
    "clips": []
   }

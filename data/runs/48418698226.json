@@ -1,0 +1,80 @@
+{
+ "run_id": "48418698226",
+ "kind": "session",
+ "started": 1796854762.2382483,
+ "ended": 1796855186.0025709,
+ "live": [
+  "Tfue",
+  "emiru",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "recorded": [
+  "Tfue",
+  "emiru",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "clips": [],
+ "skipped_candidates": 3,
+ "streamers": {
+  "zackrawrr": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[DROPS ON] UNBANNED FOREVER WOW RAID DAY BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247",
+   "viewers": 41984,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🗽AOC FOR SENATE🗽2028 PROG LANE🗽ZOHRAN TAXING THE RICH🗽KSA TOWER STRUCK🗽NYC TOMORROW FOR DSA🗽",
+   "viewers": 30140,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "twitch",
+   "title": "CLEARING ALL NEW RAIDS <GAY> RWF ATTEMPT (real) | !merch !podcast !gamersupps !starforge !youtube",
+   "viewers": 20886,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "NEW DAY NEW SERVER",
+   "viewers": 13781,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "HOWDY :D 🎄✨ CHRISTMAS JUBILEE COSPLAY!! :D 🎄✨ HANGING OUT -> Marvel Rivals Dracula Early Access #MarvelRivalsDracula 🎄✨ @EMIRU247",
+   "viewers": 12895,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
