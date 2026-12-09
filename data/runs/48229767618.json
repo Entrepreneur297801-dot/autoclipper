@@ -1,0 +1,60 @@
+{
+ "run_id": "48229767618",
+ "kind": "session",
+ "started": 1796791084.2711654,
+ "ended": 1796791189.821956,
+ "live": [
+  "Tfue"
+ ],
+ "recorded": [
+  "Tfue"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "hasanabi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "sodapoppin": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "emiru": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "LAMBO TODAY OR I WIPE",
+   "viewers": 8709,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
