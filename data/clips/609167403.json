@@ -104,10 +104,10 @@
  "sub_niche": null,
  "platform_label": "Twitch",
  "source_channel": "jasontheween",
- "triage": "pending",
- "triage_ts": null,
+ "triage": "accepted",
+ "triage_ts": 1796852048.485,
  "triage_reason": null,
- "triage_source": null,
+ "triage_source": "you",
  "tags": null,
  "sound_variant": 1,
  "sfx_variants": [
@@ -246,8 +246,25 @@
   "freezes": 0,
   "focus": null
  },
- "ml_score": 0.194,
- "queue": null,
+ "ml_score": 0.2818,
+ "queue": {
+  "queued_at": 1796852048.485,
+  "targets": {
+   "youtube": {
+    "status": "pending",
+    "tries": 0
+   },
+   "tiktok": {
+    "status": "pending",
+    "tries": 0
+   },
+   "instagram": {
+    "status": "pending",
+    "tries": 0
+   }
+  },
+  "auto": false
+ },
  "mute_terms": [
   {
    "s": 22.25,

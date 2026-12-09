@@ -1,5 +1,19 @@
 [
  {
+  "ts": 1796852198.3876207,
+  "events": 4,
+  "dashboard_events": 4,
+  "files": 0,
+  "recut_jobs": 0,
+  "studio_jobs": 0,
+  "autopilot_queued": [],
+  "rescored": 14,
+  "notes": [
+   "mode -> Manual"
+  ],
+  "run_id": "48410875804"
+ },
+ {
   "ts": 1796216247.7123604,
   "events": 2,
   "dashboard_events": 2,

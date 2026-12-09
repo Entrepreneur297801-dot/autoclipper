@@ -1,22 +1,27 @@
 {
- "updated": 1796216247.1879072,
- "n_updates": 125,
- "bias": -0.121822,
+ "updated": 1796852167.710736,
+ "n_updates": 127,
+ "bias": -0.109656,
  "likes": [
+  {
+   "feature": "streamer:JasonTheWeen",
+   "weight": 0.093,
+   "n": 19
+  },
   {
    "feature": "src:twitch",
    "weight": 0.066,
    "n": 33
   },
   {
+   "feature": "hour:00-03",
+   "weight": 0.055,
+   "n": 18
+  },
+  {
    "feature": "len:>50s",
    "weight": 0.05,
    "n": 60
-  },
-  {
-   "feature": "streamer:JasonTheWeen",
-   "weight": 0.046,
-   "n": 18
   },
   {
    "feature": "muted:none",
@@ -57,11 +62,6 @@
    "feature": "streamer:hasanabi",
    "weight": 0.025,
    "n": 3
-  },
-  {
-   "feature": "streamer:CaseOh",
-   "weight": 0.023,
-   "n": 30
   }
  ],
  "dislikes": [
@@ -77,8 +77,8 @@
   },
   {
    "feature": "captions:on",
-   "weight": -0.271,
-   "n": 123
+   "weight": -0.253,
+   "n": 125
   },
   {
    "feature": "kind:studio",
@@ -128,15 +128,15 @@
  ],
  "sound": {
   "kind:stream": {
-   "1": 16.5762,
-   "4": 0.4814
+   "1": 17.0665,
+   "4": 0.453
   },
   "streamer:CaseOh": {
    "1": 7.0486,
    "4": 0.9409
   },
   "streamer:JasonTheWeen": {
-   "1": 6.1156
+   "1": 7.2241
   },
   "streamer:hasanabi": {
    "1": 1.9405
@@ -189,20 +189,6 @@
   "#Badstyle": 8
  },
  "recent": [
-  {
-   "ts": 1796065168,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.232,
-   "note": "reject #603436215"
-  },
-  {
-   "ts": 1796065168,
-   "y": 1.0,
-   "w": 1.0,
-   "p": 0.203,
-   "note": "accept #603436217"
-  },
   {
    "ts": 1796084282,
    "y": 0.35,
@@ -363,6 +349,20 @@
    "w": 1.0,
    "p": 0.26,
    "note": "reject #603942523"
+  },
+  {
+   "ts": 1796852168,
+   "y": 0.0,
+   "w": 1.0,
+   "p": 0.208,
+   "note": "reject #606455900"
+  },
+  {
+   "ts": 1796852168,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.184,
+   "note": "accept #609167403"
   }
  ]
 }
