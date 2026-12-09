@@ -1,5 +1,5 @@
 {
- "generated": 1796804932.9187121,
+ "generated": 1796807495.9783473,
  "counts": {
   "approved": 84,
   "rejected": 22
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 92,
+   "chunks": 93,
    "highlight_chunks": 11,
    "approved": 0,
    "rejected": 2,
-   "sessions_live": 28,
+   "sessions_live": 29,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -373,14 +373,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "48229767618",
-  "started": 1796791084.2711654,
-  "ended": 1796791189.821956,
+  "run_id": "48267716232",
+  "started": 1796807390.095629,
+  "ended": 1796807495.6437337,
   "live": [
-   "Tfue"
+   "NickEh30"
   ],
   "recorded": [
-   "Tfue"
+   "NickEh30"
   ],
   "clips": [],
   "errors": [],
@@ -392,18 +392,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47622036192",
-   "started": 1796541446.5233798,
-   "ended": 1796541552.042508,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "47630495874",
    "started": 1796547493.7401807,
@@ -808,6 +796,19 @@
    ],
    "recorded": [
     "Tfue"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "48267716232",
+   "started": 1796807390.095629,
+   "ended": 1796807495.6437337,
+   "kind": "session",
+   "live": [
+    "NickEh30"
+   ],
+   "recorded": [
+    "NickEh30"
    ],
    "clips": []
   }
