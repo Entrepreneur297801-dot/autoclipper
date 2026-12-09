@@ -1,5 +1,5 @@
 {
- "generated": 1796852198.8811393,
+ "generated": 1796852232.1306083,
  "mode": "manual",
  "poster_enabled": false,
  "items": [
@@ -20,9 +20,9 @@
    "queued_at": 1796063137.034,
    "sound_variant": 1,
    "next": {
-    "youtube": 1796855400.0,
-    "tiktok": 1796855400.0,
-    "instagram": 1796855400.0
+    "youtube": 1796859000.0,
+    "tiktok": 1796859000.0,
+    "instagram": 1796859000.0
    },
    "targets": {
     "youtube": {
@@ -500,26 +500,22 @@
    }
   },
   {
-   "clip_id": 603435791,
-   "kind": "studio",
-   "channel": "roblox-stories",
-   "streamer": null,
-   "platform_label": "AI Studio",
-   "sub_niche": "fast-food-shift-wrong",
-   "title": "First Day At Roblox Burger Job 😂",
-   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603435791.jpg",
-   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603435791.mp4",
-   "ml_score": 0.0725,
+   "clip_id": 609167403,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "JasonTheWeen",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/609167403.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/609167403.mp4",
+   "ml_score": 0.2818,
    "rank": 12,
    "pin": null,
    "auto": false,
-   "queued_at": 1796034501.183,
+   "queued_at": 1796852048.485,
    "sound_variant": 1,
-   "next": {
-    "youtube": 1796855400.0,
-    "tiktok": 1796855400.0,
-    "instagram": 1796855400.0
-   },
+   "next": null,
    "targets": {
     "youtube": {
      "status": "pending",
@@ -545,22 +541,26 @@
    }
   },
   {
-   "clip_id": 609167403,
-   "kind": "stream",
-   "channel": "main",
-   "streamer": "JasonTheWeen",
-   "platform_label": "Twitch",
-   "sub_niche": null,
-   "title": null,
-   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/609167403.jpg",
-   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/609167403.mp4",
-   "ml_score": 0.2818,
-   "rank": null,
+   "clip_id": 603435791,
+   "kind": "studio",
+   "channel": "roblox-stories",
+   "streamer": null,
+   "platform_label": "AI Studio",
+   "sub_niche": "fast-food-shift-wrong",
+   "title": "First Day At Roblox Burger Job 😂",
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603435791.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603435791.mp4",
+   "ml_score": 0.0725,
+   "rank": 13,
    "pin": null,
    "auto": false,
-   "queued_at": 1796852048.485,
+   "queued_at": 1796034501.183,
    "sound_variant": 1,
-   "next": null,
+   "next": {
+    "youtube": 1796859000.0,
+    "tiktok": 1796859000.0,
+    "instagram": 1796859000.0
+   },
    "targets": {
     "youtube": {
      "status": "pending",
