@@ -1,0 +1,62 @@
+{
+ "run_id": "48490980633",
+ "kind": "session",
+ "started": 1796885682.0500536,
+ "ended": 1796886060.3923545,
+ "live": [
+  "KaiCenat"
+ ],
+ "recorded": [
+  "KaiCenat"
+ ],
+ "clips": [
+  611960821
+ ],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Alanzoka": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "AuronPlay": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "ohnePixel": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Squeezie": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "KaiCenat": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🍿WATCHING EVERY MARVEL MOVIE ON STREAM: Captain America: The First Avenger (2011)🍿",
+   "viewers": 68910,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
