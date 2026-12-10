@@ -1,5 +1,5 @@
 {
- "generated": 1796916749.7668417,
+ "generated": 1796918017.7754712,
  "counts": {
   "approved": 90,
   "rejected": 24
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 96,
+   "chunks": 97,
    "highlight_chunks": 11,
    "approved": 0,
    "rejected": 2,
-   "sessions_live": 31,
+   "sessions_live": 32,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -378,9 +378,9 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "48512950874",
-  "started": 1796894312.6532173,
-  "ended": 1796894418.0561328,
+  "run_id": "48585114552",
+  "started": 1796917911.8470485,
+  "ended": 1796918017.4371989,
   "live": [
    "NickEh30"
   ],
@@ -397,25 +397,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47712703721",
-   "started": 1796597600.1937308,
-   "ended": 1796598032.7628522,
-   "kind": "session",
-   "live": [
-    "Tfue",
-    "emiru",
-    "sodapoppin",
-    "zackrawrr"
-   ],
-   "recorded": [
-    "Tfue",
-    "emiru",
-    "sodapoppin",
-    "zackrawrr"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47728050893",
    "started": 1796606340.2104642,
@@ -825,6 +806,19 @@
    "run_id": "48512950874",
    "started": 1796894312.6532173,
    "ended": 1796894418.0561328,
+   "kind": "session",
+   "live": [
+    "NickEh30"
+   ],
+   "recorded": [
+    "NickEh30"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "48585114552",
+   "started": 1796917911.8470485,
+   "ended": 1796918017.4371989,
    "kind": "session",
    "live": [
     "NickEh30"
