@@ -1,5 +1,5 @@
 {
- "generated": 1796892210.3980517,
+ "generated": 1796894418.4711547,
  "counts": {
   "approved": 88,
   "rejected": 24
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 95,
+   "chunks": 96,
    "highlight_chunks": 11,
    "approved": 0,
    "rejected": 2,
-   "sessions_live": 30,
+   "sessions_live": 31,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -378,18 +378,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "48490980633",
-  "started": 1796885682.0500536,
-  "ended": 1796886060.3923545,
+  "run_id": "48512950874",
+  "started": 1796894312.6532173,
+  "ended": 1796894418.0561328,
   "live": [
-   "KaiCenat"
+   "NickEh30"
   ],
   "recorded": [
-   "KaiCenat"
+   "NickEh30"
   ],
-  "clips": [
-   611960821
-  ],
+  "clips": [],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.06",
@@ -399,19 +397,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47706676185",
-   "started": 1796594091.2215073,
-   "ended": 1796594196.6675348,
-   "kind": "session",
-   "live": [
-    "NickEh30"
-   ],
-   "recorded": [
-    "NickEh30"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47712703721",
    "started": 1796597600.1937308,
@@ -835,6 +820,19 @@
    "clips": [
     611960821
    ]
+  },
+  {
+   "run_id": "48512950874",
+   "started": 1796894312.6532173,
+   "ended": 1796894418.0561328,
+   "kind": "session",
+   "live": [
+    "NickEh30"
+   ],
+   "recorded": [
+    "NickEh30"
+   ],
+   "clips": []
   }
  ],
  "internal": {
