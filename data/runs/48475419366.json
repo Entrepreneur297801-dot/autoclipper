@@ -1,0 +1,67 @@
+{
+ "run_id": "48475419366",
+ "kind": "session",
+ "started": 1796878530.3764234,
+ "ended": 1796878938.0065365,
+ "live": [
+  "emiru",
+  "sodapoppin"
+ ],
+ "recorded": [
+  "emiru",
+  "sodapoppin"
+ ],
+ "clips": [
+  611889304
+ ],
+ "skipped_candidates": 0,
+ "streamers": {
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "hasanabi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Tfue": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "twitch",
+   "title": "CLEARING ALL NEW RAIDS <GAY> RWF ATTEMPT (real) | !merch !podcast !gamersupps !starforge !youtube",
+   "viewers": 18799,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "HOWDY :D 🎄✨ CHRISTMAS JUBILEE COSPLAY!! :D 🎄✨ KIRBY FISHING -> DRUNKEN GODDESS REFLUX?? -> GTA VI 61% PLAYTHROUGH HA 🎄✨ @EMIRU247",
+   "viewers": 12663,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
