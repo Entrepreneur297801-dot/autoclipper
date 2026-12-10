@@ -1,0 +1,56 @@
+{
+ "run_id": "48628913953",
+ "kind": "session",
+ "started": 1796931124.7329845,
+ "ended": 1796931230.1640053,
+ "live": [
+  "IShowSpeed",
+  "Lacy"
+ ],
+ "recorded": [],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "JasonTheWeen": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "StableRonaldo": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "IShowSpeed": {
+   "live": true,
+   "platform": "youtube",
+   "title": "irl stream in China 🇨🇳 (English Subtitles)",
+   "viewers": 0,
+   "error": null
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "youtube",
+   "title": ".",
+   "viewers": 0,
+   "error": null
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

@@ -1,5 +1,5 @@
 {
- "generated": 1796930584.5207555,
+ "generated": 1796931230.5317206,
  "counts": {
   "approved": 90,
   "rejected": 24
@@ -18,11 +18,11 @@
    "n": 2
   },
   {
-   "reason": "visual:alcohol_intoxicants",
+   "reason": "visual:gambling",
    "n": 1
   },
   {
-   "reason": "visual:gambling",
+   "reason": "visual:alcohol_intoxicants",
    "n": 1
   }
  ],
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 16,
+   "sessions_live": 17,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -177,7 +177,7 @@
    "highlight_chunks": 33,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 28,
+   "sessions_live": 29,
    "weight": 1.0,
    "hit_rate": 8.6
   },
@@ -378,15 +378,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "48585114552",
-  "started": 1796917911.8470485,
-  "ended": 1796918017.4371989,
+  "run_id": "48628913953",
+  "started": 1796931124.7329845,
+  "ended": 1796931230.1640053,
   "live": [
-   "NickEh30"
+   "IShowSpeed",
+   "Lacy"
   ],
-  "recorded": [
-   "NickEh30"
-  ],
+  "recorded": [],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -397,24 +396,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47728050893",
-   "started": 1796606340.2104642,
-   "ended": 1796606748.8585813,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "JasonTheWeen",
-    "Lacy"
-   ],
-   "recorded": [
-    "JasonTheWeen",
-    "Lacy"
-   ],
-   "clips": [
-    609167403
-   ]
-  },
   {
    "run_id": "47739739884",
    "started": 1796612689.7933507,
@@ -827,14 +808,26 @@
     "NickEh30"
    ],
    "clips": []
+  },
+  {
+   "run_id": "48628913953",
+   "started": 1796931124.7329845,
+   "ended": 1796931230.1640053,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy"
+   ],
+   "recorded": [],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 26,
    "pending": 37,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1515,17 +1508,12 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
     "n": 1,
     "by_you": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
-    "n": 1,
-    "by_gate": 1
-   },
-   {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1535,9 +1523,14 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
+   },
+   {
+    "reason": "visual:alcohol_intoxicants",
+    "n": 1,
+    "by_gate": 1
    }
   ]
  },
