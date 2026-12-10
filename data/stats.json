@@ -1,5 +1,5 @@
 {
- "generated": 1796861003.4965806,
+ "generated": 1796862228.047626,
  "counts": {
   "approved": 87,
   "rejected": 22
@@ -41,13 +41,13 @@
   {
    "name": "Alanzoka",
    "enabled": true,
-   "chunks": 4,
-   "highlight_chunks": 4,
+   "chunks": 5,
+   "highlight_chunks": 5,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 4,
+   "sessions_live": 5,
    "weight": 1.0,
-   "hit_rate": 25.0
+   "hit_rate": 20.0
   },
   {
    "name": "AuronPlay",
@@ -162,11 +162,11 @@
   {
    "name": "KaiCenat",
    "enabled": true,
-   "chunks": 2,
-   "highlight_chunks": 0,
+   "chunks": 3,
+   "highlight_chunks": 1,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 2,
+   "sessions_live": 3,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -228,11 +228,11 @@
   {
    "name": "Squeezie",
    "enabled": true,
-   "chunks": 0,
+   "chunks": 1,
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 0,
+   "sessions_live": 1,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -373,22 +373,18 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "48418698226",
-  "started": 1796854762.2382483,
-  "ended": 1796855186.0025709,
+  "run_id": "48437724838",
+  "started": 1796861673.589785,
+  "ended": 1796862092.7535837,
   "live": [
-   "Tfue",
-   "emiru",
-   "hasanabi",
-   "sodapoppin",
-   "zackrawrr"
+   "Alanzoka",
+   "KaiCenat",
+   "Squeezie"
   ],
   "recorded": [
-   "Tfue",
-   "emiru",
-   "hasanabi",
-   "sodapoppin",
-   "zackrawrr"
+   "Alanzoka",
+   "KaiCenat",
+   "Squeezie"
   ],
   "clips": [],
   "errors": [],
@@ -400,20 +396,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47675791102",
-   "started": 1796576110.5777943,
-   "ended": 1796576216.0811708,
-   "kind": "session",
-   "live": [
-    "Tfue",
-    "sodapoppin"
-   ],
-   "recorded": [
-    "Tfue"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47688243602",
    "started": 1796583422.5379624,
@@ -824,6 +806,23 @@
     "hasanabi",
     "sodapoppin",
     "zackrawrr"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "48437724838",
+   "started": 1796861673.589785,
+   "ended": 1796862092.7535837,
+   "kind": "session",
+   "live": [
+    "Alanzoka",
+    "KaiCenat",
+    "Squeezie"
+   ],
+   "recorded": [
+    "Alanzoka",
+    "KaiCenat",
+    "Squeezie"
    ],
    "clips": []
   }

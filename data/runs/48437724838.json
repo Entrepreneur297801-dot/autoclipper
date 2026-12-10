@@ -1,0 +1,70 @@
+{
+ "run_id": "48437724838",
+ "kind": "session",
+ "started": 1796861673.589785,
+ "ended": 1796862092.7535837,
+ "live": [
+  "Alanzoka",
+  "KaiCenat",
+  "Squeezie"
+ ],
+ "recorded": [
+  "Alanzoka",
+  "KaiCenat",
+  "Squeezie"
+ ],
+ "clips": [],
+ "skipped_candidates": 1,
+ "streamers": {
+  "AuronPlay": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "ohnePixel": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Alanzoka": {
+   "live": true,
+   "platform": "twitch",
+   "title": "terminamos thief com a ajuda do sherex | !tga",
+   "viewers": 7790,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Squeezie": {
+   "live": true,
+   "platform": "twitch",
+   "title": "AFTER LIVE SUR WOW",
+   "viewers": 10544,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "KaiCenat": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🍿WATCHING EVERY MARVEL MOVIE ON STREAM: XMEN (2000)🍿",
+   "viewers": 89499,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
