@@ -1,7 +1,7 @@
 {
- "generated": 1796912929.0088906,
+ "generated": 1796916680.6749334,
  "counts": {
-  "approved": 89,
+  "approved": 90,
   "rejected": 24
  },
  "rejections": [
@@ -18,11 +18,11 @@
    "n": 2
   },
   {
-   "reason": "visual:gambling",
+   "reason": "visual:alcohol_intoxicants",
    "n": 1
   },
   {
-   "reason": "visual:alcohol_intoxicants",
+   "reason": "visual:gambling",
    "n": 1
   }
  ],
@@ -372,7 +372,7 @@
   },
   {
    "day": "2026-12-10",
-   "approved": 2,
+   "approved": 3,
    "rejected": 2
   }
  ],
@@ -838,9 +838,9 @@
  "internal": {
   "triage": {
    "rejected": 26,
-   "pending": 36,
-   "accepted": 10,
-   "reedit": 4
+   "pending": 37,
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1068,15 +1068,15 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 46,
-    "approved": 46,
+    "clips": 47,
+    "approved": 47,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 2.2,
+    "accept_rate": 2.1,
     "approve_rate": 100.0
    },
    {
@@ -1135,15 +1135,15 @@
    },
    {
     "sub_niche": "fast-food-shift-wrong",
-    "clips": 5,
-    "approved": 5,
+    "clips": 6,
+    "approved": 6,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 1,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 20.0,
+    "accept_rate": 16.7,
     "approve_rate": 100.0
    },
    {
@@ -1384,16 +1384,16 @@
    },
    {
     "hour": 15,
-    "clips": 4,
-    "approved": 3,
+    "clips": 5,
+    "approved": 4,
     "rejected": 1,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 0,
     "posted": 0,
-    "score": 0.0,
+    "score": 0.1,
     "accept_rate": 0.0,
-    "approve_rate": 75.0
+    "approve_rate": 80.0
    },
    {
     "hour": 16,
@@ -1477,15 +1477,15 @@
    },
    {
     "kind": "studio",
-    "clips": 46,
-    "approved": 46,
+    "clips": 47,
+    "approved": 47,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 2.2,
+    "accept_rate": 2.1,
     "approve_rate": 100.0
    }
   ],
@@ -1521,17 +1521,12 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
    {
-    "reason": "visual:gambling",
+    "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
    },
@@ -1541,9 +1536,14 @@
     "by_you": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
+    "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
+   },
+   {
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "n": 1,
+    "by_you": 1
    }
   ]
  },

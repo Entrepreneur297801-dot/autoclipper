@@ -1,0 +1,259 @@
+{
+ "id": 612269041,
+ "parent_id": null,
+ "streamer": null,
+ "platform": "studio",
+ "session_id": null,
+ "start_ts": null,
+ "end_ts": null,
+ "peak_ts": null,
+ "score": 0.0,
+ "audio_z": null,
+ "chat_z": null,
+ "peak_type": "story",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "flags": {}
+ },
+ "transcript": "Benny, it's your first shift. What could possibly go wrong? Easy! Burger, fries, smile. I've got this. Hi! One burger, please. With extra everything. Extra everything... okay... the grill is on fire... with ketchup?! Benny accidentally invented the world's tallest burger. Why is the drive-through line going through the KITCHEN?! I'm making fries! I'm making ALL the fries! Benny... this is genius. Employee of the month!",
+ "mutes": null,
+ "traits": {
+  "final_duration": 33.43,
+  "hour_utc": 15,
+  "shots": 8,
+  "language": "en"
+ },
+ "render_spec": {
+  "layout": "vertical",
+  "captions": true
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1796916506.0127907,
+ "updated": 1796916678.726727,
+ "posted": 0,
+ "source_url": null,
+ "source_start": null,
+ "source_end": null,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/612269041.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/612269041.jpg",
+ "run_id": null,
+ "kind": "studio",
+ "channel": "roblox-stories",
+ "sub_niche": "fast-food-shift-wrong",
+ "platform_label": "AI Studio",
+ "source_channel": null,
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/612269041_1.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 14.83,
+     "sound": "boom"
+    },
+    {
+     "t": 18.7,
+     "sound": "whoosh"
+    },
+    {
+     "t": 22.5,
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/612269041_2.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 14.13,
+     "sound": "oof"
+    },
+    {
+     "t": 18.7,
+     "sound": "whoosh"
+    },
+    {
+     "t": 22.5,
+     "sound": "whoosh"
+    },
+    {
+     "t": 25.57,
+     "sound": "bonk"
+    },
+    {
+     "t": 28.53,
+     "sound": "oof"
+    },
+    {
+     "t": 31.53,
+     "sound": "oof"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/612269041_3.m4a",
+   "plan": [
+    {
+     "t": 14.13,
+     "sound": "applause"
+    },
+    {
+     "t": 18.45,
+     "sound": "gasp"
+    },
+    {
+     "t": 22.25,
+     "sound": "gasp"
+    },
+    {
+     "t": 28.53,
+     "sound": "applause"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/612269041_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 18.8,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/612269041_5.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "whoosh"
+    },
+    {
+     "t": 10.07,
+     "sound": "bonk"
+    },
+    {
+     "t": 14.13,
+     "sound": "applause"
+    },
+    {
+     "t": 18.7,
+     "sound": "whoosh"
+    },
+    {
+     "t": 22.5,
+     "sound": "whoosh"
+    },
+    {
+     "t": 25.57,
+     "sound": "bonk"
+    },
+    {
+     "t": 28.53,
+     "sound": "applause"
+    },
+    {
+     "t": 31.53,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "studio",
+  "techniques": [
+   "bounce",
+   "shake",
+   "still",
+   "zoom_in"
+  ],
+  "shots": 8,
+  "gap": 0.22,
+  "intensity": 1.0,
+  "captions": true
+ },
+ "ml_score": 0.0739,
+ "queue": null,
+ "mute_terms": null,
+ "halal_review": null,
+ "studio": {
+  "title": "First Day At Roblox Burger Job 😂",
+  "logline": "A new worker's first shift at a blocky burger restaurant turns into total kitchen chaos.",
+  "hook": "Benny, it's your first shift. What could possibly go wrong?",
+  "subniche_name": "Roblox Fast-Food Shift Gone Wrong",
+  "variables": {
+   "hook_style": "mid_action",
+   "archetype": "worker",
+   "escalation_speed": "instant_chaos",
+   "twist_timing": "middle",
+   "voice_energy": "chaotic",
+   "ending": "everyone_wins"
+  },
+  "provider": "builtin",
+  "image_source": [
+   "offline"
+  ],
+  "voice_engine": [
+   "edge-tts"
+  ],
+  "characters": [
+   "Manager Mike",
+   "Narrator",
+   "Noob",
+   "Benny"
+  ],
+  "shots": 8,
+  "dropped_shots": [],
+  "assets_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/shots.json",
+  "script_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/script.json",
+  "asset_prefix": "studio_assets/612269041",
+  "asset_urls": {
+   "img00.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/img00.jpg",
+   "voice00.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/voice00.mp3",
+   "img01.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/img01.jpg",
+   "voice01.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/voice01.mp3",
+   "img02.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/img02.jpg",
+   "voice02.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/voice02.mp3",
+   "img03.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/img03.jpg",
+   "voice03.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/voice03.mp3",
+   "img04.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/img04.jpg",
+   "voice04.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/voice04.mp3",
+   "img05.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/img05.jpg",
+   "voice05.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/voice05.mp3",
+   "img06.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/img06.jpg",
+   "voice06.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/voice06.mp3",
+   "img07.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/img07.jpg",
+   "voice07.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/voice07.mp3",
+   "script.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/script.json",
+   "shots.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/612269041/shots.json"
+  }
+ }
+}
