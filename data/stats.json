@@ -1,5 +1,5 @@
 {
- "generated": 1796940586.2766402,
+ "generated": 1796945953.7475882,
  "counts": {
   "approved": 91,
   "rejected": 24
@@ -74,11 +74,11 @@
   {
    "name": "Cinna",
    "enabled": true,
-   "chunks": 3,
-   "highlight_chunks": 3,
+   "chunks": 4,
+   "highlight_chunks": 4,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 3,
+   "sessions_live": 4,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -378,16 +378,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "48650580846",
-  "started": 1796937816.496372,
-  "ended": 1796938243.2416708,
+  "run_id": "48672782390",
+  "started": 1796945402.8154335,
+  "ended": 1796945844.957144,
   "live": [
-   "NickEh30",
-   "joebartolozzi"
+   "Cinna"
   ],
   "recorded": [
-   "NickEh30",
-   "joebartolozzi"
+   "Cinna"
   ],
   "clips": [],
   "errors": [],
@@ -399,22 +397,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47748511601",
-   "started": 1796617338.9988935,
-   "ended": 1796617695.6677063,
-   "kind": "session",
-   "live": [
-    "Tfue",
-    "emiru",
-    "sodapoppin"
-   ],
-   "recorded": [
-    "Tfue",
-    "emiru"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47799824373",
    "started": 1796639152.5056365,
@@ -819,6 +801,19 @@
    "recorded": [
     "NickEh30",
     "joebartolozzi"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "48672782390",
+   "started": 1796945402.8154335,
+   "ended": 1796945844.957144,
+   "kind": "session",
+   "live": [
+    "Cinna"
+   ],
+   "recorded": [
+    "Cinna"
    ],
    "clips": []
   }
