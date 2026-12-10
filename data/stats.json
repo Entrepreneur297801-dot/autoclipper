@@ -1,8 +1,8 @@
 {
- "generated": 1796869243.3300064,
+ "generated": 1796872133.9101655,
  "counts": {
-  "rejected": 22,
-  "approved": 87
+  "approved": 87,
+  "rejected": 22
  },
  "rejections": [
   {
@@ -14,15 +14,15 @@
    "n": 3
   },
   {
+   "reason": "visual:extreme_gore",
+   "n": 1
+  },
+  {
    "reason": "visual:gambling",
    "n": 1
   },
   {
    "reason": "visual:alcohol_intoxicants",
-   "n": 1
-  },
-  {
-   "reason": "visual:extreme_gore",
    "n": 1
   }
  ],
@@ -118,13 +118,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 29,
-   "highlight_chunks": 19,
+   "chunks": 30,
+   "highlight_chunks": 20,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 13,
+   "sessions_live": 14,
    "weight": 1.0,
-   "hit_rate": 17.2
+   "hit_rate": 16.7
   },
   {
    "name": "IShowSpeed",
@@ -373,18 +373,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "48437724838",
-  "started": 1796861673.589785,
-  "ended": 1796862092.7535837,
+  "run_id": "48460765636",
+  "started": 1796871591.9064236,
+  "ended": 1796872020.9748096,
   "live": [
-   "Alanzoka",
-   "KaiCenat",
-   "Squeezie"
+   "HutchMF"
   ],
   "recorded": [
-   "Alanzoka",
-   "KaiCenat",
-   "Squeezie"
+   "HutchMF"
   ],
   "clips": [],
   "errors": [],
@@ -396,19 +392,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47688243602",
-   "started": 1796583422.5379624,
-   "ended": 1796583850.064067,
-   "kind": "session",
-   "live": [
-    "AuronPlay"
-   ],
-   "recorded": [
-    "AuronPlay"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47694683584",
    "started": 1796587189.8363996,
@@ -825,14 +808,27 @@
     "Squeezie"
    ],
    "clips": []
+  },
+  {
+   "run_id": "48460765636",
+   "started": 1796871591.9064236,
+   "ended": 1796872020.9748096,
+   "kind": "session",
+   "live": [
+    "HutchMF"
+   ],
+   "recorded": [
+    "HutchMF"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 26,
    "pending": 34,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1487,9 +1483,14 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
+   },
+   {
+    "reason": "visual:extreme_gore",
+    "n": 1,
+    "by_gate": 1
    },
    {
     "reason": "visual:gambling",
@@ -1497,17 +1498,12 @@
     "by_gate": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
-    "n": 1,
-    "by_gate": 1
-   },
-   {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
    {
-    "reason": "visual:extreme_gore",
+    "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
    }
