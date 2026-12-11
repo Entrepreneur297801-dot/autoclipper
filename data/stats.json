@@ -1,5 +1,5 @@
 {
- "generated": 1797016459.1328702,
+ "generated": 1797017416.8270679,
  "counts": {
   "approved": 94,
   "rejected": 25
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 19,
+   "sessions_live": 20,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -177,7 +177,7 @@
    "highlight_chunks": 33,
    "approved": 5,
    "rejected": 2,
-   "sessions_live": 32,
+   "sessions_live": 33,
    "weight": 1.0,
    "hit_rate": 8.6
   },
@@ -383,9 +383,9 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "48794863433",
-  "started": 1796996673.7970574,
-  "ended": 1796996779.2884061,
+  "run_id": "48858343939",
+  "started": 1797017311.0332758,
+  "ended": 1797017416.470695,
   "live": [
    "IShowSpeed",
    "Lacy"
@@ -401,19 +401,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47942561879",
-   "started": 1796685414.407671,
-   "ended": 1796685831.9863594,
-   "kind": "session",
-   "live": [
-    "Cinna"
-   ],
-   "recorded": [
-    "Cinna"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47961589915",
    "started": 1796692866.6076121,
@@ -819,6 +806,18 @@
    "run_id": "48794863433",
    "started": 1796996673.7970574,
    "ended": 1796996779.2884061,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy"
+   ],
+   "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "48858343939",
+   "started": 1797017311.0332758,
+   "ended": 1797017416.470695,
    "kind": "session",
    "live": [
     "IShowSpeed",
