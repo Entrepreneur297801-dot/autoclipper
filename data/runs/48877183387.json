@@ -1,0 +1,65 @@
+{
+ "run_id": "48877183387",
+ "kind": "session",
+ "started": 1797023780.4730318,
+ "ended": 1797024190.539678,
+ "live": [
+  "NickEh30",
+  "joebartolozzi"
+ ],
+ "recorded": [
+  "NickEh30",
+  "joebartolozzi"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "TheBurntPeanut": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "xQc": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CaseOh": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "joebartolozzi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🎄🎄🎄REACT DAY FRIDAY JOIN JOIN JOIN 🎄🎄🎄",
+   "viewers": 16827,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "NickEh30": {
+   "live": true,
+   "platform": "kick",
+   "title": "Official NickEh30 Fortnite Stream (24/7)",
+   "viewers": 0,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
