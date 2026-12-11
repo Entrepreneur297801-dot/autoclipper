@@ -1,0 +1,55 @@
+{
+ "run_id": "48739960169",
+ "kind": "session",
+ "started": 1796975644.2551646,
+ "ended": 1796975749.8738747,
+ "live": [
+  "Lacy"
+ ],
+ "recorded": [],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "IShowSpeed": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "JasonTheWeen": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "StableRonaldo": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "youtube",
+   "title": ".",
+   "viewers": 0,
+   "error": null
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
