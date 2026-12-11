@@ -1,0 +1,75 @@
+{
+ "run_id": "48707958945",
+ "kind": "session",
+ "started": 1796960692.0760407,
+ "ended": 1796961128.762729,
+ "live": [
+  "CaseOh",
+  "NickEh30",
+  "TheBurntPeanut",
+  "xQc"
+ ],
+ "recorded": [
+  "CaseOh",
+  "NickEh30",
+  "TheBurntPeanut",
+  "xQc"
+ ],
+ "clips": [],
+ "skipped_candidates": 3,
+ "streamers": {
+  "joebartolozzi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "TheBurntPeanut": {
+   "live": true,
+   "platform": "twitch",
+   "title": "NEW ROB RUN UPDATE | ROB RUN CHALLENGE (NO CLAN/LIGHT GAMBLING) | + NEW CLIP QUEUE STREAM SEGMENT | JOHN/DRAC | #BUNGULATE",
+   "viewers": 32944,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "xQc": {
+   "live": true,
+   "platform": "twitch",
+   "title": "📸LIVE📸ALERT📸THE GAME AWARDS📸ARE HERE📸IMPORTANT📸TRAILERS📸LOCK IN📸PULL UP📸BEFORE TOO LATE📸BIGGEST DAY IN GAMING📸SINCE 1995📸",
+   "viewers": 37346,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "CaseOh": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🟨LOSING MY MIND🟨",
+   "viewers": 40065,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "NickEh30": {
+   "live": true,
+   "platform": "twitch",
+   "title": "NickEh30 reacts to the Game Awards 2026!",
+   "viewers": 2734,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
