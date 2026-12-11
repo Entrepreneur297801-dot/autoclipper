@@ -1,8 +1,8 @@
 {
- "generated": 1796981197.9565532,
+ "generated": 1796981550.6818984,
  "counts": {
-  "approved": 92,
-  "rejected": 25
+  "rejected": 25,
+  "approved": 93
  },
  "rejections": [
   {
@@ -377,7 +377,7 @@
   },
   {
    "day": "2026-12-11",
-   "approved": 1,
+   "approved": 2,
    "rejected": 1
   }
  ],
@@ -835,9 +835,9 @@
  "internal": {
   "triage": {
    "rejected": 26,
-   "pending": 39,
-   "accepted": 10,
-   "reedit": 4
+   "pending": 40,
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1065,8 +1065,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 49,
-    "approved": 49,
+    "clips": 50,
+    "approved": 50,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1171,8 +1171,8 @@
    },
    {
     "sub_niche": "noob-vs-pro-twist",
-    "clips": 5,
-    "approved": 5,
+    "clips": 6,
+    "approved": 6,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1329,8 +1329,8 @@
    },
    {
     "hour": 9,
-    "clips": 3,
-    "approved": 3,
+    "clips": 4,
+    "approved": 4,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1474,8 +1474,8 @@
    },
    {
     "kind": "studio",
-    "clips": 49,
-    "approved": 49,
+    "clips": 50,
+    "approved": 50,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1523,7 +1523,7 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1533,14 +1533,14 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
    }
   ]
  },
