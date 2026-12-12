@@ -1,5 +1,5 @@
 {
- "generated": 1797045234.6739702,
+ "generated": 1797046962.1644592,
  "counts": {
   "approved": 97,
   "rejected": 25
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 101,
+   "chunks": 102,
    "highlight_chunks": 12,
    "approved": 0,
    "rejected": 2,
-   "sessions_live": 36,
+   "sessions_live": 37,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -272,24 +272,24 @@
   {
    "name": "TheBurntPeanut",
    "enabled": true,
-   "chunks": 4,
-   "highlight_chunks": 4,
+   "chunks": 5,
+   "highlight_chunks": 5,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 4,
+   "sessions_live": 5,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "xQc",
    "enabled": true,
-   "chunks": 7,
-   "highlight_chunks": 7,
+   "chunks": 8,
+   "highlight_chunks": 8,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 7,
+   "sessions_live": 8,
    "weight": 1.0,
-   "hit_rate": 14.3
+   "hit_rate": 12.5
   },
   {
    "name": "zackrawrr",
@@ -388,21 +388,20 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "48914283178",
-  "started": 1797039729.7858853,
-  "ended": 1797040101.8091013,
+  "run_id": "48925642967",
+  "started": 1797046408.5866911,
+  "ended": 1797046825.6156657,
   "live": [
-   "IShowSpeed",
-   "JasonTheWeen",
-   "Lacy"
+   "NickEh30",
+   "TheBurntPeanut",
+   "xQc"
   ],
   "recorded": [
-   "JasonTheWeen",
-   "Lacy"
+   "NickEh30",
+   "TheBurntPeanut",
+   "xQc"
   ],
-  "clips": [
-   613501299
-  ],
+  "clips": [],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.06",
@@ -412,23 +411,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47984604447",
-   "started": 1796703153.6640537,
-   "ended": 1796703579.6538265,
-   "kind": "session",
-   "live": [
-    "Tfue",
-    "emiru",
-    "hasanabi"
-   ],
-   "recorded": [
-    "Tfue",
-    "emiru",
-    "hasanabi"
-   ],
-   "clips": []
-  },
   {
    "run_id": "48081235902",
    "started": 1796740135.0317655,
@@ -842,6 +824,23 @@
    "clips": [
     613501299
    ]
+  },
+  {
+   "run_id": "48925642967",
+   "started": 1797046408.5866911,
+   "ended": 1797046825.6156657,
+   "kind": "session",
+   "live": [
+    "NickEh30",
+    "TheBurntPeanut",
+    "xQc"
+   ],
+   "recorded": [
+    "NickEh30",
+    "TheBurntPeanut",
+    "xQc"
+   ],
+   "clips": []
   }
  ],
  "internal": {
