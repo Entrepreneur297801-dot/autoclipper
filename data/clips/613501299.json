@@ -1,0 +1,226 @@
+{
+ "id": 613501299,
+ "parent_id": null,
+ "streamer": "Lacy",
+ "platform": "twitch",
+ "session_id": "Lacy-twitch-20261212014211",
+ "start_ts": 1797039736.0,
+ "end_ts": 1797039774.0,
+ "peak_ts": 1797039747.0,
+ "score": 12.298275084622018,
+ "audio_z": 1.012933373451233,
+ "chat_z": 10.100063826049297,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 183.2,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "low_confidence": [],
+  "muted_fraction": 0.013,
+  "music_windows": 1,
+  "music_fraction": 0.013,
+  "muted_words": 0,
+  "elapsed_s": 209.6
+ },
+ "transcript": "What if I do wear the goggles or the reflective ones? You're gonna see good strut these are just like Oh bro Those are tough I'm trying to wear them for a poker tournament tomorrow You're awesome. You think people won't know what cards are? Act like you have cards in your hand. Let me see. Okay. No one would be able to tell. Really?",
+ "mutes": [],
+ "traits": {
+  "streamer": "Lacy",
+  "platform": "twitch",
+  "platform_label": "Twitch",
+  "score": 12.298,
+  "peak_type": "chat",
+  "hour_utc": 1,
+  "duration": 60.0,
+  "audio_z": 1.01,
+  "chat_z": 10.1,
+  "final_duration": 38.0,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 0,
+  "muted_fraction": 0.013
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0,
+  "punch_windows": [],
+  "punch_zoom": 1.28,
+  "focus": null
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1797039827.275032,
+ "updated": 1797040087.3277802,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/613501299.mp4",
+ "source_start": 1797039736.0,
+ "source_end": 1797039804.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/613501299.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/613501299.jpg",
+ "run_id": "48914283178",
+ "kind": "stream",
+ "channel": "main",
+ "sub_niche": null,
+ "platform_label": "Twitch",
+ "source_channel": "lacy",
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/613501299_1.m4a",
+   "plan": [
+    {
+     "t": 16.2,
+     "sound": "boom"
+    },
+    {
+     "t": 24.6,
+     "sound": "boom"
+    },
+    {
+     "t": 29.3,
+     "sound": "boom"
+    },
+    {
+     "t": 36.9,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/613501299_2.m4a",
+   "plan": [
+    {
+     "t": 16.2,
+     "sound": "bonk"
+    },
+    {
+     "t": 24.6,
+     "sound": "bonk"
+    },
+    {
+     "t": 29.3,
+     "sound": "bonk"
+    },
+    {
+     "t": 36.1,
+     "sound": "oof"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/613501299_3.m4a",
+   "plan": [
+    {
+     "t": 15.85,
+     "sound": "gasp"
+    },
+    {
+     "t": 24.25,
+     "sound": "gasp"
+    },
+    {
+     "t": 28.95,
+     "sound": "gasp"
+    },
+    {
+     "t": 36.1,
+     "sound": "applause"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/613501299_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 16.2,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/613501299_5.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 16.2,
+     "sound": "bonk"
+    },
+    {
+     "t": 24.6,
+     "sound": "boom"
+    },
+    {
+     "t": 29.3,
+     "sound": "bonk"
+    },
+    {
+     "t": 36.1,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "proven",
+  "techniques": [
+   "jumpcut_soft"
+  ],
+  "pieces": 1,
+  "removed_seconds": 0.0,
+  "punch_ins": 0,
+  "freezes": 0,
+  "focus": null
+ },
+ "ml_score": 0.2346,
+ "queue": null,
+ "mute_terms": [],
+ "halal_review": null,
+ "studio": null
+}

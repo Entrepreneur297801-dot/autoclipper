@@ -1,8 +1,8 @@
 {
- "generated": 1797035147.619723,
+ "generated": 1797040103.7811875,
  "counts": {
   "rejected": 25,
-  "approved": 95
+  "approved": 96
  },
  "rejections": [
   {
@@ -133,20 +133,20 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 20,
+   "sessions_live": 21,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "JasonTheWeen",
    "enabled": true,
-   "chunks": 57,
-   "highlight_chunks": 42,
+   "chunks": 58,
+   "highlight_chunks": 43,
    "approved": 6,
    "rejected": 3,
-   "sessions_live": 10,
+   "sessions_live": 11,
    "weight": 1.0,
-   "hit_rate": 10.5
+   "hit_rate": 10.3
   },
   {
    "name": "joebartolozzi",
@@ -173,13 +173,13 @@
   {
    "name": "Lacy",
    "enabled": true,
-   "chunks": 58,
-   "highlight_chunks": 33,
-   "approved": 5,
+   "chunks": 59,
+   "highlight_chunks": 34,
+   "approved": 6,
    "rejected": 2,
-   "sessions_live": 33,
+   "sessions_live": 34,
    "weight": 1.0,
-   "hit_rate": 8.6
+   "hit_rate": 10.2
   },
   {
    "name": "Marlon",
@@ -379,22 +379,30 @@
    "day": "2026-12-11",
    "approved": 4,
    "rejected": 1
+  },
+  {
+   "day": "2026-12-12",
+   "approved": 1,
+   "rejected": 0
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "48877183387",
-  "started": 1797023780.4730318,
-  "ended": 1797024190.539678,
+  "run_id": "48914283178",
+  "started": 1797039729.7858853,
+  "ended": 1797040101.8091013,
   "live": [
-   "NickEh30",
-   "joebartolozzi"
+   "IShowSpeed",
+   "JasonTheWeen",
+   "Lacy"
   ],
   "recorded": [
-   "NickEh30",
-   "joebartolozzi"
+   "JasonTheWeen",
+   "Lacy"
   ],
-  "clips": [],
+  "clips": [
+   613501299
+  ],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.06",
@@ -404,21 +412,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "47975536410",
-   "started": 1796698989.2785096,
-   "ended": 1796699407.693953,
-   "kind": "session",
-   "live": [
-    "CaseOh",
-    "NickEh30"
-   ],
-   "recorded": [
-    "CaseOh",
-    "NickEh30"
-   ],
-   "clips": []
-  },
   {
    "run_id": "47984604447",
    "started": 1796703153.6640537,
@@ -831,12 +824,30 @@
     "joebartolozzi"
    ],
    "clips": []
+  },
+  {
+   "run_id": "48914283178",
+   "started": 1797039729.7858853,
+   "ended": 1797040101.8091013,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "JasonTheWeen",
+    "Lacy"
+   ],
+   "recorded": [
+    "JasonTheWeen",
+    "Lacy"
+   ],
+   "clips": [
+    613501299
+   ]
   }
  ],
  "internal": {
   "triage": {
    "rejected": 26,
-   "pending": 42,
+   "pending": 43,
    "reedit": 4,
    "accepted": 10
   },
@@ -986,16 +997,16 @@
    },
    {
     "streamer": "Lacy",
-    "clips": 7,
-    "approved": 5,
+    "clips": 8,
+    "approved": 6,
     "rejected": 2,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 3,
     "posted": 0,
     "score": 0.3,
-    "accept_rate": 40.0,
-    "approve_rate": 71.4
+    "accept_rate": 33.3,
+    "approve_rate": 75.0
    },
    {
     "streamer": "NickEh30",
@@ -1079,16 +1090,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 55,
-    "approved": 30,
+    "clips": 56,
+    "approved": 31,
     "rejected": 25,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 30.0,
-    "approve_rate": 54.5
+    "accept_rate": 29.0,
+    "approve_rate": 55.4
    }
   ],
   "by_sub_niche": [
@@ -1198,16 +1209,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 55,
-    "approved": 30,
+    "clips": 56,
+    "approved": 31,
     "rejected": 25,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 30.0,
-    "approve_rate": 54.5
+    "accept_rate": 29.0,
+    "approve_rate": 55.4
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1252,16 +1263,16 @@
    },
    {
     "hour": 1,
-    "clips": 7,
-    "approved": 4,
+    "clips": 8,
+    "approved": 5,
     "rejected": 3,
     "quarantined": 0,
     "accepted": 3,
     "swiped_left": 1,
     "posted": 0,
     "score": 0.3,
-    "accept_rate": 75.0,
-    "approve_rate": 57.1
+    "accept_rate": 60.0,
+    "approve_rate": 62.5
    },
    {
     "hour": 2,
@@ -1462,16 +1473,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 55,
-    "approved": 30,
+    "clips": 56,
+    "approved": 31,
     "rejected": 25,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 30.0,
-    "approve_rate": 54.5
+    "accept_rate": 29.0,
+    "approve_rate": 55.4
    },
    {
     "kind": "studio",

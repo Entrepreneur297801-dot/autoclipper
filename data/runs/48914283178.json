@@ -1,0 +1,68 @@
+{
+ "run_id": "48914283178",
+ "kind": "session",
+ "started": 1797039729.7858853,
+ "ended": 1797040101.8091013,
+ "live": [
+  "IShowSpeed",
+  "JasonTheWeen",
+  "Lacy"
+ ],
+ "recorded": [
+  "JasonTheWeen",
+  "Lacy"
+ ],
+ "clips": [
+  613501299
+ ],
+ "skipped_candidates": 1,
+ "streamers": {
+  "StableRonaldo": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "IShowSpeed": {
+   "live": true,
+   "platform": "youtube",
+   "title": "irl stream in China 🇨🇳 (English Subtitles)",
+   "viewers": 0,
+   "error": null
+  },
+  "JasonTheWeen": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🔴HOME ALONE🔴REACTS🔴EPICNESS🔴YOU DO NOT WANT TO MISS THIS OMGGG🔴WHAT WILL TODAY ENTAIL?🔴BEST STREAMER HOOPER🔴",
+   "viewers": 11236,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "twitch",
+   "title": "⭐ ITS CHRISTMAS TIME ⭐ BAHAMAS ⭐ REACTIONS & GAMING ⭐ DRINKING? ⭐ GAMBLING? ⭐ POKER TOURNAMENT TOMORROW ⭐ COREMAS IN 3 DAYS ⭐ !CLIPPING",
+   "viewers": 14988,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.06",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
