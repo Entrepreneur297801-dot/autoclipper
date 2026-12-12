@@ -1,8 +1,8 @@
 {
- "generated": 1797058271.9560237,
+ "generated": 1797061278.4184983,
  "counts": {
-  "rejected": 25,
-  "approved": 97
+  "approved": 97,
+  "rejected": 25
  },
  "rejections": [
   {
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 21,
+   "sessions_live": 22,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -177,7 +177,7 @@
    "highlight_chunks": 34,
    "approved": 6,
    "rejected": 2,
-   "sessions_live": 34,
+   "sessions_live": 35,
    "weight": 1.0,
    "hit_rate": 10.2
   },
@@ -388,19 +388,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "48925642967",
-  "started": 1797046408.5866911,
-  "ended": 1797046825.6156657,
+  "run_id": "48947980994",
+  "started": 1797061172.5187173,
+  "ended": 1797061278.0573857,
   "live": [
-   "NickEh30",
-   "TheBurntPeanut",
-   "xQc"
+   "IShowSpeed",
+   "Lacy"
   ],
-  "recorded": [
-   "NickEh30",
-   "TheBurntPeanut",
-   "xQc"
-  ],
+  "recorded": [],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -411,19 +406,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "48081235902",
-   "started": 1796740135.0317655,
-   "ended": 1796740433.6941378,
-   "kind": "session",
-   "live": [
-    "CohhCarnage"
-   ],
-   "recorded": [
-    "CohhCarnage"
-   ],
-   "clips": []
-  },
   {
    "run_id": "48137921799",
    "started": 1796756852.7046444,
@@ -841,14 +823,26 @@
     "xQc"
    ],
    "clips": []
+  },
+  {
+   "run_id": "48947980994",
+   "started": 1797061172.5187173,
+   "ended": 1797061278.0573857,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy"
+   ],
+   "recorded": [],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 26,
    "pending": 44,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1534,7 +1528,7 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1544,14 +1538,14 @@
     "by_gate": 1
    },
    {
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
-   },
-   {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
    }
   ]
  },
