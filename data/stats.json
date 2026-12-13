@@ -1,5 +1,5 @@
 {
- "generated": 1797198886.2485907,
+ "generated": 1797200638.6361246,
  "counts": {
   "approved": 104,
   "rejected": 25
@@ -107,13 +107,13 @@
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 41,
+   "chunks": 42,
    "highlight_chunks": 28,
    "approved": 2,
    "rejected": 1,
-   "sessions_live": 13,
+   "sessions_live": 14,
    "weight": 1.0,
-   "hit_rate": 4.9
+   "hit_rate": 4.8
   },
   {
    "name": "HutchMF",
@@ -217,11 +217,11 @@
   {
    "name": "sodapoppin",
    "enabled": true,
-   "chunks": 7,
+   "chunks": 8,
    "highlight_chunks": 6,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 21,
+   "sessions_live": 22,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 13,
+   "chunks": 15,
    "highlight_chunks": 3,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 13,
+   "sessions_live": 14,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -294,13 +294,13 @@
   {
    "name": "zackrawrr",
    "enabled": true,
-   "chunks": 35,
+   "chunks": 36,
    "highlight_chunks": 22,
    "approved": 4,
    "rejected": 1,
-   "sessions_live": 10,
+   "sessions_live": 11,
    "weight": 1.0,
-   "hit_rate": 11.4
+   "hit_rate": 11.1
   },
   {
    "name": "Zerkaa",
@@ -388,18 +388,20 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "49163369433",
-  "started": 1797195805.741243,
-  "ended": 1797195911.1666763,
+  "run_id": "49171004729",
+  "started": 1797200089.44714,
+  "ended": 1797200499.9379637,
   "live": [
-   "NickEh30",
-   "joebartolozzi",
-   "xQc"
+   "Tfue",
+   "hasanabi",
+   "sodapoppin",
+   "zackrawrr"
   ],
   "recorded": [
-   "NickEh30",
-   "joebartolozzi",
-   "xQc"
+   "Tfue",
+   "hasanabi",
+   "sodapoppin",
+   "zackrawrr"
   ],
   "clips": [],
   "errors": [],
@@ -411,19 +413,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "48460765636",
-   "started": 1796871591.9064236,
-   "ended": 1796872020.9748096,
-   "kind": "session",
-   "live": [
-    "HutchMF"
-   ],
-   "recorded": [
-    "HutchMF"
-   ],
-   "clips": []
-  },
   {
    "run_id": "48475419366",
    "started": 1796878530.3764234,
@@ -818,6 +807,25 @@
     "NickEh30",
     "joebartolozzi",
     "xQc"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "49171004729",
+   "started": 1797200089.44714,
+   "ended": 1797200499.9379637,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "hasanabi",
+    "sodapoppin",
+    "zackrawrr"
+   ],
+   "recorded": [
+    "Tfue",
+    "hasanabi",
+    "sodapoppin",
+    "zackrawrr"
    ],
    "clips": []
   }

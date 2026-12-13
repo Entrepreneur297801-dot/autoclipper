@@ -1,0 +1,75 @@
+{
+ "run_id": "49171004729",
+ "kind": "session",
+ "started": 1797200089.44714,
+ "ended": 1797200499.9379637,
+ "live": [
+  "Tfue",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "recorded": [
+  "Tfue",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "clips": [],
+ "skipped_candidates": 2,
+ "streamers": {
+  "emiru": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "zackrawrr": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[DROPS ON] UNBANNED POE 2 SILVER PALACE RELEASE FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP #AD | @asmongold247",
+   "viewers": 44908,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🗽NEW SET🗽SUNDAY FUNDAY!🗽SNL SUNDAY🗽KLEIN11 UPDATES🗽CLIMATE DEFIANCE LATER🗽",
+   "viewers": 26274,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "twitch",
+   "title": "little sick today, ruh roh. 10 man raid today | !merch !podcast !gamersupps !starforge !youtube",
+   "viewers": 17160,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "SHOULD WE WIPE?!?!",
+   "viewers": 10967,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
