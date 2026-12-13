@@ -1,0 +1,55 @@
+{
+ "run_id": "49069004910",
+ "kind": "session",
+ "started": 1797137770.0889437,
+ "ended": 1797137875.6952965,
+ "live": [
+  "sodapoppin"
+ ],
+ "recorded": [],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "hasanabi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Tfue": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "emiru": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "youtube",
+   "title": "WoW Forever Gaming - Sodapoppin Live",
+   "viewers": 0,
+   "error": null
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

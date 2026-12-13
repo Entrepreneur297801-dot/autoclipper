@@ -1,8 +1,8 @@
 {
- "generated": 1797136814.5206954,
+ "generated": 1797137875.9767306,
  "counts": {
-  "rejected": 25,
-  "approved": 101
+  "approved": 101,
+  "rejected": 25
  },
  "rejections": [
   {
@@ -221,7 +221,7 @@
    "highlight_chunks": 6,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 20,
+   "sessions_live": 21,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -388,38 +388,23 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "49026620829",
-  "started": 1797109876.8409493,
-  "ended": 1797109982.3663423,
+  "run_id": "49069004910",
+  "started": 1797137770.0889437,
+  "ended": 1797137875.6952965,
   "live": [
-   "NickEh30"
+   "sodapoppin"
   ],
-  "recorded": [
-   "NickEh30"
-  ],
+  "recorded": [],
   "clips": [],
   "errors": [],
   "tool_versions": {
-   "yt-dlp": "2026.12.06",
+   "yt-dlp": "2026.12.12",
    "streamlink": "streamlink 8.6.3",
    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
   },
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "48267716232",
-   "started": 1796807390.095629,
-   "ended": 1796807495.6437337,
-   "kind": "session",
-   "live": [
-    "NickEh30"
-   ],
-   "recorded": [
-    "NickEh30"
-   ],
-   "clips": []
-  },
   {
    "run_id": "48315122450",
    "started": 1796823781.527814,
@@ -829,14 +814,25 @@
     "NickEh30"
    ],
    "clips": []
+  },
+  {
+   "run_id": "49069004910",
+   "started": 1797137770.0889437,
+   "ended": 1797137875.6952965,
+   "kind": "session",
+   "live": [
+    "sodapoppin"
+   ],
+   "recorded": [],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 26,
    "pending": 48,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1522,7 +1518,7 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1532,14 +1528,14 @@
     "by_gate": 1
    },
    {
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
-   },
-   {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
    }
   ]
  },
