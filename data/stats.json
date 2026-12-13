@@ -1,8 +1,8 @@
 {
- "generated": 1797172058.540058,
+ "generated": 1797173648.6266336,
  "counts": {
-  "approved": 102,
-  "rejected": 25
+  "rejected": 25,
+  "approved": 103
  },
  "rejections": [
   {
@@ -382,7 +382,7 @@
   },
   {
    "day": "2026-12-13",
-   "approved": 2,
+   "approved": 3,
    "rejected": 0
   }
  ],
@@ -831,9 +831,9 @@
  "internal": {
   "triage": {
    "rejected": 26,
-   "pending": 49,
-   "accepted": 10,
-   "reedit": 4
+   "pending": 50,
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1061,8 +1061,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 58,
-    "approved": 58,
+    "clips": 59,
+    "approved": 59,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1167,8 +1167,8 @@
    },
    {
     "sub_niche": "noob-vs-pro-twist",
-    "clips": 6,
-    "approved": 6,
+    "clips": 7,
+    "approved": 7,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1364,8 +1364,8 @@
    },
    {
     "hour": 14,
-    "clips": 7,
-    "approved": 6,
+    "clips": 8,
+    "approved": 7,
     "rejected": 1,
     "quarantined": 0,
     "accepted": 0,
@@ -1373,7 +1373,7 @@
     "posted": 0,
     "score": 0.1,
     "accept_rate": 0.0,
-    "approve_rate": 85.7
+    "approve_rate": 87.5
    },
    {
     "hour": 15,
@@ -1470,8 +1470,8 @@
    },
    {
     "kind": "studio",
-    "clips": 58,
-    "approved": 58,
+    "clips": 59,
+    "approved": 59,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1519,7 +1519,7 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1529,14 +1529,14 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
    }
   ]
  },
