@@ -1,8 +1,8 @@
 {
- "generated": 1797128118.97181,
+ "generated": 1797132418.312167,
  "counts": {
-  "approved": 100,
-  "rejected": 25
+  "rejected": 25,
+  "approved": 101
  },
  "rejections": [
   {
@@ -316,11 +316,6 @@
  ],
  "daily": [
   {
-   "day": "2026-11-29",
-   "approved": 11,
-   "rejected": 9
-  },
-  {
    "day": "2026-11-30",
    "approved": 36,
    "rejected": 9
@@ -383,6 +378,11 @@
   {
    "day": "2026-12-12",
    "approved": 5,
+   "rejected": 0
+  },
+  {
+   "day": "2026-12-13",
+   "approved": 1,
    "rejected": 0
   }
  ],
@@ -834,9 +834,9 @@
  "internal": {
   "triage": {
    "rejected": 26,
-   "pending": 47,
-   "accepted": 10,
-   "reedit": 4
+   "pending": 48,
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1064,8 +1064,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 56,
-    "approved": 56,
+    "clips": 57,
+    "approved": 57,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1131,15 +1131,15 @@
    },
    {
     "sub_niche": "fast-food-shift-wrong",
-    "clips": 6,
-    "approved": 6,
+    "clips": 7,
+    "approved": 7,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 1,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 16.7,
+    "accept_rate": 14.3,
     "approve_rate": 100.0
    },
    {
@@ -1276,16 +1276,16 @@
    },
    {
     "hour": 3,
-    "clips": 12,
-    "approved": 11,
+    "clips": 13,
+    "approved": 12,
     "rejected": 1,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 2,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 18.2,
-    "approve_rate": 91.7
+    "accept_rate": 16.7,
+    "approve_rate": 92.3
    },
    {
     "hour": 4,
@@ -1473,8 +1473,8 @@
    },
    {
     "kind": "studio",
-    "clips": 56,
-    "approved": 56,
+    "clips": 57,
+    "approved": 57,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1522,7 +1522,7 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1532,14 +1532,14 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
    }
   ]
  },
