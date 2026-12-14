@@ -1,5 +1,5 @@
 {
- "ts": 1797274574.2696922,
+ "ts": 1797279193.4161775,
  "poster_enabled": false,
  "autopilot_queued": [],
  "queue": [
@@ -25,9 +25,8 @@
    "due": true,
    "posted_today": 0,
    "remaining_today": 4,
-   "next_slot": 1797278400.0,
+   "next_slot": 1797287400.0,
    "slots": [
-    "17:30",
     "20:00",
     "22:30"
    ]
@@ -38,9 +37,8 @@
    "due": true,
    "posted_today": 0,
    "remaining_today": 4,
-   "next_slot": 1797278400.0,
+   "next_slot": 1797287400.0,
    "slots": [
-    "17:30",
     "20:00",
     "22:30"
    ]
@@ -51,9 +49,8 @@
    "due": true,
    "posted_today": 0,
    "remaining_today": 4,
-   "next_slot": 1797278400.0,
+   "next_slot": 1797287400.0,
    "slots": [
-    "17:30",
     "20:00",
     "22:30"
    ]
@@ -64,9 +61,8 @@
    "due": true,
    "posted_today": 0,
    "remaining_today": 4,
-   "next_slot": 1797278400.0,
+   "next_slot": 1797287400.0,
    "slots": [
-    "17:30",
     "20:00",
     "22:30"
    ]
@@ -77,9 +73,8 @@
    "due": true,
    "posted_today": 0,
    "remaining_today": 4,
-   "next_slot": 1797278400.0,
+   "next_slot": 1797287400.0,
    "slots": [
-    "17:30",
     "20:00",
     "22:30"
    ]
@@ -90,9 +85,8 @@
    "due": true,
    "posted_today": 0,
    "remaining_today": 4,
-   "next_slot": 1797278400.0,
+   "next_slot": 1797287400.0,
    "slots": [
-    "17:30",
     "20:00",
     "22:30"
    ]
