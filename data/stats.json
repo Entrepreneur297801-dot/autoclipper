@@ -1,8 +1,8 @@
 {
- "generated": 1797272882.3323915,
+ "generated": 1797272955.3336077,
  "counts": {
-  "approved": 106,
-  "rejected": 25
+  "rejected": 25,
+  "approved": 106
  },
  "rejections": [
   {
@@ -824,8 +824,8 @@
   "triage": {
    "rejected": 26,
    "pending": 53,
-   "accepted": 10,
-   "reedit": 4
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1511,7 +1511,7 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1521,14 +1521,14 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
    }
   ]
  },
