@@ -1,5 +1,5 @@
 {
- "generated": 1797284011.874697,
+ "generated": 1797286797.917264,
  "counts": {
   "approved": 107,
   "rejected": 25
@@ -107,13 +107,13 @@
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 42,
-   "highlight_chunks": 28,
+   "chunks": 43,
+   "highlight_chunks": 29,
    "approved": 2,
    "rejected": 1,
-   "sessions_live": 14,
+   "sessions_live": 15,
    "weight": 1.0,
-   "hit_rate": 4.8
+   "hit_rate": 4.7
   },
   {
    "name": "HutchMF",
@@ -221,7 +221,7 @@
    "highlight_chunks": 6,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 23,
+   "sessions_live": 24,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 15,
+   "chunks": 16,
    "highlight_chunks": 3,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 14,
+   "sessions_live": 15,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -294,13 +294,13 @@
   {
    "name": "zackrawrr",
    "enabled": true,
-   "chunks": 36,
+   "chunks": 37,
    "highlight_chunks": 22,
    "approved": 4,
    "rejected": 1,
-   "sessions_live": 11,
+   "sessions_live": 12,
    "weight": 1.0,
-   "hit_rate": 11.1
+   "hit_rate": 10.8
   },
   {
    "name": "Zerkaa",
@@ -388,14 +388,19 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "49359841073",
-  "started": 1797272776.4289293,
-  "ended": 1797272881.9296906,
+  "run_id": "49405713424",
+  "started": 1797286381.9951975,
+  "ended": 1797286795.7327182,
   "live": [
-   "AuronPlay"
+   "Tfue",
+   "hasanabi",
+   "sodapoppin",
+   "zackrawrr"
   ],
   "recorded": [
-   "AuronPlay"
+   "Tfue",
+   "hasanabi",
+   "zackrawrr"
   ],
   "clips": [],
   "errors": [],
@@ -407,21 +412,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "48650580846",
-   "started": 1796937816.496372,
-   "ended": 1796938243.2416708,
-   "kind": "session",
-   "live": [
-    "NickEh30",
-    "joebartolozzi"
-   ],
-   "recorded": [
-    "NickEh30",
-    "joebartolozzi"
-   ],
-   "clips": []
-  },
   {
    "run_id": "48672782390",
    "started": 1796945402.8154335,
@@ -816,6 +806,24 @@
    ],
    "recorded": [
     "AuronPlay"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "49405713424",
+   "started": 1797286381.9951975,
+   "ended": 1797286795.7327182,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "hasanabi",
+    "sodapoppin",
+    "zackrawrr"
+   ],
+   "recorded": [
+    "Tfue",
+    "hasanabi",
+    "zackrawrr"
    ],
    "clips": []
   }

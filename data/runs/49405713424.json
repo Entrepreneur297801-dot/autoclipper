@@ -1,0 +1,71 @@
+{
+ "run_id": "49405713424",
+ "kind": "session",
+ "started": 1797286381.9951975,
+ "ended": 1797286795.7327182,
+ "live": [
+  "Tfue",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "recorded": [
+  "Tfue",
+  "hasanabi",
+  "zackrawrr"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "emiru": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "zackrawrr": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[DROPS ON] UNBANNED POE 2 YES I WILL TRY VIBECODING TODAY FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247",
+   "viewers": 41314,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🗽NEW SET🗽G20 IN LEONIDA (FL)🗽JAKE LANG IS A FED🗽KLEIN11 UPDATES🗽HOGWATCH🗽HOLIDAY HASSY",
+   "viewers": 28424,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "youtube",
+   "title": "WoW Forever Hyjal Raid last boss attempts - Sodapoppin Live",
+   "viewers": 0,
+   "error": null
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "Attempting to play with a migraine",
+   "viewers": 11362,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
