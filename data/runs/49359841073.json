@@ -1,0 +1,60 @@
+{
+ "run_id": "49359841073",
+ "kind": "session",
+ "started": 1797272776.4289293,
+ "ended": 1797272881.9296906,
+ "live": [
+  "AuronPlay"
+ ],
+ "recorded": [
+  "AuronPlay"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Alanzoka": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "ohnePixel": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Squeezie": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "KaiCenat": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "AuronPlay": {
+   "live": true,
+   "platform": "twitch",
+   "title": "❤️‍🩹 EL SANATORIO #1 ❤️‍🩹 CON UN VIKINGO NÓRDICO MUY GUAPO. Fabiana muertaza de época",
+   "viewers": 34799,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
