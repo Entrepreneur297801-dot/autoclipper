@@ -1,7 +1,7 @@
 {
- "generated": 1797242345.0043797,
+ "generated": 1797242760.0115595,
  "counts": {
-  "approved": 105,
+  "approved": 106,
   "rejected": 25
  },
  "rejections": [
@@ -382,7 +382,7 @@
   },
   {
    "day": "2026-12-14",
-   "approved": 1,
+   "approved": 2,
    "rejected": 0
   }
  ],
@@ -828,7 +828,7 @@
  "internal": {
   "triage": {
    "rejected": 26,
-   "pending": 52,
+   "pending": 53,
    "accepted": 10,
    "reedit": 4
   },
@@ -1058,8 +1058,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 61,
-    "approved": 61,
+    "clips": 62,
+    "approved": 62,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1112,8 +1112,8 @@
    },
    {
     "sub_niche": "fake-bacon-hair-millionaire",
-    "clips": 6,
-    "approved": 6,
+    "clips": 7,
+    "approved": 7,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1335,15 +1335,15 @@
    },
    {
     "hour": 10,
-    "clips": 8,
-    "approved": 8,
+    "clips": 9,
+    "approved": 9,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 4,
     "posted": 0,
     "score": 0.2,
-    "accept_rate": 12.5,
+    "accept_rate": 11.1,
     "approve_rate": 100.0
    },
    {
@@ -1467,8 +1467,8 @@
    },
    {
     "kind": "studio",
-    "clips": 61,
-    "approved": 61,
+    "clips": 62,
+    "approved": 62,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
