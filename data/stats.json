@@ -1,8 +1,8 @@
 {
- "generated": 1797355581.6988192,
+ "generated": 1797359628.4102752,
  "counts": {
-  "approved": 110,
-  "rejected": 25
+  "rejected": 25,
+  "approved": 110
  },
  "rejections": [
   {
@@ -41,22 +41,22 @@
   {
    "name": "Alanzoka",
    "enabled": true,
-   "chunks": 6,
-   "highlight_chunks": 5,
+   "chunks": 7,
+   "highlight_chunks": 6,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 6,
+   "sessions_live": 7,
    "weight": 1.0,
-   "hit_rate": 16.7
+   "hit_rate": 14.3
   },
   {
    "name": "AuronPlay",
    "enabled": true,
-   "chunks": 3,
+   "chunks": 4,
    "highlight_chunks": 1,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 3,
+   "sessions_live": 4,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -388,13 +388,17 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "49592849427",
-  "started": 1797353056.3688314,
-  "ended": 1797353161.941033,
+  "run_id": "49614329617",
+  "started": 1797359149.839102,
+  "ended": 1797359533.942539,
   "live": [
-   "sodapoppin"
+   "Alanzoka",
+   "AuronPlay"
   ],
-  "recorded": [],
+  "recorded": [
+   "Alanzoka",
+   "AuronPlay"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -405,18 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "48794863433",
-   "started": 1796996673.7970574,
-   "ended": 1796996779.2884061,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "48858343939",
    "started": 1797017311.0332758,
@@ -813,14 +805,29 @@
    ],
    "recorded": [],
    "clips": []
+  },
+  {
+   "run_id": "49614329617",
+   "started": 1797359149.839102,
+   "ended": 1797359533.942539,
+   "kind": "session",
+   "live": [
+    "Alanzoka",
+    "AuronPlay"
+   ],
+   "recorded": [
+    "Alanzoka",
+    "AuronPlay"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 26,
    "pending": 57,
-   "accepted": 10,
-   "reedit": 4
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1506,7 +1513,7 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1516,14 +1523,14 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
    }
   ]
  },
