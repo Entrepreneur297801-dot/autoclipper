@@ -1,7 +1,7 @@
 {
- "generated": 1797344279.6285167,
+ "generated": 1797347058.228742,
  "counts": {
-  "approved": 109,
+  "approved": 110,
   "rejected": 25
  },
  "rejections": [
@@ -85,11 +85,11 @@
   {
    "name": "CohhCarnage",
    "enabled": true,
-   "chunks": 7,
-   "highlight_chunks": 6,
+   "chunks": 8,
+   "highlight_chunks": 7,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 7,
+   "sessions_live": 8,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -118,13 +118,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 30,
-   "highlight_chunks": 20,
-   "approved": 5,
+   "chunks": 31,
+   "highlight_chunks": 21,
+   "approved": 6,
    "rejected": 2,
-   "sessions_live": 14,
+   "sessions_live": 15,
    "weight": 1.0,
-   "hit_rate": 16.7
+   "hit_rate": 19.4
   },
   {
    "name": "IShowSpeed",
@@ -382,22 +382,26 @@
   },
   {
    "day": "2026-12-15",
-   "approved": 2,
+   "approved": 3,
    "rejected": 0
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "49503834160",
-  "started": 1797325574.3280714,
-  "ended": 1797325679.771017,
+  "run_id": "49569109803",
+  "started": 1797346636.5767877,
+  "ended": 1797347055.9497058,
   "live": [
-   "NickEh30"
+   "CohhCarnage",
+   "HutchMF"
   ],
   "recorded": [
-   "NickEh30"
+   "CohhCarnage",
+   "HutchMF"
   ],
-  "clips": [],
+  "clips": [
+   616570366
+  ],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.12",
@@ -407,17 +411,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "48739960169",
-   "started": 1796975644.2551646,
-   "ended": 1796975749.8738747,
-   "kind": "session",
-   "live": [
-    "Lacy"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "48758550966",
    "started": 1796982952.2605703,
@@ -811,12 +804,29 @@
     "NickEh30"
    ],
    "clips": []
+  },
+  {
+   "run_id": "49569109803",
+   "started": 1797346636.5767877,
+   "ended": 1797347055.9497058,
+   "kind": "session",
+   "live": [
+    "CohhCarnage",
+    "HutchMF"
+   ],
+   "recorded": [
+    "CohhCarnage",
+    "HutchMF"
+   ],
+   "clips": [
+    616570366
+   ]
   }
  ],
  "internal": {
   "triage": {
    "rejected": 26,
-   "pending": 56,
+   "pending": 57,
    "accepted": 10,
    "reedit": 4
   },
@@ -914,16 +924,16 @@
    },
    {
     "streamer": "HutchMF",
-    "clips": 7,
-    "approved": 5,
+    "clips": 8,
+    "approved": 6,
     "rejected": 2,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 3,
     "posted": 0,
     "score": 0.3,
-    "accept_rate": 40.0,
-    "approve_rate": 71.4
+    "accept_rate": 33.3,
+    "approve_rate": 75.0
    },
    {
     "streamer": "JasonTheWeen",
@@ -1059,16 +1069,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 56,
-    "approved": 31,
+    "clips": 57,
+    "approved": 32,
     "rejected": 25,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 29.0,
-    "approve_rate": 55.4
+    "accept_rate": 28.1,
+    "approve_rate": 56.1
    }
   ],
   "by_sub_niche": [
@@ -1178,16 +1188,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 56,
-    "approved": 31,
+    "clips": 57,
+    "approved": 32,
     "rejected": 25,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 29.0,
-    "approve_rate": 55.4
+    "accept_rate": 28.1,
+    "approve_rate": 56.1
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1349,8 +1359,8 @@
    },
    {
     "hour": 14,
-    "clips": 8,
-    "approved": 7,
+    "clips": 9,
+    "approved": 8,
     "rejected": 1,
     "quarantined": 0,
     "accepted": 0,
@@ -1358,7 +1368,7 @@
     "posted": 0,
     "score": 0.1,
     "accept_rate": 0.0,
-    "approve_rate": 87.5
+    "approve_rate": 88.9
    },
    {
     "hour": 15,
@@ -1442,16 +1452,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 56,
-    "approved": 31,
+    "clips": 57,
+    "approved": 32,
     "rejected": 25,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 29.0,
-    "approve_rate": 55.4
+    "accept_rate": 28.1,
+    "approve_rate": 56.1
    },
    {
     "kind": "studio",

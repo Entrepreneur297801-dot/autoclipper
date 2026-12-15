@@ -1,0 +1,67 @@
+{
+ "run_id": "49569109803",
+ "kind": "session",
+ "started": 1797346636.5767877,
+ "ended": 1797347055.9497058,
+ "live": [
+  "CohhCarnage",
+  "HutchMF"
+ ],
+ "recorded": [
+  "CohhCarnage",
+  "HutchMF"
+ ],
+ "clips": [
+  616570366
+ ],
+ "skipped_candidates": 1,
+ "streamers": {
+  "Agent00": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Zerkaa": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Syndicate": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CohhCarnage": {
+   "live": true,
+   "platform": "twitch",
+   "title": "QUEENS DOMAIN (First Look!) - POE2 this afternoon! - !Beanie is BACK for the holidays! - !Emberville ON JAN 7th! AHH!",
+   "viewers": 9584,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "HutchMF": {
+   "live": true,
+   "platform": "twitch",
+   "title": "TACO TUESDAY | FORKKNIFE WITH FAT, SHORT, AND THE FNGOAT. (@timthetatman @nickmercs @sypherpk)",
+   "viewers": 3639,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
