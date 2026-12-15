@@ -1,8 +1,8 @@
 {
- "generated": 1797302082.9245718,
+ "generated": 1797304854.2981036,
  "counts": {
-  "approved": 107,
-  "rejected": 25
+  "rejected": 25,
+  "approved": 108
  },
  "rejections": [
   {
@@ -316,11 +316,6 @@
  ],
  "daily": [
   {
-   "day": "2026-12-01",
-   "approved": 8,
-   "rejected": 2
-  },
-  {
    "day": "2026-12-02",
    "approved": 4,
    "rejected": 0
@@ -383,6 +378,11 @@
   {
    "day": "2026-12-14",
    "approved": 3,
+   "rejected": 0
+  },
+  {
+   "day": "2026-12-15",
+   "approved": 1,
    "rejected": 0
   }
  ],
@@ -826,9 +826,9 @@
  "internal": {
   "triage": {
    "rejected": 26,
-   "pending": 54,
-   "accepted": 10,
-   "reedit": 4
+   "pending": 55,
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1056,8 +1056,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 63,
-    "approved": 63,
+    "clips": 64,
+    "approved": 64,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1175,8 +1175,8 @@
    },
    {
     "sub_niche": "pacifist-in-chaos-server",
-    "clips": 6,
-    "approved": 6,
+    "clips": 7,
+    "approved": 7,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1268,16 +1268,16 @@
    },
    {
     "hour": 3,
-    "clips": 14,
-    "approved": 13,
+    "clips": 15,
+    "approved": 14,
     "rejected": 1,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 2,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 15.4,
-    "approve_rate": 92.9
+    "accept_rate": 14.3,
+    "approve_rate": 93.3
    },
    {
     "hour": 4,
@@ -1465,8 +1465,8 @@
    },
    {
     "kind": "studio",
-    "clips": 63,
-    "approved": 63,
+    "clips": 64,
+    "approved": 64,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1514,7 +1514,7 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1524,14 +1524,14 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
    }
   ]
  },
