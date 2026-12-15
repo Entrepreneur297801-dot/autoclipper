@@ -1,0 +1,76 @@
+{
+ "run_id": "49662031306",
+ "kind": "session",
+ "started": 1797373335.7626166,
+ "ended": 1797373751.581426,
+ "live": [
+  "Tfue",
+  "emiru",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "recorded": [
+  "Tfue",
+  "emiru",
+  "hasanabi",
+  "zackrawrr"
+ ],
+ "clips": [],
+ "skipped_candidates": 3,
+ "streamers": {
+  "zackrawrr": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[DROPS ON] UNBANNED VIBECODING ROACH SOULS+SILVER PALACE FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP #AD| @asmongold247",
+   "viewers": 43309,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "BP AGENT CHARGED W/ ALEX PRETTI MURDER🗽G20 IN LEONIDA (FL)🗽ISRAEL NEW GOVT🗽KLEIN11 RWORD STREAM🗽HOGWATCH🗽HOLIDAY HASSY",
+   "viewers": 29624,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "youtube",
+   "title": "WoW Forever Gaming  - Sodapoppin Live",
+   "viewers": 0,
+   "error": null
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "400+ YEAR POV",
+   "viewers": 2861,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "I AM HOME :D ❄️⛄ HANGING -> REACTS -> SILVER PALACE -> GTA VI -> POE2 ❄️⛄ VARIETY GAMER HOLY MOLY ❄️⛄ IT'S ALMOST CHRISTMAS ❄️ @EMIRU247",
+   "viewers": 12853,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
