@@ -1,5 +1,5 @@
 {
- "generated": 1797289826.3958654,
+ "generated": 1797293964.3988886,
  "counts": {
   "approved": 107,
   "rejected": 25
@@ -41,13 +41,13 @@
   {
    "name": "Alanzoka",
    "enabled": true,
-   "chunks": 5,
+   "chunks": 6,
    "highlight_chunks": 5,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 5,
+   "sessions_live": 6,
    "weight": 1.0,
-   "hit_rate": 20.0
+   "hit_rate": 16.7
   },
   {
    "name": "AuronPlay",
@@ -388,19 +388,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "49405713424",
-  "started": 1797286381.9951975,
-  "ended": 1797286795.7327182,
+  "run_id": "49427464392",
+  "started": 1797293858.5280406,
+  "ended": 1797293964.0148923,
   "live": [
-   "Tfue",
-   "hasanabi",
-   "sodapoppin",
-   "zackrawrr"
+   "Alanzoka"
   ],
   "recorded": [
-   "Tfue",
-   "hasanabi",
-   "zackrawrr"
+   "Alanzoka"
   ],
   "clips": [],
   "errors": [],
@@ -412,19 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "48672782390",
-   "started": 1796945402.8154335,
-   "ended": 1796945844.957144,
-   "kind": "session",
-   "live": [
-    "Cinna"
-   ],
-   "recorded": [
-    "Cinna"
-   ],
-   "clips": []
-  },
   {
    "run_id": "48692292089",
    "started": 1796953438.935751,
@@ -824,6 +806,19 @@
     "Tfue",
     "hasanabi",
     "zackrawrr"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "49427464392",
+   "started": 1797293858.5280406,
+   "ended": 1797293964.0148923,
+   "kind": "session",
+   "live": [
+    "Alanzoka"
+   ],
+   "recorded": [
+    "Alanzoka"
    ],
    "clips": []
   }
