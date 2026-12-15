@@ -1,8 +1,8 @@
 {
- "generated": 1797365562.0567315,
+ "generated": 1797366418.3343542,
  "counts": {
-  "rejected": 25,
-  "approved": 110
+  "approved": 110,
+  "rejected": 25
  },
  "rejections": [
   {
@@ -118,13 +118,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 31,
+   "chunks": 32,
    "highlight_chunks": 21,
    "approved": 6,
    "rejected": 2,
-   "sessions_live": 15,
+   "sessions_live": 16,
    "weight": 1.0,
-   "hit_rate": 19.4
+   "hit_rate": 18.8
   },
   {
    "name": "IShowSpeed",
@@ -388,16 +388,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "49614329617",
-  "started": 1797359149.839102,
-  "ended": 1797359533.942539,
+  "run_id": "49638994031",
+  "started": 1797366312.405476,
+  "ended": 1797366418.0034904,
   "live": [
-   "Alanzoka",
-   "AuronPlay"
+   "HutchMF"
   ],
   "recorded": [
-   "Alanzoka",
-   "AuronPlay"
+   "HutchMF"
   ],
   "clips": [],
   "errors": [],
@@ -409,18 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "48858343939",
-   "started": 1797017311.0332758,
-   "ended": 1797017416.470695,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "48877183387",
    "started": 1797023780.4730318,
@@ -820,14 +806,27 @@
     "AuronPlay"
    ],
    "clips": []
+  },
+  {
+   "run_id": "49638994031",
+   "started": 1797366312.405476,
+   "ended": 1797366418.0034904,
+   "kind": "session",
+   "live": [
+    "HutchMF"
+   ],
+   "recorded": [
+    "HutchMF"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 26,
    "pending": 57,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1513,7 +1512,7 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1523,14 +1522,14 @@
     "by_gate": 1
    },
    {
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
-   },
-   {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
    }
   ]
  },
