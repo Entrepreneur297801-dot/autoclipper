@@ -1,5 +1,5 @@
 {
- "generated": 1797388660.3498113,
+ "generated": 1797393396.3592632,
  "counts": {
   "approved": 112,
   "rejected": 25
@@ -63,13 +63,13 @@
   {
    "name": "CaseOh",
    "enabled": true,
-   "chunks": 32,
+   "chunks": 33,
    "highlight_chunks": 13,
    "approved": 3,
    "rejected": 3,
-   "sessions_live": 10,
+   "sessions_live": 11,
    "weight": 1.0,
-   "hit_rate": 9.4
+   "hit_rate": 9.1
   },
   {
    "name": "Cinna",
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 112,
+   "chunks": 113,
    "highlight_chunks": 12,
    "approved": 0,
    "rejected": 2,
-   "sessions_live": 46,
+   "sessions_live": 47,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -272,24 +272,24 @@
   {
    "name": "TheBurntPeanut",
    "enabled": true,
-   "chunks": 5,
-   "highlight_chunks": 5,
+   "chunks": 6,
+   "highlight_chunks": 6,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 5,
+   "sessions_live": 6,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "xQc",
    "enabled": true,
-   "chunks": 10,
-   "highlight_chunks": 9,
+   "chunks": 11,
+   "highlight_chunks": 10,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 10,
+   "sessions_live": 11,
    "weight": 1.0,
-   "hit_rate": 10.0
+   "hit_rate": 9.1
   },
   {
    "name": "zackrawrr",
@@ -388,14 +388,20 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "49682160538",
-  "started": 1797380411.2288318,
-  "ended": 1797380827.7325056,
+  "run_id": "49712656708",
+  "started": 1797392821.8292127,
+  "ended": 1797393230.8688064,
   "live": [
-   "Alanzoka"
+   "CaseOh",
+   "NickEh30",
+   "TheBurntPeanut",
+   "xQc"
   ],
   "recorded": [
-   "Alanzoka"
+   "CaseOh",
+   "NickEh30",
+   "TheBurntPeanut",
+   "xQc"
   ],
   "clips": [],
   "errors": [],
@@ -407,23 +413,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "48925642967",
-   "started": 1797046408.5866911,
-   "ended": 1797046825.6156657,
-   "kind": "session",
-   "live": [
-    "NickEh30",
-    "TheBurntPeanut",
-    "xQc"
-   ],
-   "recorded": [
-    "NickEh30",
-    "TheBurntPeanut",
-    "xQc"
-   ],
-   "clips": []
-  },
   {
    "run_id": "48947980994",
    "started": 1797061172.5187173,
@@ -817,6 +806,25 @@
    ],
    "recorded": [
     "Alanzoka"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "49712656708",
+   "started": 1797392821.8292127,
+   "ended": 1797393230.8688064,
+   "kind": "session",
+   "live": [
+    "CaseOh",
+    "NickEh30",
+    "TheBurntPeanut",
+    "xQc"
+   ],
+   "recorded": [
+    "CaseOh",
+    "NickEh30",
+    "TheBurntPeanut",
+    "xQc"
    ],
    "clips": []
   }
