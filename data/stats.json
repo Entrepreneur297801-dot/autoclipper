@@ -1,8 +1,8 @@
 {
- "generated": 1797386171.2638748,
+ "generated": 1797387992.2045724,
  "counts": {
-  "rejected": 25,
-  "approved": 111
+  "approved": 112,
+  "rejected": 25
  },
  "rejections": [
   {
@@ -316,11 +316,6 @@
  ],
  "daily": [
   {
-   "day": "2026-12-02",
-   "approved": 4,
-   "rejected": 0
-  },
-  {
    "day": "2026-12-03",
    "approved": 4,
    "rejected": 0
@@ -383,6 +378,11 @@
   {
    "day": "2026-12-15",
    "approved": 4,
+   "rejected": 0
+  },
+  {
+   "day": "2026-12-16",
+   "approved": 1,
    "rejected": 0
   }
  ],
@@ -824,9 +824,9 @@
  "internal": {
   "triage": {
    "rejected": 26,
-   "pending": 58,
-   "reedit": 4,
-   "accepted": 10
+   "pending": 59,
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1054,8 +1054,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 66,
-    "approved": 66,
+    "clips": 67,
+    "approved": 67,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1160,8 +1160,8 @@
    },
    {
     "sub_niche": "noob-vs-pro-twist",
-    "clips": 7,
-    "approved": 7,
+    "clips": 8,
+    "approved": 8,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1253,8 +1253,8 @@
    },
    {
     "hour": 2,
-    "clips": 5,
-    "approved": 5,
+    "clips": 6,
+    "approved": 6,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1463,8 +1463,8 @@
    },
    {
     "kind": "studio",
-    "clips": 66,
-    "approved": 66,
+    "clips": 67,
+    "approved": 67,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1512,7 +1512,7 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1522,14 +1522,14 @@
     "by_gate": 1
    },
    {
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
-   },
-   {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
    }
   ]
  },
