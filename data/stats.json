@@ -1,7 +1,7 @@
 {
- "generated": 1797429785.0116794,
+ "generated": 1797431455.8914487,
  "counts": {
-  "approved": 113,
+  "approved": 114,
   "rejected": 25
  },
  "rejections": [
@@ -382,7 +382,7 @@
   },
   {
    "day": "2026-12-16",
-   "approved": 2,
+   "approved": 3,
    "rejected": 0
   }
  ],
@@ -828,7 +828,7 @@
  "internal": {
   "triage": {
    "rejected": 26,
-   "pending": 60,
+   "pending": 61,
    "accepted": 10,
    "reedit": 4
   },
@@ -1058,15 +1058,15 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 68,
-    "approved": 68,
+    "clips": 69,
+    "approved": 69,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 1.5,
+    "accept_rate": 1.4,
     "approve_rate": 100.0
    },
    {
@@ -1216,8 +1216,8 @@
    },
    {
     "sub_niche": "undercover-admin-trolling",
-    "clips": 7,
-    "approved": 7,
+    "clips": 8,
+    "approved": 8,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1361,8 +1361,8 @@
    },
    {
     "hour": 14,
-    "clips": 9,
-    "approved": 8,
+    "clips": 10,
+    "approved": 9,
     "rejected": 1,
     "quarantined": 0,
     "accepted": 0,
@@ -1370,7 +1370,7 @@
     "posted": 0,
     "score": 0.1,
     "accept_rate": 0.0,
-    "approve_rate": 88.9
+    "approve_rate": 90.0
    },
    {
     "hour": 15,
@@ -1467,15 +1467,15 @@
    },
    {
     "kind": "studio",
-    "clips": 68,
-    "approved": 68,
+    "clips": 69,
+    "approved": 69,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 1.5,
+    "accept_rate": 1.4,
     "approve_rate": 100.0
    }
   ],
