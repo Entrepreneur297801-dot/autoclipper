@@ -1,8 +1,8 @@
 {
- "generated": 1797453000.7445514,
+ "generated": 1797454576.848863,
  "counts": {
-  "rejected": 25,
-  "approved": 115
+  "approved": 115,
+  "rejected": 25
  },
  "rejections": [
   {
@@ -30,13 +30,13 @@
   {
    "name": "Agent00",
    "enabled": true,
-   "chunks": 4,
-   "highlight_chunks": 4,
+   "chunks": 5,
+   "highlight_chunks": 5,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 4,
+   "sessions_live": 5,
    "weight": 1.0,
-   "hit_rate": 25.0
+   "hit_rate": 20.0
   },
   {
    "name": "Alanzoka",
@@ -118,13 +118,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 33,
+   "chunks": 34,
    "highlight_chunks": 22,
    "approved": 6,
    "rejected": 2,
-   "sessions_live": 17,
+   "sessions_live": 18,
    "weight": 1.0,
-   "hit_rate": 18.2
+   "hit_rate": 17.6
   },
   {
    "name": "IShowSpeed",
@@ -388,13 +388,17 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "49850101298",
-  "started": 1797439596.700378,
-  "ended": 1797439702.254844,
+  "run_id": "49900839573",
+  "started": 1797454039.9355087,
+  "ended": 1797454467.8559484,
   "live": [
-   "sodapoppin"
+   "Agent00",
+   "HutchMF"
   ],
-  "recorded": [],
+  "recorded": [
+   "Agent00",
+   "HutchMF"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -405,18 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49080218443",
-   "started": 1797145752.9388838,
-   "ended": 1797145858.4704375,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "49094892875",
    "started": 1797155525.228028,
@@ -825,14 +817,29 @@
    ],
    "recorded": [],
    "clips": []
+  },
+  {
+   "run_id": "49900839573",
+   "started": 1797454039.9355087,
+   "ended": 1797454467.8559484,
+   "kind": "session",
+   "live": [
+    "Agent00",
+    "HutchMF"
+   ],
+   "recorded": [
+    "Agent00",
+    "HutchMF"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 26,
    "pending": 62,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1518,7 +1525,7 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1528,14 +1535,14 @@
     "by_gate": 1
    },
    {
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
-   },
-   {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
    }
   ]
  },
