@@ -1,8 +1,8 @@
 {
- "generated": 1797407404.1457708,
+ "generated": 1797410084.683713,
  "counts": {
-  "rejected": 25,
-  "approved": 112
+  "approved": 113,
+  "rejected": 25
  },
  "rejections": [
   {
@@ -382,7 +382,7 @@
   },
   {
    "day": "2026-12-16",
-   "approved": 1,
+   "approved": 2,
    "rejected": 0
   }
  ],
@@ -829,9 +829,9 @@
  "internal": {
   "triage": {
    "rejected": 26,
-   "pending": 59,
-   "reedit": 4,
-   "accepted": 10
+   "pending": 60,
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1059,8 +1059,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 67,
-    "approved": 67,
+    "clips": 68,
+    "approved": 68,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1204,8 +1204,8 @@
    },
    {
     "sub_niche": "strict-detention-chaos",
-    "clips": 7,
-    "approved": 7,
+    "clips": 8,
+    "approved": 8,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1310,8 +1310,8 @@
    },
    {
     "hour": 8,
-    "clips": 5,
-    "approved": 5,
+    "clips": 6,
+    "approved": 6,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1468,8 +1468,8 @@
    },
    {
     "kind": "studio",
-    "clips": 67,
-    "approved": 67,
+    "clips": 68,
+    "approved": 68,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1517,7 +1517,7 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1527,14 +1527,14 @@
     "by_gate": 1
    },
    {
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
-   },
-   {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
    }
   ]
  },
