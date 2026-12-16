@@ -1,0 +1,75 @@
+{
+ "run_id": "49923097011",
+ "kind": "session",
+ "started": 1797460849.1962514,
+ "ended": 1797461271.8166666,
+ "live": [
+  "emiru",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "recorded": [
+  "emiru",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "clips": [],
+ "skipped_candidates": 2,
+ "streamers": {
+  "Tfue": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "zackrawrr": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[DROPS ON] UNBANNED VIBECODING ROACH SOULS+SILVER PALACE FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP #AD| @asmongold247",
+   "viewers": 44783,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🗽BP AGENT CHARGED W/ ALEX PRETTI MURDER🗽TAMARA TELLS HER SIDE🗽ITS NOT LOOKING GOOD FOR ETHAN🗽HOGWATCH🗽HOLIDAY HASSY",
+   "viewers": 40900,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "twitch",
+   "title": "All raids tonight, farming gold, maybe duels, maybe BGs, stuck in pve specs atm| !merch !podcast !gamersupps !starforge !youtube",
+   "viewers": 13841,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "HI.. :3 ❄️⛄ HANGING OUT ❄️⛄ PAINTING WITH @BONNIE & @ZOIL ❄️⛄ REACTS -> VARIETY GAMING ❄️⛄ GTA VI AND POE2 I PLAY VIDEO GAME XDD @EMIRU247",
+   "viewers": 11753,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
