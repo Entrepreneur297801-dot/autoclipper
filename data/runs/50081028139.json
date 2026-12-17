@@ -1,0 +1,60 @@
+{
+ "run_id": "50081028139",
+ "kind": "session",
+ "started": 1797519239.2176342,
+ "ended": 1797519666.5194135,
+ "live": [
+  "CohhCarnage"
+ ],
+ "recorded": [
+  "CohhCarnage"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Agent00": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Zerkaa": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Syndicate": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "HutchMF": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CohhCarnage": {
+   "live": true,
+   "platform": "twitch",
+   "title": "QUEEN'S DOMAIN then KCD2 (Thievery Quest!?) then POE2! What a day! \\o/ - !Beanie & Holiday Merch now on Cohh.tv/Store! - !Emberville",
+   "viewers": 7087,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

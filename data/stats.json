@@ -1,5 +1,5 @@
 {
- "generated": 1797518379.8923178,
+ "generated": 1797519688.8405972,
  "counts": {
   "approved": 118,
   "rejected": 26
@@ -85,11 +85,11 @@
   {
    "name": "CohhCarnage",
    "enabled": true,
-   "chunks": 10,
-   "highlight_chunks": 9,
+   "chunks": 11,
+   "highlight_chunks": 10,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 10,
+   "sessions_live": 11,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -388,9 +388,9 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50070036420",
-  "started": 1797516065.3548765,
-  "ended": 1797516487.7305458,
+  "run_id": "50081028139",
+  "started": 1797519239.2176342,
+  "ended": 1797519666.5194135,
   "live": [
    "CohhCarnage"
   ],
@@ -407,19 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49315758646",
-   "started": 1797260440.9687445,
-   "ended": 1797260546.5236816,
-   "kind": "session",
-   "live": [
-    "NickEh30"
-   ],
-   "recorded": [
-    "NickEh30"
-   ],
-   "clips": []
-  },
   {
    "run_id": "49338586826",
    "started": 1797266728.3431537,
@@ -838,6 +825,19 @@
    "run_id": "50070036420",
    "started": 1797516065.3548765,
    "ended": 1797516487.7305458,
+   "kind": "session",
+   "live": [
+    "CohhCarnage"
+   ],
+   "recorded": [
+    "CohhCarnage"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "50081028139",
+   "started": 1797519239.2176342,
+   "ended": 1797519666.5194135,
    "kind": "session",
    "live": [
     "CohhCarnage"
