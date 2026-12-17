@@ -1,8 +1,8 @@
 {
- "generated": 1797522457.139521,
+ "generated": 1797522557.7310472,
  "counts": {
-  "rejected": 26,
-  "approved": 118
+  "approved": 118,
+  "rejected": 26
  },
  "rejections": [
   {
@@ -18,11 +18,11 @@
    "n": 2
   },
   {
-   "reason": "visual:gambling",
+   "reason": "visual:alcohol_intoxicants",
    "n": 1
   },
   {
-   "reason": "visual:alcohol_intoxicants",
+   "reason": "visual:gambling",
    "n": 1
   }
  ],
@@ -852,10 +852,10 @@
  ],
  "internal": {
   "triage": {
-   "rejected": 26,
    "pending": 65,
-   "reedit": 4,
-   "accepted": 10
+   "rejected": 26,
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1536,9 +1536,9 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "reason": "visual:alcohol_intoxicants",
     "n": 1,
-    "by_you": 1
+    "by_gate": 1
    },
    {
     "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
@@ -1546,12 +1546,12 @@
     "by_you": 1
    },
    {
-    "reason": "visual:gambling",
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
     "n": 1,
-    "by_gate": 1
+    "by_you": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
+    "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
