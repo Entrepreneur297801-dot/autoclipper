@@ -1,5 +1,5 @@
 {
- "generated": 1797534885.1423116,
+ "generated": 1797536841.0372264,
  "counts": {
   "approved": 118,
   "rejected": 26
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 30,
+   "sessions_live": 31,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -177,7 +177,7 @@
    "highlight_chunks": 35,
    "approved": 6,
    "rejected": 2,
-   "sessions_live": 43,
+   "sessions_live": 44,
    "weight": 1.0,
    "hit_rate": 10.0
   },
@@ -388,17 +388,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50130351260",
-  "started": 1797533433.7839644,
-  "ended": 1797533807.9672673,
+  "run_id": "50141617841",
+  "started": 1797536735.11795,
+  "ended": 1797536840.672027,
   "live": [
-   "Alanzoka",
-   "AuronPlay"
+   "IShowSpeed",
+   "Lacy"
   ],
-  "recorded": [
-   "Alanzoka",
-   "AuronPlay"
-  ],
+  "recorded": [],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -409,19 +406,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49427464392",
-   "started": 1797293858.5280406,
-   "ended": 1797293964.0148923,
-   "kind": "session",
-   "live": [
-    "Alanzoka"
-   ],
-   "recorded": [
-    "Alanzoka"
-   ],
-   "clips": []
-  },
   {
    "run_id": "49465141235",
    "started": 1797309816.021015,
@@ -844,6 +828,18 @@
     "Alanzoka",
     "AuronPlay"
    ],
+   "clips": []
+  },
+  {
+   "run_id": "50141617841",
+   "started": 1797536735.11795,
+   "ended": 1797536840.672027,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy"
+   ],
+   "recorded": [],
    "clips": []
   }
  ],
