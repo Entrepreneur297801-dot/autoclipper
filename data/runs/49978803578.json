@@ -1,0 +1,72 @@
+{
+ "run_id": "49978803578",
+ "kind": "session",
+ "started": 1797483084.61579,
+ "ended": 1797483512.7469234,
+ "live": [
+  "Tfue",
+  "emiru",
+  "sodapoppin"
+ ],
+ "recorded": [
+  "Tfue",
+  "emiru",
+  "sodapoppin"
+ ],
+ "clips": [
+  617934847
+ ],
+ "skipped_candidates": 3,
+ "streamers": {
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "hasanabi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "twitch",
+   "title": "All raids tonight, farming gold, maybe duels, maybe BGs, stuck in pve specs atm| !merch !podcast !gamersupps !starforge !youtube",
+   "viewers": 11356,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "450+ YEAR POV",
+   "viewers": 9571,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "HI.. :3 ❄️⛄ HANGING OUT W/ @BONNIE ❄️⛄ VARIETY GAMING ❄️⛄ MAYBE GTA VI AND POE2 LATER ❄️⛄ I PLAY VIDEO GAME XDD @EMIRU247",
+   "viewers": 13369,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

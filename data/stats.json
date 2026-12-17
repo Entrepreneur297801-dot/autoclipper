@@ -1,13 +1,13 @@
 {
- "generated": 1797480595.8147237,
+ "generated": 1797483514.8381262,
  "counts": {
   "approved": 116,
-  "rejected": 25
+  "rejected": 26
  },
  "rejections": [
   {
    "reason": "visual:awrah_immodesty",
-   "n": 18
+   "n": 19
   },
   {
    "reason": "audio:mostly_muted",
@@ -96,11 +96,11 @@
   {
    "name": "emiru",
    "enabled": true,
-   "chunks": 14,
-   "highlight_chunks": 10,
+   "chunks": 15,
+   "highlight_chunks": 11,
    "approved": 0,
-   "rejected": 1,
-   "sessions_live": 14,
+   "rejected": 2,
+   "sessions_live": 15,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -217,11 +217,11 @@
   {
    "name": "sodapoppin",
    "enabled": true,
-   "chunks": 9,
-   "highlight_chunks": 7,
+   "chunks": 10,
+   "highlight_chunks": 8,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 30,
+   "sessions_live": 31,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 20,
-   "highlight_chunks": 6,
+   "chunks": 21,
+   "highlight_chunks": 7,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 19,
+   "sessions_live": 20,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -383,27 +383,27 @@
   {
    "day": "2026-12-17",
    "approved": 1,
-   "rejected": 0
+   "rejected": 1
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "49970070641",
-  "started": 1797479131.0783854,
-  "ended": 1797479558.5996299,
+  "run_id": "49978803578",
+  "started": 1797483084.61579,
+  "ended": 1797483512.7469234,
   "live": [
-   "CaseOh",
-   "NickEh30",
-   "TheBurntPeanut",
-   "xQc"
+   "Tfue",
+   "emiru",
+   "sodapoppin"
   ],
   "recorded": [
-   "CaseOh",
-   "NickEh30",
-   "TheBurntPeanut",
-   "xQc"
+   "Tfue",
+   "emiru",
+   "sodapoppin"
   ],
-  "clips": [],
+  "clips": [
+   617934847
+  ],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.12",
@@ -413,25 +413,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49171004729",
-   "started": 1797200089.44714,
-   "ended": 1797200499.9379637,
-   "kind": "session",
-   "live": [
-    "Tfue",
-    "hasanabi",
-    "sodapoppin",
-    "zackrawrr"
-   ],
-   "recorded": [
-    "Tfue",
-    "hasanabi",
-    "sodapoppin",
-    "zackrawrr"
-   ],
-   "clips": []
-  },
   {
    "run_id": "49193924120",
    "started": 1797212899.7619228,
@@ -855,6 +836,25 @@
     "xQc"
    ],
    "clips": []
+  },
+  {
+   "run_id": "49978803578",
+   "started": 1797483084.61579,
+   "ended": 1797483512.7469234,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "emiru",
+    "sodapoppin"
+   ],
+   "recorded": [
+    "Tfue",
+    "emiru",
+    "sodapoppin"
+   ],
+   "clips": [
+    617934847
+   ]
   }
  ],
  "internal": {
@@ -932,9 +932,9 @@
    },
    {
     "streamer": "emiru",
-    "clips": 1,
+    "clips": 2,
     "approved": 0,
-    "rejected": 1,
+    "rejected": 2,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 0,
@@ -1103,16 +1103,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 57,
+    "clips": 58,
     "approved": 32,
-    "rejected": 25,
+    "rejected": 26,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.1,
-    "approve_rate": 56.1
+    "approve_rate": 55.2
    }
   ],
   "by_sub_niche": [
@@ -1222,16 +1222,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 57,
+    "clips": 58,
     "approved": 32,
-    "rejected": 25,
+    "rejected": 26,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.1,
-    "approve_rate": 56.1
+    "approve_rate": 55.2
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1315,16 +1315,16 @@
    },
    {
     "hour": 4,
-    "clips": 7,
+    "clips": 8,
     "approved": 5,
-    "rejected": 2,
+    "rejected": 3,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 2,
     "posted": 0,
     "score": 0.3,
     "accept_rate": 20.0,
-    "approve_rate": 71.4
+    "approve_rate": 62.5
    },
    {
     "hour": 6,
@@ -1486,16 +1486,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 57,
+    "clips": 58,
     "approved": 32,
-    "rejected": 25,
+    "rejected": 26,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.1,
-    "approve_rate": 56.1
+    "approve_rate": 55.2
    },
    {
     "kind": "studio",
@@ -1514,8 +1514,8 @@
   "by_rejection_reason": [
    {
     "reason": "visual:awrah_immodesty",
-    "n": 18,
-    "by_gate": 18
+    "n": 19,
+    "by_gate": 19
    },
    {
     "reason": "swipe_left",
