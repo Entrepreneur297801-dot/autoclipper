@@ -1,0 +1,65 @@
+{
+ "run_id": "50130351260",
+ "kind": "session",
+ "started": 1797533433.7839644,
+ "ended": 1797533807.9672673,
+ "live": [
+  "Alanzoka",
+  "AuronPlay"
+ ],
+ "recorded": [
+  "Alanzoka",
+  "AuronPlay"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "ohnePixel": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Squeezie": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "KaiCenat": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Alanzoka": {
+   "live": true,
+   "platform": "twitch",
+   "title": "jogo com os amigos e tentando terminar super metroid",
+   "viewers": 4980,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "AuronPlay": {
+   "live": true,
+   "platform": "twitch",
+   "title": "❤️‍🩹 SANATORIO CON CAROLA #4 ❤️‍🩹 HOY SÍ TENEMOS QUE PASÁRNOSLO",
+   "viewers": 21001,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
