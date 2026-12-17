@@ -1,8 +1,8 @@
 {
- "generated": 1797521467.8647587,
+ "generated": 1797522457.139521,
  "counts": {
-  "approved": 118,
-  "rejected": 26
+  "rejected": 26,
+  "approved": 118
  },
  "rejections": [
   {
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 119,
+   "chunks": 120,
    "highlight_chunks": 12,
    "approved": 0,
    "rejected": 2,
-   "sessions_live": 52,
+   "sessions_live": 53,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -388,14 +388,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50081028139",
-  "started": 1797519239.2176342,
-  "ended": 1797519666.5194135,
+  "run_id": "50092056191",
+  "started": 1797522350.9728827,
+  "ended": 1797522456.5747695,
   "live": [
-   "CohhCarnage"
+   "NickEh30"
   ],
   "recorded": [
-   "CohhCarnage"
+   "NickEh30"
   ],
   "clips": [],
   "errors": [],
@@ -407,17 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49338586826",
-   "started": 1797266728.3431537,
-   "ended": 1797266833.7757635,
-   "kind": "session",
-   "live": [
-    "sodapoppin"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "49359841073",
    "started": 1797272776.4289293,
@@ -846,14 +835,27 @@
     "CohhCarnage"
    ],
    "clips": []
+  },
+  {
+   "run_id": "50092056191",
+   "started": 1797522350.9728827,
+   "ended": 1797522456.5747695,
+   "kind": "session",
+   "live": [
+    "NickEh30"
+   ],
+   "recorded": [
+    "NickEh30"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 26,
    "pending": 65,
-   "accepted": 10,
-   "reedit": 4
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1539,7 +1541,7 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1549,14 +1551,14 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
    }
   ]
  },
