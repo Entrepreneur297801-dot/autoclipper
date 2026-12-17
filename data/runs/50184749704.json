@@ -1,0 +1,32 @@
+{
+ "run_id": "50184749704",
+ "kind": "session",
+ "started": 1797550701.5164874,
+ "ended": 1797551126.408776,
+ "live": [
+  "Cinna"
+ ],
+ "recorded": [
+  "Cinna"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Cinna": {
+   "live": true,
+   "platform": "twitch",
+   "title": "⭐️ LIVE ⭐️ BIG REACTS ⭐️ BIG GAMES ⭐️ PREP FOR VA TRIP ⭐️ DOOOOM",
+   "viewers": 2379,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

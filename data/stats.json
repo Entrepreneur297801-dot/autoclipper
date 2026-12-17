@@ -1,8 +1,8 @@
 {
- "generated": 1797550061.5179262,
+ "generated": 1797551128.130267,
  "counts": {
   "approved": 119,
-  "rejected": 27
+  "rejected": 28
  },
  "rejections": [
   {
@@ -11,18 +11,18 @@
   },
   {
    "reason": "audio:mostly_muted",
-   "n": 3
+   "n": 4
   },
   {
    "reason": "visual:extreme_gore",
    "n": 2
   },
   {
-   "reason": "visual:alcohol_intoxicants",
+   "reason": "visual:gambling",
    "n": 1
   },
   {
-   "reason": "visual:gambling",
+   "reason": "visual:alcohol_intoxicants",
    "n": 1
   }
  ],
@@ -74,11 +74,11 @@
   {
    "name": "Cinna",
    "enabled": true,
-   "chunks": 4,
-   "highlight_chunks": 4,
+   "chunks": 5,
+   "highlight_chunks": 5,
    "approved": 0,
-   "rejected": 1,
-   "sessions_live": 4,
+   "rejected": 2,
+   "sessions_live": 5,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -383,23 +383,19 @@
   {
    "day": "2026-12-17",
    "approved": 4,
-   "rejected": 2
+   "rejected": 3
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "50175115716",
-  "started": 1797547333.8325212,
-  "ended": 1797547703.405544,
+  "run_id": "50184749704",
+  "started": 1797550701.5164874,
+  "ended": 1797551126.408776,
   "live": [
-   "emiru",
-   "hasanabi",
-   "sodapoppin"
+   "Cinna"
   ],
   "recorded": [
-   "emiru",
-   "hasanabi",
-   "sodapoppin"
+   "Cinna"
   ],
   "clips": [],
   "errors": [],
@@ -411,17 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49592849427",
-   "started": 1797353056.3688314,
-   "ended": 1797353161.941033,
-   "kind": "session",
-   "live": [
-    "sodapoppin"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "49614329617",
    "started": 1797359149.839102,
@@ -848,14 +833,27 @@
     "sodapoppin"
    ],
    "clips": []
+  },
+  {
+   "run_id": "50184749704",
+   "started": 1797550701.5164874,
+   "ended": 1797551126.408776,
+   "kind": "session",
+   "live": [
+    "Cinna"
+   ],
+   "recorded": [
+    "Cinna"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 26,
    "pending": 66,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -899,9 +897,9 @@
    },
    {
     "streamer": "Cinna",
-    "clips": 1,
+    "clips": 2,
     "approved": 0,
-    "rejected": 1,
+    "rejected": 2,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 0,
@@ -1096,16 +1094,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 59,
+    "clips": 60,
     "approved": 32,
-    "rejected": 27,
+    "rejected": 28,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.1,
-    "approve_rate": 54.2
+    "approve_rate": 53.3
    }
   ],
   "by_sub_niche": [
@@ -1215,16 +1213,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 59,
+    "clips": 60,
     "approved": 32,
-    "rejected": 27,
+    "rejected": 28,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.1,
-    "approve_rate": 54.2
+    "approve_rate": 53.3
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1464,31 +1462,31 @@
    },
    {
     "hour": 23,
-    "clips": 7,
+    "clips": 8,
     "approved": 4,
-    "rejected": 3,
+    "rejected": 4,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 3,
     "posted": 0,
     "score": 0.3,
     "accept_rate": 25.0,
-    "approve_rate": 57.1
+    "approve_rate": 50.0
    }
   ],
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 59,
+    "clips": 60,
     "approved": 32,
-    "rejected": 27,
+    "rejected": 28,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.1,
-    "approve_rate": 54.2
+    "approve_rate": 53.3
    },
    {
     "kind": "studio",
@@ -1527,8 +1525,8 @@
    },
    {
     "reason": "audio:mostly_muted",
-    "n": 3,
-    "by_gate": 3
+    "n": 4,
+    "by_gate": 4
    },
    {
     "reason": "visual:extreme_gore",
@@ -1536,17 +1534,12 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
     "n": 1,
     "by_you": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
-    "n": 1,
-    "by_gate": 1
-   },
-   {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1556,9 +1549,14 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
+   },
+   {
+    "reason": "visual:alcohol_intoxicants",
+    "n": 1,
+    "by_gate": 1
    }
   ]
  },
