@@ -1,0 +1,76 @@
+{
+ "run_id": "49954837969",
+ "kind": "session",
+ "started": 1797472590.848002,
+ "ended": 1797473028.8555503,
+ "live": [
+  "IShowSpeed",
+  "JasonTheWeen",
+  "Lacy",
+  "Marlon",
+  "StableRonaldo"
+ ],
+ "recorded": [
+  "JasonTheWeen",
+  "Lacy",
+  "Marlon",
+  "StableRonaldo"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "IShowSpeed": {
+   "live": true,
+   "platform": "youtube",
+   "title": "irl stream in China 🇨🇳 (English Subtitles)",
+   "viewers": 0,
+   "error": null
+  },
+  "JasonTheWeen": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🔴BACK FROM UTAH🔴WE HERE PULL UP🔴YES WE LOST THE TOURNAMENT LOL!🔴MAIL?🔴EPICNESS🔴",
+   "viewers": 10708,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🎅 BIGGEST CHRISTMAS PO BOX OPENING 🎅 GIFTS FROM CHAT 🎅 COREMAS DAY 3 🎅 FAMILY FUED 🎅 MERRY CHRISTMAS 🎅 !CLIPPING",
+   "viewers": 11448,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "StableRonaldo": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🎄SMARTEST STREAMER ON TWITCH 🎄 COREMAS DAY 3🎄GOOD VIBES 🎄 IRL🎄JOIN 🎄 WE HERE 🎄[twitter/insta stableronaldo] !po !com !sub",
+   "viewers": 26588,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "Marlon": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🎄COREMAS DAY 3🎄FAMILY FEUD TIMEEE🎄",
+   "viewers": 2674,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

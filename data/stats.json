@@ -1,5 +1,5 @@
 {
- "generated": 1797471046.4358175,
+ "generated": 1797473140.498021,
  "counts": {
   "approved": 115,
   "rejected": 25
@@ -18,11 +18,11 @@
    "n": 2
   },
   {
-   "reason": "visual:alcohol_intoxicants",
+   "reason": "visual:gambling",
    "n": 1
   },
   {
-   "reason": "visual:gambling",
+   "reason": "visual:alcohol_intoxicants",
    "n": 1
   }
  ],
@@ -133,20 +133,20 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 29,
+   "sessions_live": 30,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "JasonTheWeen",
    "enabled": true,
-   "chunks": 58,
+   "chunks": 59,
    "highlight_chunks": 43,
    "approved": 6,
    "rejected": 3,
-   "sessions_live": 11,
+   "sessions_live": 12,
    "weight": 1.0,
-   "hit_rate": 10.3
+   "hit_rate": 10.2
   },
   {
    "name": "joebartolozzi",
@@ -173,22 +173,22 @@
   {
    "name": "Lacy",
    "enabled": true,
-   "chunks": 59,
-   "highlight_chunks": 34,
+   "chunks": 60,
+   "highlight_chunks": 35,
    "approved": 6,
    "rejected": 2,
-   "sessions_live": 42,
+   "sessions_live": 43,
    "weight": 1.0,
-   "hit_rate": 10.2
+   "hit_rate": 10.0
   },
   {
    "name": "Marlon",
    "enabled": true,
-   "chunks": 0,
+   "chunks": 1,
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 0,
+   "sessions_live": 1,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -239,13 +239,13 @@
   {
    "name": "StableRonaldo",
    "enabled": true,
-   "chunks": 54,
+   "chunks": 55,
    "highlight_chunks": 30,
    "approved": 1,
    "rejected": 2,
-   "sessions_live": 9,
+   "sessions_live": 10,
    "weight": 1.0,
-   "hit_rate": 1.9
+   "hit_rate": 1.8
   },
   {
    "name": "Syndicate",
@@ -388,14 +388,21 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "49946468855",
-  "started": 1797469243.863185,
-  "ended": 1797469662.9990044,
+  "run_id": "49954837969",
+  "started": 1797472590.848002,
+  "ended": 1797473028.8555503,
   "live": [
-   "Alanzoka"
+   "IShowSpeed",
+   "JasonTheWeen",
+   "Lacy",
+   "Marlon",
+   "StableRonaldo"
   ],
   "recorded": [
-   "Alanzoka"
+   "JasonTheWeen",
+   "Lacy",
+   "Marlon",
+   "StableRonaldo"
   ],
   "clips": [],
   "errors": [],
@@ -407,18 +414,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49152002356",
-   "started": 1797189400.8896134,
-   "ended": 1797189506.3595133,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "49163369433",
    "started": 1797195805.741243,
@@ -839,12 +834,32 @@
     "Alanzoka"
    ],
    "clips": []
+  },
+  {
+   "run_id": "49954837969",
+   "started": 1797472590.848002,
+   "ended": 1797473028.8555503,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "JasonTheWeen",
+    "Lacy",
+    "Marlon",
+    "StableRonaldo"
+   ],
+   "recorded": [
+    "JasonTheWeen",
+    "Lacy",
+    "Marlon",
+    "StableRonaldo"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
-   "pending": 62,
    "rejected": 26,
+   "pending": 62,
    "accepted": 10,
    "reedit": 4
   },
@@ -1527,17 +1542,12 @@
     "by_gate": 2
    },
    {
-    "reason": "visual:alcohol_intoxicants",
-    "n": 1,
-    "by_gate": 1
-   },
-   {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
     "n": 1,
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1547,9 +1557,14 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
+   },
+   {
+    "reason": "visual:alcohol_intoxicants",
+    "n": 1,
+    "by_gate": 1
    }
   ]
  },
