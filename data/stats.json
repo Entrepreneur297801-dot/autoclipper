@@ -1,7 +1,7 @@
 {
- "generated": 1797537516.1199172,
+ "generated": 1797538442.27033,
  "counts": {
-  "approved": 118,
+  "approved": 119,
   "rejected": 26
  },
  "rejections": [
@@ -18,11 +18,11 @@
    "n": 2
   },
   {
-   "reason": "visual:alcohol_intoxicants",
+   "reason": "visual:gambling",
    "n": 1
   },
   {
-   "reason": "visual:gambling",
+   "reason": "visual:alcohol_intoxicants",
    "n": 1
   }
  ],
@@ -382,7 +382,7 @@
   },
   {
    "day": "2026-12-17",
-   "approved": 3,
+   "approved": 4,
    "rejected": 1
   }
  ],
@@ -846,9 +846,9 @@
  "internal": {
   "triage": {
    "rejected": 26,
-   "pending": 65,
-   "reedit": 4,
-   "accepted": 10
+   "pending": 66,
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1076,8 +1076,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 73,
-    "approved": 73,
+    "clips": 74,
+    "approved": 74,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1143,15 +1143,15 @@
    },
    {
     "sub_niche": "fast-food-shift-wrong",
-    "clips": 8,
-    "approved": 8,
+    "clips": 9,
+    "approved": 9,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 1,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 12.5,
+    "accept_rate": 11.1,
     "approve_rate": 100.0
    },
    {
@@ -1418,14 +1418,14 @@
    },
    {
     "hour": 20,
-    "clips": 13,
-    "approved": 13,
+    "clips": 14,
+    "approved": 14,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 1,
     "posted": 0,
-    "score": 0.0,
+    "score": 0.1,
     "accept_rate": 0.0,
     "approve_rate": 100.0
    },
@@ -1485,8 +1485,8 @@
    },
    {
     "kind": "studio",
-    "clips": 73,
-    "approved": 73,
+    "clips": 74,
+    "approved": 74,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1529,17 +1529,12 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
     "n": 1,
     "by_you": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
-    "n": 1,
-    "by_gate": 1
-   },
-   {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
@@ -1549,9 +1544,14 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
+   },
+   {
+    "reason": "visual:alcohol_intoxicants",
+    "n": 1,
+    "by_gate": 1
    }
   ]
  },
