@@ -1,13 +1,13 @@
 {
- "generated": 1797545128.8150012,
+ "generated": 1797547704.543178,
  "counts": {
   "approved": 119,
-  "rejected": 26
+  "rejected": 27
  },
  "rejections": [
   {
    "reason": "visual:awrah_immodesty",
-   "n": 19
+   "n": 20
   },
   {
    "reason": "audio:mostly_muted",
@@ -96,24 +96,24 @@
   {
    "name": "emiru",
    "enabled": true,
-   "chunks": 15,
-   "highlight_chunks": 11,
+   "chunks": 16,
+   "highlight_chunks": 12,
    "approved": 0,
-   "rejected": 2,
-   "sessions_live": 15,
+   "rejected": 3,
+   "sessions_live": 16,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 45,
-   "highlight_chunks": 30,
+   "chunks": 46,
+   "highlight_chunks": 31,
    "approved": 2,
    "rejected": 1,
-   "sessions_live": 17,
+   "sessions_live": 18,
    "weight": 1.0,
-   "hit_rate": 4.4
+   "hit_rate": 4.3
   },
   {
    "name": "HutchMF",
@@ -217,11 +217,11 @@
   {
    "name": "sodapoppin",
    "enabled": true,
-   "chunks": 10,
-   "highlight_chunks": 8,
+   "chunks": 11,
+   "highlight_chunks": 9,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 32,
+   "sessions_live": 33,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -383,19 +383,23 @@
   {
    "day": "2026-12-17",
    "approved": 4,
-   "rejected": 1
+   "rejected": 2
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "50164750443",
-  "started": 1797543871.7900712,
-  "ended": 1797543977.3706908,
+  "run_id": "50175115716",
+  "started": 1797547333.8325212,
+  "ended": 1797547703.405544,
   "live": [
-   "NickEh30"
+   "emiru",
+   "hasanabi",
+   "sodapoppin"
   ],
   "recorded": [
-   "NickEh30"
+   "emiru",
+   "hasanabi",
+   "sodapoppin"
   ],
   "clips": [],
   "errors": [],
@@ -407,23 +411,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49569109803",
-   "started": 1797346636.5767877,
-   "ended": 1797347055.9497058,
-   "kind": "session",
-   "live": [
-    "CohhCarnage",
-    "HutchMF"
-   ],
-   "recorded": [
-    "CohhCarnage",
-    "HutchMF"
-   ],
-   "clips": [
-    616570366
-   ]
-  },
   {
    "run_id": "49592849427",
    "started": 1797353056.3688314,
@@ -844,14 +831,31 @@
     "NickEh30"
    ],
    "clips": []
+  },
+  {
+   "run_id": "50175115716",
+   "started": 1797547333.8325212,
+   "ended": 1797547703.405544,
+   "kind": "session",
+   "live": [
+    "emiru",
+    "hasanabi",
+    "sodapoppin"
+   ],
+   "recorded": [
+    "emiru",
+    "hasanabi",
+    "sodapoppin"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
-   "rejected": 26,
    "pending": 66,
-   "reedit": 4,
-   "accepted": 10
+   "rejected": 26,
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -921,9 +925,9 @@
    },
    {
     "streamer": "emiru",
-    "clips": 2,
+    "clips": 3,
     "approved": 0,
-    "rejected": 2,
+    "rejected": 3,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 0,
@@ -1092,16 +1096,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 58,
+    "clips": 59,
     "approved": 32,
-    "rejected": 26,
+    "rejected": 27,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.1,
-    "approve_rate": 55.2
+    "approve_rate": 54.2
    }
   ],
   "by_sub_niche": [
@@ -1211,16 +1215,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 58,
+    "clips": 59,
     "approved": 32,
-    "rejected": 26,
+    "rejected": 27,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.1,
-    "approve_rate": 55.2
+    "approve_rate": 54.2
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1447,16 +1451,16 @@
    },
    {
     "hour": 22,
-    "clips": 8,
+    "clips": 9,
     "approved": 6,
-    "rejected": 2,
+    "rejected": 3,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 4,
     "posted": 0,
     "score": 0.3,
     "accept_rate": 33.3,
-    "approve_rate": 75.0
+    "approve_rate": 66.7
    },
    {
     "hour": 23,
@@ -1475,16 +1479,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 58,
+    "clips": 59,
     "approved": 32,
-    "rejected": 26,
+    "rejected": 27,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.1,
-    "approve_rate": 55.2
+    "approve_rate": 54.2
    },
    {
     "kind": "studio",
@@ -1503,8 +1507,8 @@
   "by_rejection_reason": [
    {
     "reason": "visual:awrah_immodesty",
-    "n": 19,
-    "by_gate": 19
+    "n": 20,
+    "by_gate": 20
    },
    {
     "reason": "swipe_left",
@@ -1532,11 +1536,6 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
@@ -1547,12 +1546,17 @@
     "by_you": 1
    },
    {
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    }
