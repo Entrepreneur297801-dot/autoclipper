@@ -1,5 +1,5 @@
 {
- "generated": 1797619088.5830257,
+ "generated": 1797620505.4364312,
  "counts": {
   "approved": 122,
   "rejected": 29
@@ -41,22 +41,22 @@
   {
    "name": "Alanzoka",
    "enabled": true,
-   "chunks": 11,
+   "chunks": 12,
    "highlight_chunks": 10,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 11,
+   "sessions_live": 12,
    "weight": 1.0,
-   "hit_rate": 9.1
+   "hit_rate": 8.3
   },
   {
    "name": "AuronPlay",
    "enabled": true,
-   "chunks": 5,
+   "chunks": 6,
    "highlight_chunks": 1,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 5,
+   "sessions_live": 6,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -162,11 +162,11 @@
   {
    "name": "KaiCenat",
    "enabled": true,
-   "chunks": 4,
+   "chunks": 6,
    "highlight_chunks": 2,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 4,
+   "sessions_live": 5,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -228,11 +228,11 @@
   {
    "name": "Squeezie",
    "enabled": true,
-   "chunks": 1,
+   "chunks": 2,
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 1,
+   "sessions_live": 2,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -388,15 +388,20 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50340837653",
-  "started": 1797612184.6781173,
-  "ended": 1797612597.4633496,
+  "run_id": "50364992386",
+  "started": 1797619963.1407292,
+  "ended": 1797620393.1586268,
   "live": [
-   "Tfue",
-   "sodapoppin"
+   "Alanzoka",
+   "AuronPlay",
+   "KaiCenat",
+   "Squeezie"
   ],
   "recorded": [
-   "Tfue"
+   "Alanzoka",
+   "AuronPlay",
+   "KaiCenat",
+   "Squeezie"
   ],
   "clips": [],
   "errors": [],
@@ -408,19 +413,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49836759730",
-   "started": 1797435978.0800238,
-   "ended": 1797436083.5254385,
-   "kind": "session",
-   "live": [
-    "NickEh30"
-   ],
-   "recorded": [
-    "NickEh30"
-   ],
-   "clips": []
-  },
   {
    "run_id": "49850101298",
    "started": 1797439596.700378,
@@ -838,14 +830,33 @@
     "Tfue"
    ],
    "clips": []
+  },
+  {
+   "run_id": "50364992386",
+   "started": 1797619963.1407292,
+   "ended": 1797620393.1586268,
+   "kind": "session",
+   "live": [
+    "Alanzoka",
+    "AuronPlay",
+    "KaiCenat",
+    "Squeezie"
+   ],
+   "recorded": [
+    "Alanzoka",
+    "AuronPlay",
+    "KaiCenat",
+    "Squeezie"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
-   "pending": 69,
    "rejected": 26,
-   "accepted": 10,
-   "reedit": 4
+   "pending": 69,
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1524,19 +1535,24 @@
     "by_you": 6
    },
    {
-    "reason": "#Badstorywriting, #Badstyle",
-    "n": 4,
-    "by_you": 4
-   },
-   {
     "reason": "audio:mostly_muted",
     "n": 4,
     "by_gate": 4
    },
    {
+    "reason": "#Badstorywriting, #Badstyle",
+    "n": 4,
+    "by_you": 4
+   },
+   {
     "reason": "visual:extreme_gore",
     "n": 2,
     "by_gate": 2
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
    },
    {
     "reason": "visual:alcohol_intoxicants",
@@ -1549,17 +1565,12 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
     "n": 1,
     "by_you": 1
    }

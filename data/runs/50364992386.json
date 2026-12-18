@@ -1,0 +1,75 @@
+{
+ "run_id": "50364992386",
+ "kind": "session",
+ "started": 1797619963.1407292,
+ "ended": 1797620393.1586268,
+ "live": [
+  "Alanzoka",
+  "AuronPlay",
+  "KaiCenat",
+  "Squeezie"
+ ],
+ "recorded": [
+  "Alanzoka",
+  "AuronPlay",
+  "KaiCenat",
+  "Squeezie"
+ ],
+ "clips": [],
+ "skipped_candidates": 2,
+ "streamers": {
+  "ohnePixel": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Alanzoka": {
+   "live": true,
+   "platform": "twitch",
+   "title": "ÚLTIMA LIVE DO ANO! Jogos com os amigos e terminar super metroid!",
+   "viewers": 8105,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "AuronPlay": {
+   "live": true,
+   "platform": "twitch",
+   "title": "CARRERITAS con IMANTADOOOOO en el ESPACIOOOOO: STAR WARS: Galactic Racer #Publi",
+   "viewers": 12463,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "Squeezie": {
+   "live": true,
+   "platform": "twitch",
+   "title": "Le premier match de nos joueurs Valorant ! - M8 vs BBL - Project Blender #M8WIN",
+   "viewers": 37997,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "KaiCenat": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🎄BUILDING A TREEHOUSE WITH AMP AGAIN🎄CLICK HERE🎄DAY 1/7🎄",
+   "viewers": 32294,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
