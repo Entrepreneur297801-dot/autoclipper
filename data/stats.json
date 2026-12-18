@@ -1,5 +1,5 @@
 {
- "generated": 1797576019.16883,
+ "generated": 1797577387.3016496,
  "counts": {
   "approved": 120,
   "rejected": 28
@@ -177,7 +177,7 @@
    "highlight_chunks": 35,
    "approved": 6,
    "rejected": 2,
-   "sessions_live": 45,
+   "sessions_live": 46,
    "weight": 1.0,
    "hit_rate": 9.8
   },
@@ -388,21 +388,13 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50220052657",
-  "started": 1797565858.887952,
-  "ended": 1797566280.1350079,
+  "run_id": "50244408534",
+  "started": 1797577281.0297534,
+  "ended": 1797577386.858436,
   "live": [
-   "CaseOh",
-   "NickEh30",
-   "TheBurntPeanut",
-   "xQc"
+   "Lacy"
   ],
-  "recorded": [
-   "CaseOh",
-   "NickEh30",
-   "TheBurntPeanut",
-   "xQc"
-  ],
+  "recorded": [],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -413,19 +405,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49682160538",
-   "started": 1797380411.2288318,
-   "ended": 1797380827.7325056,
-   "kind": "session",
-   "live": [
-    "Alanzoka"
-   ],
-   "recorded": [
-    "Alanzoka"
-   ],
-   "clips": []
-  },
   {
    "run_id": "49712656708",
    "started": 1797392821.8292127,
@@ -855,6 +834,17 @@
     "TheBurntPeanut",
     "xQc"
    ],
+   "clips": []
+  },
+  {
+   "run_id": "50244408534",
+   "started": 1797577281.0297534,
+   "ended": 1797577386.858436,
+   "kind": "session",
+   "live": [
+    "Lacy"
+   ],
+   "recorded": [],
    "clips": []
   }
  ],
