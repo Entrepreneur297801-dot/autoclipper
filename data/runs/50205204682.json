@@ -1,0 +1,76 @@
+{
+ "run_id": "50205204682",
+ "kind": "session",
+ "started": 1797559035.4502316,
+ "ended": 1797559455.9025505,
+ "live": [
+  "IShowSpeed",
+  "JasonTheWeen",
+  "Lacy",
+  "Marlon",
+  "StableRonaldo"
+ ],
+ "recorded": [
+  "JasonTheWeen",
+  "Lacy",
+  "Marlon",
+  "StableRonaldo"
+ ],
+ "clips": [],
+ "skipped_candidates": 3,
+ "streamers": {
+  "IShowSpeed": {
+   "live": true,
+   "platform": "youtube",
+   "title": "irl stream in China 🇨🇳 (English Subtitles)",
+   "viewers": 0,
+   "error": null
+  },
+  "JasonTheWeen": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🔴COREMAS🔴DOOMSDAY TONIGHT🔴NO SPOILERS PLS🔴IRL🔴NEW SOUNDBOARD🔴LETS GOOO🔴EPICNESS🔴",
+   "viewers": 10513,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "twitch",
+   "title": "❄️ COREMAS DAY 4 ❄️ SPECIAL GUEST ❄️ HANGING WITH THE GUYS ❄️  CORE BASKETBALL GAME TOMORROW ❄️ CHRISTMAS SPIRIT ❄️ !CLIPPING",
+   "viewers": 12342,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "StableRonaldo": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🟥CORE X RUG 🟥COREMAS 🟥IM SICK🟥 REALLY SICK🟥POWERING THROUGH 🟥 I LOVE YOU 🟥 [twitter/insta stableronaldo] !po !com !sub",
+   "viewers": 26816,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "Marlon": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🎄 COREMAS DAY 4 🎄 SANTA RUG'S SPECIAL CHALLENGES 🎅 | !snap !discord !pobox !core | YOUNGLA CODE MARLON FOR 15% OFF",
+   "viewers": 3109,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

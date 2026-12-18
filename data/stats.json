@@ -1,5 +1,5 @@
 {
- "generated": 1797558327.7038715,
+ "generated": 1797559579.0077114,
  "counts": {
   "approved": 119,
   "rejected": 28
@@ -18,11 +18,11 @@
    "n": 2
   },
   {
-   "reason": "visual:gambling",
+   "reason": "visual:alcohol_intoxicants",
    "n": 1
   },
   {
-   "reason": "visual:alcohol_intoxicants",
+   "reason": "visual:gambling",
    "n": 1
   }
  ],
@@ -133,20 +133,20 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 31,
+   "sessions_live": 32,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "JasonTheWeen",
    "enabled": true,
-   "chunks": 59,
+   "chunks": 60,
    "highlight_chunks": 43,
    "approved": 6,
    "rejected": 3,
-   "sessions_live": 12,
+   "sessions_live": 13,
    "weight": 1.0,
-   "hit_rate": 10.2
+   "hit_rate": 10.0
   },
   {
    "name": "joebartolozzi",
@@ -173,22 +173,22 @@
   {
    "name": "Lacy",
    "enabled": true,
-   "chunks": 60,
+   "chunks": 61,
    "highlight_chunks": 35,
    "approved": 6,
    "rejected": 2,
-   "sessions_live": 44,
+   "sessions_live": 45,
    "weight": 1.0,
-   "hit_rate": 10.0
+   "hit_rate": 9.8
   },
   {
    "name": "Marlon",
    "enabled": true,
-   "chunks": 1,
-   "highlight_chunks": 0,
+   "chunks": 2,
+   "highlight_chunks": 1,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 1,
+   "sessions_live": 2,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -239,11 +239,11 @@
   {
    "name": "StableRonaldo",
    "enabled": true,
-   "chunks": 55,
+   "chunks": 56,
    "highlight_chunks": 30,
    "approved": 1,
    "rejected": 2,
-   "sessions_live": 10,
+   "sessions_live": 11,
    "weight": 1.0,
    "hit_rate": 1.8
   },
@@ -388,14 +388,21 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50197140173",
-  "started": 1797555610.5110497,
-  "ended": 1797556027.1312873,
+  "run_id": "50205204682",
+  "started": 1797559035.4502316,
+  "ended": 1797559455.9025505,
   "live": [
-   "Alanzoka"
+   "IShowSpeed",
+   "JasonTheWeen",
+   "Lacy",
+   "Marlon",
+   "StableRonaldo"
   ],
   "recorded": [
-   "Alanzoka"
+   "JasonTheWeen",
+   "Lacy",
+   "Marlon",
+   "StableRonaldo"
   ],
   "clips": [],
   "errors": [],
@@ -407,19 +414,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49638994031",
-   "started": 1797366312.405476,
-   "ended": 1797366418.0034904,
-   "kind": "session",
-   "live": [
-    "HutchMF"
-   ],
-   "recorded": [
-    "HutchMF"
-   ],
-   "clips": []
-  },
   {
    "run_id": "49662031306",
    "started": 1797373335.7626166,
@@ -844,14 +838,34 @@
     "Alanzoka"
    ],
    "clips": []
+  },
+  {
+   "run_id": "50205204682",
+   "started": 1797559035.4502316,
+   "ended": 1797559455.9025505,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "JasonTheWeen",
+    "Lacy",
+    "Marlon",
+    "StableRonaldo"
+   ],
+   "recorded": [
+    "JasonTheWeen",
+    "Lacy",
+    "Marlon",
+    "StableRonaldo"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 26,
    "pending": 66,
-   "accepted": 10,
-   "reedit": 4
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1517,14 +1531,14 @@
     "by_you": 6
    },
    {
-    "reason": "#Badstorywriting, #Badstyle",
-    "n": 4,
-    "by_you": 4
-   },
-   {
     "reason": "audio:mostly_muted",
     "n": 4,
     "by_gate": 4
+   },
+   {
+    "reason": "#Badstorywriting, #Badstyle",
+    "n": 4,
+    "by_you": 4
    },
    {
     "reason": "visual:extreme_gore",
@@ -1532,17 +1546,12 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    },
    {
-    "reason": "visual:gambling",
+    "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
    },
@@ -1552,9 +1561,14 @@
     "by_you": 1
    },
    {
-    "reason": "visual:alcohol_intoxicants",
+    "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
+   },
+   {
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "n": 1,
+    "by_you": 1
    }
   ]
  },
