@@ -1,7 +1,7 @@
 {
- "generated": 1797559579.0077114,
+ "generated": 1797560645.824577,
  "counts": {
-  "approved": 119,
+  "approved": 120,
   "rejected": 28
  },
  "rejections": [
@@ -316,11 +316,6 @@
  ],
  "daily": [
   {
-   "day": "2026-12-04",
-   "approved": 4,
-   "rejected": 1
-  },
-  {
    "day": "2026-12-05",
    "approved": 4,
    "rejected": 1
@@ -384,6 +379,11 @@
    "day": "2026-12-17",
    "approved": 4,
    "rejected": 3
+  },
+  {
+   "day": "2026-12-18",
+   "approved": 1,
+   "rejected": 0
   }
  ],
  "social": [],
@@ -862,10 +862,10 @@
  ],
  "internal": {
   "triage": {
+   "pending": 67,
    "rejected": 26,
-   "pending": 66,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1093,15 +1093,15 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 74,
-    "approved": 74,
+    "clips": 75,
+    "approved": 75,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 1.4,
+    "accept_rate": 1.3,
     "approve_rate": 100.0
    },
    {
@@ -1134,8 +1134,8 @@
    },
    {
     "sub_niche": "brookhaven-neighbor-feud",
-    "clips": 8,
-    "approved": 8,
+    "clips": 9,
+    "approved": 9,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1292,8 +1292,8 @@
    },
    {
     "hour": 2,
-    "clips": 7,
-    "approved": 7,
+    "clips": 8,
+    "approved": 8,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1502,15 +1502,15 @@
    },
    {
     "kind": "studio",
-    "clips": 74,
-    "approved": 74,
+    "clips": 75,
+    "approved": 75,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 1.4,
+    "accept_rate": 1.3,
     "approve_rate": 100.0
    }
   ],
@@ -1531,24 +1531,19 @@
     "by_you": 6
    },
    {
-    "reason": "audio:mostly_muted",
-    "n": 4,
-    "by_gate": 4
-   },
-   {
     "reason": "#Badstorywriting, #Badstyle",
     "n": 4,
     "by_you": 4
    },
    {
+    "reason": "audio:mostly_muted",
+    "n": 4,
+    "by_gate": 4
+   },
+   {
     "reason": "visual:extreme_gore",
     "n": 2,
     "by_gate": 2
-   },
-   {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
    },
    {
     "reason": "visual:alcohol_intoxicants",
@@ -1561,12 +1556,17 @@
     "by_you": 1
    },
    {
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    }
