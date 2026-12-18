@@ -1,0 +1,60 @@
+{
+ "run_id": "50197140173",
+ "kind": "session",
+ "started": 1797555610.5110497,
+ "ended": 1797556027.1312873,
+ "live": [
+  "Alanzoka"
+ ],
+ "recorded": [
+  "Alanzoka"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "AuronPlay": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "ohnePixel": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Squeezie": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "KaiCenat": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Alanzoka": {
+   "live": true,
+   "platform": "twitch",
+   "title": "jogo com os amigos ja foi agora tentando terminar super metroid no snes",
+   "viewers": 6014,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
