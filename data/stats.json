@@ -1,5 +1,5 @@
 {
- "generated": 1797622596.2102134,
+ "generated": 1797623436.1987185,
  "counts": {
   "approved": 122,
   "rejected": 29
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 33,
+   "sessions_live": 34,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -177,7 +177,7 @@
    "highlight_chunks": 35,
    "approved": 6,
    "rejected": 2,
-   "sessions_live": 47,
+   "sessions_live": 48,
    "weight": 1.0,
    "hit_rate": 9.8
   },
@@ -388,21 +388,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50364992386",
-  "started": 1797619963.1407292,
-  "ended": 1797620393.1586268,
+  "run_id": "50375105114",
+  "started": 1797623330.3019636,
+  "ended": 1797623435.8785534,
   "live": [
-   "Alanzoka",
-   "AuronPlay",
-   "KaiCenat",
-   "Squeezie"
+   "IShowSpeed",
+   "Lacy"
   ],
-  "recorded": [
-   "Alanzoka",
-   "AuronPlay",
-   "KaiCenat",
-   "Squeezie"
-  ],
+  "recorded": [],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -413,17 +406,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49850101298",
-   "started": 1797439596.700378,
-   "ended": 1797439702.254844,
-   "kind": "session",
-   "live": [
-    "sodapoppin"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "49900839573",
    "started": 1797454039.9355087,
@@ -848,6 +830,18 @@
     "KaiCenat",
     "Squeezie"
    ],
+   "clips": []
+  },
+  {
+   "run_id": "50375105114",
+   "started": 1797623330.3019636,
+   "ended": 1797623435.8785534,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy"
+   ],
+   "recorded": [],
    "clips": []
   }
  ],
