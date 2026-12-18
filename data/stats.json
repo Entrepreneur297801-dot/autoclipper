@@ -1,5 +1,5 @@
 {
- "generated": 1797633118.8757007,
+ "generated": 1797634131.2376137,
  "counts": {
   "approved": 124,
   "rejected": 29
@@ -96,22 +96,22 @@
   {
    "name": "emiru",
    "enabled": true,
-   "chunks": 16,
-   "highlight_chunks": 12,
+   "chunks": 18,
+   "highlight_chunks": 13,
    "approved": 0,
    "rejected": 3,
-   "sessions_live": 16,
+   "sessions_live": 17,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 46,
+   "chunks": 47,
    "highlight_chunks": 31,
    "approved": 2,
    "rejected": 1,
-   "sessions_live": 18,
+   "sessions_live": 19,
    "weight": 1.0,
    "hit_rate": 4.3
   },
@@ -217,11 +217,11 @@
   {
    "name": "sodapoppin",
    "enabled": true,
-   "chunks": 11,
-   "highlight_chunks": 9,
+   "chunks": 12,
+   "highlight_chunks": 10,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 35,
+   "sessions_live": 36,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 22,
+   "chunks": 23,
    "highlight_chunks": 8,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 21,
+   "sessions_live": 22,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -388,18 +388,20 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50393985878",
-  "started": 1797630090.2535825,
-  "ended": 1797630510.7218218,
+  "run_id": "50403309633",
+  "started": 1797633599.6319954,
+  "ended": 1797634020.050989,
   "live": [
-   "NickEh30",
-   "TheBurntPeanut",
-   "joebartolozzi"
+   "Tfue",
+   "emiru",
+   "hasanabi",
+   "sodapoppin"
   ],
   "recorded": [
-   "NickEh30",
-   "TheBurntPeanut",
-   "joebartolozzi"
+   "Tfue",
+   "emiru",
+   "hasanabi",
+   "sodapoppin"
   ],
   "clips": [],
   "errors": [],
@@ -411,25 +413,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49923097011",
-   "started": 1797460849.1962514,
-   "ended": 1797461271.8166666,
-   "kind": "session",
-   "live": [
-    "emiru",
-    "hasanabi",
-    "sodapoppin",
-    "zackrawrr"
-   ],
-   "recorded": [
-    "emiru",
-    "hasanabi",
-    "sodapoppin",
-    "zackrawrr"
-   ],
-   "clips": []
-  },
   {
    "run_id": "49946468855",
    "started": 1797469243.863185,
@@ -850,6 +833,25 @@
     "NickEh30",
     "TheBurntPeanut",
     "joebartolozzi"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "50403309633",
+   "started": 1797633599.6319954,
+   "ended": 1797634020.050989,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "emiru",
+    "hasanabi",
+    "sodapoppin"
+   ],
+   "recorded": [
+    "Tfue",
+    "emiru",
+    "hasanabi",
+    "sodapoppin"
    ],
    "clips": []
   }

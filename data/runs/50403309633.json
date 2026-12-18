@@ -1,0 +1,75 @@
+{
+ "run_id": "50403309633",
+ "kind": "session",
+ "started": 1797633599.6319954,
+ "ended": 1797634020.050989,
+ "live": [
+  "Tfue",
+  "emiru",
+  "hasanabi",
+  "sodapoppin"
+ ],
+ "recorded": [
+  "Tfue",
+  "emiru",
+  "hasanabi",
+  "sodapoppin"
+ ],
+ "clips": [],
+ "skipped_candidates": 2,
+ "streamers": {
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🗽KLEIN/11 GETS DARK W DOXXING🗽AMFEST-CHUDFEST🗽HOGWATCH EPSTEIN🗽MILITARY OPERATION AGAINST CUBA?🗽ISRAELI HONEYPOT?🗽HOLIDAY HASSY 🗽",
+   "viewers": 38138,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "twitch",
+   "title": "Alt time, raid logging, pvp a joke | !merch !podcast !gamersupps !starforge !youtube",
+   "viewers": 16066,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "ICON SKIN?!? WIPE HYPE?!?!",
+   "viewers": 12672,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "HELLO :3 🩵🎁 CHRISTMAS COSPLAY!! :D 🩵🎁 HANGING OUT -> REACTS -> VARIETY GAMING 🩵🎁 GTA VI & POE2 🩵🎁 7TV PAINT GIVEAWAYS 🩵🎁 @EMIRU247",
+   "viewers": 14295,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
