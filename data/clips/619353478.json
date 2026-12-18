@@ -1,0 +1,258 @@
+{
+ "id": 619353478,
+ "parent_id": null,
+ "streamer": null,
+ "platform": "studio",
+ "session_id": null,
+ "start_ts": null,
+ "end_ts": null,
+ "peak_ts": null,
+ "score": 0.0,
+ "audio_z": null,
+ "chat_z": null,
+ "peak_type": "story",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "flags": {}
+ },
+ "transcript": "Three... two... one... everything goes wrong. Detention starts in three... two... one. NO talking! I only sneezed in class! New rule: no sneezing. No blinking. No breathing loudly! Sir, your mustache just fell into your coffee. The principal had been locked in detention himself, by his own rules. New rule: nobody saw that! New rule: the principal stays after class!",
+ "mutes": null,
+ "traits": {
+  "final_duration": 31.47,
+  "hour_utc": 20,
+  "shots": 8,
+  "language": "en"
+ },
+ "render_spec": {
+  "layout": "vertical",
+  "captions": true
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1797624948.4816122,
+ "updated": 1797625087.3505592,
+ "posted": 0,
+ "source_url": null,
+ "source_start": null,
+ "source_end": null,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/619353478.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/619353478.jpg",
+ "run_id": null,
+ "kind": "studio",
+ "channel": "roblox-stories",
+ "sub_niche": "strict-detention-chaos",
+ "platform_label": "AI Studio",
+ "source_channel": null,
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/619353478_1.m4a",
+   "plan": [
+    {
+     "t": 0.1,
+     "sound": "boom"
+    },
+    {
+     "t": 3.8,
+     "sound": "whoosh"
+    },
+    {
+     "t": 17.4,
+     "sound": "whoosh"
+    },
+    {
+     "t": 20.67,
+     "sound": "whoosh"
+    },
+    {
+     "t": 27.97,
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/619353478_2.m4a",
+   "plan": [
+    {
+     "t": 0.1,
+     "sound": "bonk"
+    },
+    {
+     "t": 3.8,
+     "sound": "whoosh"
+    },
+    {
+     "t": 11.43,
+     "sound": "bonk"
+    },
+    {
+     "t": 16.8,
+     "sound": "oof"
+    },
+    {
+     "t": 20.67,
+     "sound": "whoosh"
+    },
+    {
+     "t": 25.43,
+     "sound": "bonk"
+    },
+    {
+     "t": 27.37,
+     "sound": "oof"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/619353478_3.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "gasp"
+    },
+    {
+     "t": 3.55,
+     "sound": "gasp"
+    },
+    {
+     "t": 16.8,
+     "sound": "applause"
+    },
+    {
+     "t": 20.42,
+     "sound": "gasp"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/619353478_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/619353478_5.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 3.8,
+     "sound": "whoosh"
+    },
+    {
+     "t": 8.9,
+     "sound": "bonk"
+    },
+    {
+     "t": 16.8,
+     "sound": "applause"
+    },
+    {
+     "t": 20.67,
+     "sound": "whoosh"
+    },
+    {
+     "t": 25.43,
+     "sound": "bonk"
+    },
+    {
+     "t": 27.37,
+     "sound": "applause"
+    },
+    {
+     "t": 29.57,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "studio",
+  "techniques": [
+   "shake",
+   "still",
+   "zoom_in"
+  ],
+  "shots": 8,
+  "gap": 0.22,
+  "intensity": 1.0,
+  "captions": true
+ },
+ "ml_score": 0.0602,
+ "queue": null,
+ "mute_terms": null,
+ "halal_review": null,
+ "studio": {
+  "title": "Strictest Principal In Roblox",
+  "logline": "A super strict principal runs detention, and every rule he makes backfires on him.",
+  "hook": "Three... two... one... everything goes wrong.",
+  "subniche_name": "Strict Roblox Detention Chaos",
+  "variables": {
+   "hook_style": "countdown",
+   "archetype": "strict_teacher",
+   "escalation_speed": "medium",
+   "twist_timing": "middle",
+   "voice_energy": "hyper",
+   "ending": "role_reversal"
+  },
+  "provider": "builtin",
+  "image_source": [
+   "offline"
+  ],
+  "voice_engine": [
+   "edge-tts"
+  ],
+  "characters": [
+   "Narrator",
+   "Noob",
+   "Principal Stern",
+   "Max"
+  ],
+  "shots": 8,
+  "dropped_shots": [],
+  "assets_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/shots.json",
+  "script_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/script.json",
+  "asset_prefix": "studio_assets/619353478",
+  "asset_urls": {
+   "img00.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/img00.jpg",
+   "voice00.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/voice00.mp3",
+   "img01.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/img01.jpg",
+   "voice01.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/voice01.mp3",
+   "img02.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/img02.jpg",
+   "voice02.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/voice02.mp3",
+   "img03.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/img03.jpg",
+   "voice03.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/voice03.mp3",
+   "img04.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/img04.jpg",
+   "voice04.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/voice04.mp3",
+   "img05.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/img05.jpg",
+   "voice05.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/voice05.mp3",
+   "img06.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/img06.jpg",
+   "voice06.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/voice06.mp3",
+   "img07.jpg": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/img07.jpg",
+   "voice07.mp3": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/voice07.mp3",
+   "script.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/script.json",
+   "shots.json": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/studio_assets/619353478/shots.json"
+  }
+ }
+}
