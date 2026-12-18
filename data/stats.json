@@ -1,5 +1,5 @@
 {
- "generated": 1797627845.428337,
+ "generated": 1797630620.5036771,
  "counts": {
   "approved": 124,
   "rejected": 29
@@ -151,11 +151,11 @@
   {
    "name": "joebartolozzi",
    "enabled": true,
-   "chunks": 14,
+   "chunks": 15,
    "highlight_chunks": 11,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 7,
+   "sessions_live": 8,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 125,
+   "chunks": 126,
    "highlight_chunks": 12,
    "approved": 0,
    "rejected": 2,
-   "sessions_live": 57,
+   "sessions_live": 58,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -272,11 +272,11 @@
   {
    "name": "TheBurntPeanut",
    "enabled": true,
-   "chunks": 8,
-   "highlight_chunks": 7,
+   "chunks": 9,
+   "highlight_chunks": 8,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 8,
+   "sessions_live": 9,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -388,20 +388,20 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50384017855",
-  "started": 1797626515.4410052,
-  "ended": 1797626937.6437645,
+  "run_id": "50393985878",
+  "started": 1797630090.2535825,
+  "ended": 1797630510.7218218,
   "live": [
-   "Agent00",
-   "HutchMF"
+   "NickEh30",
+   "TheBurntPeanut",
+   "joebartolozzi"
   ],
   "recorded": [
-   "Agent00",
-   "HutchMF"
+   "NickEh30",
+   "TheBurntPeanut",
+   "joebartolozzi"
   ],
-  "clips": [
-   619369155
-  ],
+  "clips": [],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.12",
@@ -411,21 +411,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49912175038",
-   "started": 1797457523.7381709,
-   "ended": 1797457885.160808,
-   "kind": "session",
-   "live": [
-    "NickEh30",
-    "joebartolozzi"
-   ],
-   "recorded": [
-    "NickEh30",
-    "joebartolozzi"
-   ],
-   "clips": []
-  },
   {
    "run_id": "49923097011",
    "started": 1797460849.1962514,
@@ -850,14 +835,31 @@
    "clips": [
     619369155
    ]
+  },
+  {
+   "run_id": "50393985878",
+   "started": 1797630090.2535825,
+   "ended": 1797630510.7218218,
+   "kind": "session",
+   "live": [
+    "NickEh30",
+    "TheBurntPeanut",
+    "joebartolozzi"
+   ],
+   "recorded": [
+    "NickEh30",
+    "TheBurntPeanut",
+    "joebartolozzi"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
-   "pending": 71,
    "rejected": 26,
-   "accepted": 10,
-   "reedit": 4
+   "pending": 71,
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1536,19 +1538,24 @@
     "by_you": 6
    },
    {
-    "reason": "#Badstorywriting, #Badstyle",
-    "n": 4,
-    "by_you": 4
-   },
-   {
     "reason": "audio:mostly_muted",
     "n": 4,
     "by_gate": 4
    },
    {
+    "reason": "#Badstorywriting, #Badstyle",
+    "n": 4,
+    "by_you": 4
+   },
+   {
     "reason": "visual:extreme_gore",
     "n": 2,
     "by_gate": 2
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
    },
    {
     "reason": "visual:alcohol_intoxicants",
@@ -1561,17 +1568,12 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
     "n": 1,
     "by_you": 1
    }
