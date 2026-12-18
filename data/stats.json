@@ -1,13 +1,13 @@
 {
- "generated": 1797609814.447971,
+ "generated": 1797612599.6341445,
  "counts": {
   "approved": 122,
-  "rejected": 28
+  "rejected": 29
  },
  "rejections": [
   {
    "reason": "visual:awrah_immodesty",
-   "n": 20
+   "n": 21
   },
   {
    "reason": "audio:mostly_muted",
@@ -221,7 +221,7 @@
    "highlight_chunks": 9,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 34,
+   "sessions_live": 35,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 21,
-   "highlight_chunks": 7,
+   "chunks": 22,
+   "highlight_chunks": 8,
    "approved": 0,
-   "rejected": 0,
-   "sessions_live": 20,
+   "rejected": 1,
+   "sessions_live": 21,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -383,19 +383,20 @@
   {
    "day": "2026-12-18",
    "approved": 3,
-   "rejected": 0
+   "rejected": 1
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "50329356626",
-  "started": 1797608604.7062256,
-  "ended": 1797608710.2723763,
+  "run_id": "50340837653",
+  "started": 1797612184.6781173,
+  "ended": 1797612597.4633496,
   "live": [
-   "NickEh30"
+   "Tfue",
+   "sodapoppin"
   ],
   "recorded": [
-   "NickEh30"
+   "Tfue"
   ],
   "clips": [],
   "errors": [],
@@ -407,21 +408,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49825495556",
-   "started": 1797432921.6733649,
-   "ended": 1797433360.9024973,
-   "kind": "session",
-   "live": [
-    "CohhCarnage",
-    "HutchMF"
-   ],
-   "recorded": [
-    "CohhCarnage",
-    "HutchMF"
-   ],
-   "clips": []
-  },
   {
    "run_id": "49836759730",
    "started": 1797435978.0800238,
@@ -838,6 +824,20 @@
     "NickEh30"
    ],
    "clips": []
+  },
+  {
+   "run_id": "50340837653",
+   "started": 1797612184.6781173,
+   "ended": 1797612597.4633496,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "sodapoppin"
+   ],
+   "recorded": [
+    "Tfue"
+   ],
+   "clips": []
   }
  ],
  "internal": {
@@ -1044,6 +1044,19 @@
     "approve_rate": 33.3
    },
    {
+    "streamer": "Tfue",
+    "clips": 1,
+    "approved": 0,
+    "rejected": 1,
+    "quarantined": 0,
+    "accepted": 0,
+    "swiped_left": 0,
+    "posted": 0,
+    "score": null,
+    "accept_rate": null,
+    "approve_rate": 0.0
+   },
+   {
     "streamer": "xQc",
     "clips": 1,
     "approved": 1,
@@ -1086,16 +1099,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 60,
+    "clips": 61,
     "approved": 32,
-    "rejected": 28,
+    "rejected": 29,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.1,
-    "approve_rate": 53.3
+    "approve_rate": 52.5
    }
   ],
   "by_sub_niche": [
@@ -1205,16 +1218,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 60,
+    "clips": 61,
     "approved": 32,
-    "rejected": 28,
+    "rejected": 29,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.1,
-    "approve_rate": 53.3
+    "approve_rate": 52.5
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1402,16 +1415,16 @@
    },
    {
     "hour": 16,
-    "clips": 1,
+    "clips": 2,
     "approved": 1,
-    "rejected": 0,
+    "rejected": 1,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 0,
     "posted": 0,
     "score": 0.1,
     "accept_rate": 0.0,
-    "approve_rate": 100.0
+    "approve_rate": 50.0
    },
    {
     "hour": 20,
@@ -1469,16 +1482,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 60,
+    "clips": 61,
     "approved": 32,
-    "rejected": 28,
+    "rejected": 29,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 28.1,
-    "approve_rate": 53.3
+    "approve_rate": 52.5
    },
    {
     "kind": "studio",
@@ -1497,8 +1510,8 @@
   "by_rejection_reason": [
    {
     "reason": "visual:awrah_immodesty",
-    "n": 20,
-    "by_gate": 20
+    "n": 21,
+    "by_gate": 21
    },
    {
     "reason": "swipe_left",
