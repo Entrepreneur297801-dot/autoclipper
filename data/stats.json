@@ -1,7 +1,7 @@
 {
- "generated": 1797625603.728892,
+ "generated": 1797627366.4812417,
  "counts": {
-  "approved": 123,
+  "approved": 124,
   "rejected": 29
  },
  "rejections": [
@@ -30,13 +30,13 @@
   {
    "name": "Agent00",
    "enabled": true,
-   "chunks": 6,
-   "highlight_chunks": 5,
+   "chunks": 7,
+   "highlight_chunks": 6,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 6,
+   "sessions_live": 7,
    "weight": 1.0,
-   "hit_rate": 16.7
+   "hit_rate": 14.3
   },
   {
    "name": "Alanzoka",
@@ -118,13 +118,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 35,
-   "highlight_chunks": 23,
-   "approved": 6,
+   "chunks": 36,
+   "highlight_chunks": 24,
+   "approved": 7,
    "rejected": 2,
-   "sessions_live": 19,
+   "sessions_live": 20,
    "weight": 1.0,
-   "hit_rate": 17.1
+   "hit_rate": 19.4
   },
   {
    "name": "IShowSpeed",
@@ -382,21 +382,26 @@
   },
   {
    "day": "2026-12-18",
-   "approved": 4,
+   "approved": 5,
    "rejected": 1
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "50375105114",
-  "started": 1797623330.3019636,
-  "ended": 1797623435.8785534,
+  "run_id": "50384017855",
+  "started": 1797626515.4410052,
+  "ended": 1797626937.6437645,
   "live": [
-   "IShowSpeed",
-   "Lacy"
+   "Agent00",
+   "HutchMF"
   ],
-  "recorded": [],
-  "clips": [],
+  "recorded": [
+   "Agent00",
+   "HutchMF"
+  ],
+  "clips": [
+   619369155
+  ],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.12",
@@ -406,21 +411,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49900839573",
-   "started": 1797454039.9355087,
-   "ended": 1797454467.8559484,
-   "kind": "session",
-   "live": [
-    "Agent00",
-    "HutchMF"
-   ],
-   "recorded": [
-    "Agent00",
-    "HutchMF"
-   ],
-   "clips": []
-  },
   {
    "run_id": "49912175038",
    "started": 1797457523.7381709,
@@ -843,12 +833,29 @@
    ],
    "recorded": [],
    "clips": []
+  },
+  {
+   "run_id": "50384017855",
+   "started": 1797626515.4410052,
+   "ended": 1797626937.6437645,
+   "kind": "session",
+   "live": [
+    "Agent00",
+    "HutchMF"
+   ],
+   "recorded": [
+    "Agent00",
+    "HutchMF"
+   ],
+   "clips": [
+    619369155
+   ]
   }
  ],
  "internal": {
   "triage": {
    "rejected": 26,
-   "pending": 70,
+   "pending": 71,
    "reedit": 4,
    "accepted": 10
   },
@@ -946,16 +953,16 @@
    },
    {
     "streamer": "HutchMF",
-    "clips": 8,
-    "approved": 6,
+    "clips": 9,
+    "approved": 7,
     "rejected": 2,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 3,
     "posted": 0,
     "score": 0.3,
-    "accept_rate": 33.3,
-    "approve_rate": 75.0
+    "accept_rate": 28.6,
+    "approve_rate": 77.8
    },
    {
     "streamer": "JasonTheWeen",
@@ -1104,16 +1111,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 61,
-    "approved": 32,
+    "clips": 62,
+    "approved": 33,
     "rejected": 29,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 28.1,
-    "approve_rate": 52.5
+    "accept_rate": 27.3,
+    "approve_rate": 53.2
    }
   ],
   "by_sub_niche": [
@@ -1223,16 +1230,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 61,
-    "approved": 32,
+    "clips": 62,
+    "approved": 33,
     "rejected": 29,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 28.1,
-    "approve_rate": 52.5
+    "accept_rate": 27.3,
+    "approve_rate": 53.2
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1433,8 +1440,8 @@
    },
    {
     "hour": 20,
-    "clips": 15,
-    "approved": 15,
+    "clips": 16,
+    "approved": 16,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1487,16 +1494,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 61,
-    "approved": 32,
+    "clips": 62,
+    "approved": 33,
     "rejected": 29,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 28.1,
-    "approve_rate": 52.5
+    "accept_rate": 27.3,
+    "approve_rate": 53.2
    },
    {
     "kind": "studio",

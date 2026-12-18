@@ -1,0 +1,234 @@
+{
+ "id": 619369155,
+ "parent_id": null,
+ "streamer": "HutchMF",
+ "platform": "twitch",
+ "session_id": "HutchMF-twitch-20261218204158",
+ "start_ts": 1797626519.0,
+ "end_ts": 1797626547.0,
+ "peak_ts": 1797626520.0,
+ "score": 4.1399325161572955,
+ "audio_z": 1.0282323360443115,
+ "chat_z": 2.8713000442589056,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 183.1,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "low_confidence": [],
+  "muted_fraction": 0.357,
+  "music_windows": 20,
+  "music_fraction": 0.351,
+  "muted_words": 0,
+  "elapsed_s": 201.1
+ },
+ "transcript": "Come on boys",
+ "mutes": [],
+ "traits": {
+  "streamer": "HutchMF",
+  "platform": "twitch",
+  "platform_label": "Twitch",
+  "score": 4.14,
+  "peak_type": "chat",
+  "hour_utc": 20,
+  "duration": 60.0,
+  "audio_z": 1.03,
+  "chat_z": 2.87,
+  "final_duration": 21.74,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 0,
+  "muted_fraction": 0.357
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0,
+  "punch_windows": [],
+  "punch_zoom": 1.28,
+  "focus": null
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1797626612.7529464,
+ "updated": 1797626837.1619973,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/619369155.mp4",
+ "source_start": 1797626519.0,
+ "source_end": 1797626577.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/619369155.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/619369155.jpg",
+ "run_id": "50384017855",
+ "kind": "stream",
+ "channel": "main",
+ "sub_niche": null,
+ "platform_label": "Twitch",
+ "source_channel": "hutchmf",
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/619369155_1.m4a",
+   "plan": [
+    {
+     "t": 1.7,
+     "sound": "boom"
+    },
+    {
+     "t": 9.34,
+     "sound": "boom"
+    },
+    {
+     "t": 11.94,
+     "sound": "boom"
+    },
+    {
+     "t": 18.44,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/619369155_2.m4a",
+   "plan": [
+    {
+     "t": 1.7,
+     "sound": "bonk"
+    },
+    {
+     "t": 9.34,
+     "sound": "bonk"
+    },
+    {
+     "t": 11.94,
+     "sound": "bonk"
+    },
+    {
+     "t": 18.44,
+     "sound": "bonk"
+    },
+    {
+     "t": 19.84,
+     "sound": "oof"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/619369155_3.m4a",
+   "plan": [
+    {
+     "t": 1.35,
+     "sound": "gasp"
+    },
+    {
+     "t": 8.99,
+     "sound": "gasp"
+    },
+    {
+     "t": 11.59,
+     "sound": "gasp"
+    },
+    {
+     "t": 18.09,
+     "sound": "gasp"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/619369155_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 1.7,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/619369155_5.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 1.7,
+     "sound": "bonk"
+    },
+    {
+     "t": 9.34,
+     "sound": "boom"
+    },
+    {
+     "t": 11.94,
+     "sound": "bonk"
+    },
+    {
+     "t": 18.44,
+     "sound": "boom"
+    },
+    {
+     "t": 19.84,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "proven",
+  "techniques": [
+   "jumpcut_soft"
+  ],
+  "pieces": 2,
+  "removed_seconds": 6.26,
+  "punch_ins": 0,
+  "freezes": 0,
+  "focus": null
+ },
+ "ml_score": 0.2769,
+ "queue": null,
+ "mute_terms": [],
+ "halal_review": null,
+ "studio": null
+}
