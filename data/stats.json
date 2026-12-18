@@ -1,5 +1,5 @@
 {
- "generated": 1797565049.4127607,
+ "generated": 1797566393.0056093,
  "counts": {
   "approved": 120,
   "rejected": 28
@@ -63,13 +63,13 @@
   {
    "name": "CaseOh",
    "enabled": true,
-   "chunks": 35,
-   "highlight_chunks": 13,
+   "chunks": 36,
+   "highlight_chunks": 14,
    "approved": 3,
    "rejected": 3,
-   "sessions_live": 12,
+   "sessions_live": 13,
    "weight": 1.0,
-   "hit_rate": 8.6
+   "hit_rate": 8.3
   },
   {
    "name": "Cinna",
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 121,
+   "chunks": 123,
    "highlight_chunks": 12,
    "approved": 0,
    "rejected": 2,
-   "sessions_live": 54,
+   "sessions_live": 55,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -272,24 +272,24 @@
   {
    "name": "TheBurntPeanut",
    "enabled": true,
-   "chunks": 7,
-   "highlight_chunks": 6,
+   "chunks": 8,
+   "highlight_chunks": 7,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 7,
+   "sessions_live": 8,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "xQc",
    "enabled": true,
-   "chunks": 12,
+   "chunks": 13,
    "highlight_chunks": 10,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 12,
+   "sessions_live": 13,
    "weight": 1.0,
-   "hit_rate": 8.3
+   "hit_rate": 7.7
   },
   {
    "name": "zackrawrr",
@@ -388,21 +388,20 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50205204682",
-  "started": 1797559035.4502316,
-  "ended": 1797559455.9025505,
+  "run_id": "50220052657",
+  "started": 1797565858.887952,
+  "ended": 1797566280.1350079,
   "live": [
-   "IShowSpeed",
-   "JasonTheWeen",
-   "Lacy",
-   "Marlon",
-   "StableRonaldo"
+   "CaseOh",
+   "NickEh30",
+   "TheBurntPeanut",
+   "xQc"
   ],
   "recorded": [
-   "JasonTheWeen",
-   "Lacy",
-   "Marlon",
-   "StableRonaldo"
+   "CaseOh",
+   "NickEh30",
+   "TheBurntPeanut",
+   "xQc"
   ],
   "clips": [],
   "errors": [],
@@ -414,26 +413,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49662031306",
-   "started": 1797373335.7626166,
-   "ended": 1797373751.581426,
-   "kind": "session",
-   "live": [
-    "Tfue",
-    "emiru",
-    "hasanabi",
-    "sodapoppin",
-    "zackrawrr"
-   ],
-   "recorded": [
-    "Tfue",
-    "emiru",
-    "hasanabi",
-    "zackrawrr"
-   ],
-   "clips": []
-  },
   {
    "run_id": "49682160538",
    "started": 1797380411.2288318,
@@ -856,6 +835,25 @@
     "Lacy",
     "Marlon",
     "StableRonaldo"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "50220052657",
+   "started": 1797565858.887952,
+   "ended": 1797566280.1350079,
+   "kind": "session",
+   "live": [
+    "CaseOh",
+    "NickEh30",
+    "TheBurntPeanut",
+    "xQc"
+   ],
+   "recorded": [
+    "CaseOh",
+    "NickEh30",
+    "TheBurntPeanut",
+    "xQc"
    ],
    "clips": []
   }
