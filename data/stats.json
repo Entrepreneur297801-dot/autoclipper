@@ -1,7 +1,7 @@
 {
- "generated": 1797690174.8732505,
+ "generated": 1797691579.4285934,
  "counts": {
-  "approved": 127,
+  "approved": 128,
   "rejected": 29
  },
  "rejections": [
@@ -85,13 +85,13 @@
   {
    "name": "CohhCarnage",
    "enabled": true,
-   "chunks": 12,
-   "highlight_chunks": 11,
-   "approved": 0,
+   "chunks": 13,
+   "highlight_chunks": 12,
+   "approved": 1,
    "rejected": 1,
-   "sessions_live": 12,
+   "sessions_live": 13,
    "weight": 1.0,
-   "hit_rate": 0.0
+   "hit_rate": 7.7
   },
   {
    "name": "emiru",
@@ -382,20 +382,21 @@
   },
   {
    "day": "2026-12-19",
-   "approved": 3,
+   "approved": 4,
    "rejected": 0
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "50494535429",
-  "started": 1797687884.2023568,
-  "ended": 1797687989.6443026,
+  "run_id": "50499913963",
+  "started": 1797691138.9601119,
+  "ended": 1797691577.5254173,
   "live": [
-   "IShowSpeed",
-   "Lacy"
+   "CohhCarnage"
   ],
-  "recorded": [],
+  "recorded": [
+   "CohhCarnage"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -406,17 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50105337115",
-   "started": 1797526159.4458249,
-   "ended": 1797526265.1270409,
-   "kind": "session",
-   "live": [
-    "sodapoppin"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "50130351260",
    "started": 1797533433.7839644,
@@ -837,12 +827,25 @@
    ],
    "recorded": [],
    "clips": []
+  },
+  {
+   "run_id": "50499913963",
+   "started": 1797691138.9601119,
+   "ended": 1797691577.5254173,
+   "kind": "session",
+   "live": [
+    "CohhCarnage"
+   ],
+   "recorded": [
+    "CohhCarnage"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "rejected": 26,
-   "pending": 74,
+   "pending": 75,
    "reedit": 4,
    "accepted": 10
   },
@@ -901,16 +904,16 @@
    },
    {
     "streamer": "CohhCarnage",
-    "clips": 1,
-    "approved": 0,
+    "clips": 2,
+    "approved": 1,
     "rejected": 1,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 0,
     "posted": 0,
-    "score": null,
-    "accept_rate": null,
-    "approve_rate": 0.0
+    "score": 0.3,
+    "accept_rate": 0.0,
+    "approve_rate": 50.0
    },
    {
     "streamer": "emiru",
@@ -1098,16 +1101,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 62,
-    "approved": 33,
+    "clips": 63,
+    "approved": 34,
     "rejected": 29,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 27.3,
-    "approve_rate": 53.2
+    "accept_rate": 26.5,
+    "approve_rate": 54.0
    }
   ],
   "by_sub_niche": [
@@ -1217,16 +1220,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 62,
-    "approved": 33,
+    "clips": 63,
+    "approved": 34,
     "rejected": 29,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 27.3,
-    "approve_rate": 53.2
+    "accept_rate": 26.5,
+    "approve_rate": 54.0
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1388,8 +1391,8 @@
    },
    {
     "hour": 14,
-    "clips": 13,
-    "approved": 12,
+    "clips": 14,
+    "approved": 13,
     "rejected": 1,
     "quarantined": 0,
     "accepted": 0,
@@ -1397,7 +1400,7 @@
     "posted": 0,
     "score": 0.1,
     "accept_rate": 0.0,
-    "approve_rate": 92.3
+    "approve_rate": 92.9
    },
    {
     "hour": 15,
@@ -1481,16 +1484,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 62,
-    "approved": 33,
+    "clips": 63,
+    "approved": 34,
     "rejected": 29,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
-    "accept_rate": 27.3,
-    "approve_rate": 53.2
+    "accept_rate": 26.5,
+    "approve_rate": 54.0
    },
    {
     "kind": "studio",
