@@ -1,0 +1,76 @@
+{
+ "run_id": "50428353489",
+ "kind": "session",
+ "started": 1797645408.0204535,
+ "ended": 1797645849.8563874,
+ "live": [
+  "IShowSpeed",
+  "JasonTheWeen",
+  "Lacy",
+  "Marlon",
+  "StableRonaldo"
+ ],
+ "recorded": [
+  "JasonTheWeen",
+  "Lacy",
+  "Marlon",
+  "StableRonaldo"
+ ],
+ "clips": [],
+ "skipped_candidates": 3,
+ "streamers": {
+  "IShowSpeed": {
+   "live": true,
+   "platform": "youtube",
+   "title": "irl stream in Japan 🇯🇵",
+   "viewers": 0,
+   "error": null
+  },
+  "JasonTheWeen": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🔴GAME DAY🔴CORE VS PROS🔴BASKETBALL GAME🔴DROPPING 30🔴",
+   "viewers": 11064,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🏀 CORE PROFESSIONAL BASKETBALL GAME 🏀 COREMAS 🏀 COACHING MY TEAM TO VICTORY 🏀 !CLIPPING",
+   "viewers": 12967,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "StableRonaldo": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🏆CORE BASKETBALL CHAMPIONSHIP🏆 SCORING 100 🏆 WE HERE🏆WHITE ROOM 10 DAYS 🏆 [twitter/insta stableronaldo] !po !com !sub",
+   "viewers": 29541,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Marlon": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🏀 CORE BOYS BASKETBALL SEMI-PRO DEBUT GAME 🏀 COREMAS DAY 5 🎄 | !snap !discord !pobox !core | YOUNGLA CODE MARLON FOR 15% OFF",
+   "viewers": 2685,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

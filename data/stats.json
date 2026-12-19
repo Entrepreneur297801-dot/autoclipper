@@ -1,5 +1,5 @@
 {
- "generated": 1797644725.358031,
+ "generated": 1797645957.1971047,
  "counts": {
   "approved": 124,
   "rejected": 29
@@ -133,20 +133,20 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 34,
+   "sessions_live": 35,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "JasonTheWeen",
    "enabled": true,
-   "chunks": 60,
-   "highlight_chunks": 43,
+   "chunks": 61,
+   "highlight_chunks": 44,
    "approved": 6,
    "rejected": 3,
-   "sessions_live": 13,
+   "sessions_live": 14,
    "weight": 1.0,
-   "hit_rate": 10.0
+   "hit_rate": 9.8
   },
   {
    "name": "joebartolozzi",
@@ -173,22 +173,22 @@
   {
    "name": "Lacy",
    "enabled": true,
-   "chunks": 61,
-   "highlight_chunks": 35,
+   "chunks": 62,
+   "highlight_chunks": 36,
    "approved": 6,
    "rejected": 2,
-   "sessions_live": 48,
+   "sessions_live": 49,
    "weight": 1.0,
-   "hit_rate": 9.8
+   "hit_rate": 9.7
   },
   {
    "name": "Marlon",
    "enabled": true,
-   "chunks": 2,
-   "highlight_chunks": 1,
+   "chunks": 4,
+   "highlight_chunks": 2,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 2,
+   "sessions_live": 3,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -239,13 +239,13 @@
   {
    "name": "StableRonaldo",
    "enabled": true,
-   "chunks": 56,
-   "highlight_chunks": 30,
+   "chunks": 58,
+   "highlight_chunks": 31,
    "approved": 1,
    "rejected": 2,
-   "sessions_live": 11,
+   "sessions_live": 12,
    "weight": 1.0,
-   "hit_rate": 1.8
+   "hit_rate": 1.7
   },
   {
    "name": "Syndicate",
@@ -388,14 +388,21 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50421961188",
-  "started": 1797641999.4970794,
-  "ended": 1797642423.7552083,
+  "run_id": "50428353489",
+  "started": 1797645408.0204535,
+  "ended": 1797645849.8563874,
   "live": [
-   "KaiCenat"
+   "IShowSpeed",
+   "JasonTheWeen",
+   "Lacy",
+   "Marlon",
+   "StableRonaldo"
   ],
   "recorded": [
-   "KaiCenat"
+   "JasonTheWeen",
+   "Lacy",
+   "Marlon",
+   "StableRonaldo"
   ],
   "clips": [],
   "errors": [],
@@ -407,26 +414,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49954837969",
-   "started": 1797472590.848002,
-   "ended": 1797473028.8555503,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "JasonTheWeen",
-    "Lacy",
-    "Marlon",
-    "StableRonaldo"
-   ],
-   "recorded": [
-    "JasonTheWeen",
-    "Lacy",
-    "Marlon",
-    "StableRonaldo"
-   ],
-   "clips": []
-  },
   {
    "run_id": "49970070641",
    "started": 1797479131.0783854,
@@ -846,6 +833,26 @@
    ],
    "recorded": [
     "KaiCenat"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "50428353489",
+   "started": 1797645408.0204535,
+   "ended": 1797645849.8563874,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "JasonTheWeen",
+    "Lacy",
+    "Marlon",
+    "StableRonaldo"
+   ],
+   "recorded": [
+    "JasonTheWeen",
+    "Lacy",
+    "Marlon",
+    "StableRonaldo"
    ],
    "clips": []
   }
