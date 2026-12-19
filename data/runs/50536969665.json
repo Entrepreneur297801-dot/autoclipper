@@ -1,0 +1,60 @@
+{
+ "run_id": "50536969665",
+ "kind": "session",
+ "started": 1797712800.1052566,
+ "ended": 1797713218.485381,
+ "live": [
+  "HutchMF"
+ ],
+ "recorded": [
+  "HutchMF"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Agent00": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Zerkaa": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Syndicate": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CohhCarnage": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "HutchMF": {
+   "live": true,
+   "platform": "twitch",
+   "title": "Delta Force Streamer Rumble — Finals #DFPartner",
+   "viewers": 7405,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

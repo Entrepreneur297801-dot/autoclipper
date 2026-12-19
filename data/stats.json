@@ -1,5 +1,5 @@
 {
- "generated": 1797711797.7917235,
+ "generated": 1797713357.3627715,
  "counts": {
   "approved": 129,
   "rejected": 29
@@ -118,13 +118,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 36,
-   "highlight_chunks": 24,
+   "chunks": 37,
+   "highlight_chunks": 25,
    "approved": 7,
    "rejected": 2,
-   "sessions_live": 20,
+   "sessions_live": 21,
    "weight": 1.0,
-   "hit_rate": 19.4
+   "hit_rate": 18.9
   },
   {
    "name": "IShowSpeed",
@@ -388,14 +388,15 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50530895335",
-  "started": 1797709179.427237,
-  "ended": 1797709284.9126925,
+  "run_id": "50536969665",
+  "started": 1797712800.1052566,
+  "ended": 1797713218.485381,
   "live": [
-   "IShowSpeed",
-   "Lacy"
+   "HutchMF"
   ],
-  "recorded": [],
+  "recorded": [
+   "HutchMF"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -406,19 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50164750443",
-   "started": 1797543871.7900712,
-   "ended": 1797543977.3706908,
-   "kind": "session",
-   "live": [
-    "NickEh30"
-   ],
-   "recorded": [
-    "NickEh30"
-   ],
-   "clips": []
-  },
   {
    "run_id": "50175115716",
    "started": 1797547333.8325212,
@@ -832,6 +820,19 @@
     "Lacy"
    ],
    "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "50536969665",
+   "started": 1797712800.1052566,
+   "ended": 1797713218.485381,
+   "kind": "session",
+   "live": [
+    "HutchMF"
+   ],
+   "recorded": [
+    "HutchMF"
+   ],
    "clips": []
   }
  ],
