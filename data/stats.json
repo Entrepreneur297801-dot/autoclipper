@@ -1,7 +1,7 @@
 {
- "generated": 1797666862.8017836,
+ "generated": 1797668372.1471667,
  "counts": {
-  "approved": 125,
+  "approved": 126,
   "rejected": 29
  },
  "rejections": [
@@ -382,7 +382,7 @@
   },
   {
    "day": "2026-12-19",
-   "approved": 1,
+   "approved": 2,
    "rejected": 0
   }
  ],
@@ -844,10 +844,10 @@
  ],
  "internal": {
   "triage": {
-   "pending": 72,
    "rejected": 26,
-   "accepted": 10,
-   "reedit": 4
+   "pending": 73,
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1088,15 +1088,15 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 79,
-    "approved": 79,
+    "clips": 80,
+    "approved": 80,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 1.3,
+    "accept_rate": 1.2,
     "approve_rate": 100.0
    },
    {
@@ -1142,8 +1142,8 @@
    },
    {
     "sub_niche": "fake-bacon-hair-millionaire",
-    "clips": 8,
-    "approved": 8,
+    "clips": 9,
+    "approved": 9,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1339,8 +1339,8 @@
    },
    {
     "hour": 8,
-    "clips": 8,
-    "approved": 8,
+    "clips": 9,
+    "approved": 9,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1497,15 +1497,15 @@
    },
    {
     "kind": "studio",
-    "clips": 79,
-    "approved": 79,
+    "clips": 80,
+    "approved": 80,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 1.3,
+    "accept_rate": 1.2,
     "approve_rate": 100.0
    }
   ],
@@ -1526,19 +1526,24 @@
     "by_you": 6
    },
    {
-    "reason": "#Badstorywriting, #Badstyle",
-    "n": 4,
-    "by_you": 4
-   },
-   {
     "reason": "audio:mostly_muted",
     "n": 4,
     "by_gate": 4
    },
    {
+    "reason": "#Badstorywriting, #Badstyle",
+    "n": 4,
+    "by_you": 4
+   },
+   {
     "reason": "visual:extreme_gore",
     "n": 2,
     "by_gate": 2
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
    },
    {
     "reason": "visual:alcohol_intoxicants",
@@ -1551,17 +1556,12 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
     "n": 1,
     "by_you": 1
    }
