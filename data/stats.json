@@ -1,13 +1,13 @@
 {
- "generated": 1797718993.379179,
+ "generated": 1797720265.2398095,
  "counts": {
   "approved": 129,
-  "rejected": 29
+  "rejected": 30
  },
  "rejections": [
   {
    "reason": "visual:awrah_immodesty",
-   "n": 21
+   "n": 22
   },
   {
    "reason": "audio:mostly_muted",
@@ -107,13 +107,13 @@
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 47,
+   "chunks": 48,
    "highlight_chunks": 31,
    "approved": 2,
    "rejected": 1,
-   "sessions_live": 19,
+   "sessions_live": 20,
    "weight": 1.0,
-   "hit_rate": 4.3
+   "hit_rate": 4.2
   },
   {
    "name": "HutchMF",
@@ -217,11 +217,11 @@
   {
    "name": "sodapoppin",
    "enabled": true,
-   "chunks": 12,
+   "chunks": 13,
    "highlight_chunks": 10,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 38,
+   "sessions_live": 39,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 24,
+   "chunks": 25,
    "highlight_chunks": 8,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 23,
+   "sessions_live": 24,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -294,13 +294,13 @@
   {
    "name": "zackrawrr",
    "enabled": true,
-   "chunks": 39,
-   "highlight_chunks": 23,
+   "chunks": 40,
+   "highlight_chunks": 24,
    "approved": 4,
-   "rejected": 1,
-   "sessions_live": 14,
+   "rejected": 2,
+   "sessions_live": 15,
    "weight": 1.0,
-   "hit_rate": 10.3
+   "hit_rate": 10.0
   },
   {
    "name": "Zerkaa",
@@ -383,25 +383,29 @@
   {
    "day": "2026-12-19",
    "approved": 5,
-   "rejected": 0
+   "rejected": 1
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "50542696169",
-  "started": 1797716222.3994322,
-  "ended": 1797716645.5491264,
+  "run_id": "50548713922",
+  "started": 1797719843.3178344,
+  "ended": 1797720262.8561227,
   "live": [
-   "NickEh30",
-   "joebartolozzi",
-   "xQc"
+   "Tfue",
+   "hasanabi",
+   "sodapoppin",
+   "zackrawrr"
   ],
   "recorded": [
-   "NickEh30",
-   "joebartolozzi",
-   "xQc"
+   "Tfue",
+   "hasanabi",
+   "sodapoppin",
+   "zackrawrr"
   ],
-  "clips": [],
+  "clips": [
+   620302434
+  ],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.12",
@@ -411,19 +415,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50184749704",
-   "started": 1797550701.5164874,
-   "ended": 1797551126.408776,
-   "kind": "session",
-   "live": [
-    "Cinna"
-   ],
-   "recorded": [
-    "Cinna"
-   ],
-   "clips": []
-  },
   {
    "run_id": "50197140173",
    "started": 1797555610.5110497,
@@ -838,6 +829,27 @@
     "xQc"
    ],
    "clips": []
+  },
+  {
+   "run_id": "50548713922",
+   "started": 1797719843.3178344,
+   "ended": 1797720262.8561227,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "hasanabi",
+    "sodapoppin",
+    "zackrawrr"
+   ],
+   "recorded": [
+    "Tfue",
+    "hasanabi",
+    "sodapoppin",
+    "zackrawrr"
+   ],
+   "clips": [
+    620302434
+   ]
   }
  ],
  "internal": {
@@ -1071,16 +1083,16 @@
    },
    {
     "streamer": "zackrawrr",
-    "clips": 5,
+    "clips": 6,
     "approved": 4,
-    "rejected": 1,
+    "rejected": 2,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 2,
     "posted": 0,
     "score": 0.3,
     "accept_rate": 25.0,
-    "approve_rate": 80.0
+    "approve_rate": 66.7
    }
   ],
   "by_source_platform": [
@@ -1099,16 +1111,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 63,
+    "clips": 64,
     "approved": 34,
-    "rejected": 29,
+    "rejected": 30,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 26.5,
-    "approve_rate": 54.0
+    "approve_rate": 53.1
    }
   ],
   "by_sub_niche": [
@@ -1218,16 +1230,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 63,
+    "clips": 64,
     "approved": 34,
-    "rejected": 29,
+    "rejected": 30,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 26.5,
-    "approve_rate": 54.0
+    "approve_rate": 53.1
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1454,16 +1466,16 @@
    },
    {
     "hour": 22,
-    "clips": 9,
+    "clips": 10,
     "approved": 6,
-    "rejected": 3,
+    "rejected": 4,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 4,
     "posted": 0,
     "score": 0.3,
     "accept_rate": 33.3,
-    "approve_rate": 66.7
+    "approve_rate": 60.0
    },
    {
     "hour": 23,
@@ -1482,16 +1494,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 63,
+    "clips": 64,
     "approved": 34,
-    "rejected": 29,
+    "rejected": 30,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.4,
     "accept_rate": 26.5,
-    "approve_rate": 54.0
+    "approve_rate": 53.1
    },
    {
     "kind": "studio",
@@ -1510,8 +1522,8 @@
   "by_rejection_reason": [
    {
     "reason": "visual:awrah_immodesty",
-    "n": 21,
-    "by_gate": 21
+    "n": 22,
+    "by_gate": 22
    },
    {
     "reason": "swipe_left",

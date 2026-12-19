@@ -1,0 +1,77 @@
+{
+ "run_id": "50548713922",
+ "kind": "session",
+ "started": 1797719843.3178344,
+ "ended": 1797720262.8561227,
+ "live": [
+  "Tfue",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "recorded": [
+  "Tfue",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "clips": [
+  620302434
+ ],
+ "skipped_candidates": 1,
+ "streamers": {
+  "emiru": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "zackrawrr": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[DROPS ON] UNBANNED VIBECODING ROACH SOULS+FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP| @asmongold247",
+   "viewers": 42180,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🗽LUIGI DECISION🗽AMFEST-CHUDFEST🗽HOGWATCH EPSTEIN🗽HOLIDAY HASSY 🗽",
+   "viewers": 26829,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "twitch",
+   "title": "vow of never complaining ever again game is perfect | !merch !podcast !gamersupps !starforge !youtube",
+   "viewers": 14094,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "I GOT AN ICON SKIN!!! (DROPS ON)",
+   "viewers": 11404,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
