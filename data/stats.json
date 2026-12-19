@@ -1,5 +1,5 @@
 {
- "generated": 1797707521.107352,
+ "generated": 1797709285.2300415,
  "counts": {
   "approved": 128,
   "rejected": 29
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 37,
+   "sessions_live": 38,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -177,7 +177,7 @@
    "highlight_chunks": 36,
    "approved": 6,
    "rejected": 2,
-   "sessions_live": 51,
+   "sessions_live": 52,
    "weight": 1.0,
    "hit_rate": 9.7
   },
@@ -388,11 +388,12 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50512483903",
-  "started": 1797698562.966403,
-  "ended": 1797698668.4214334,
+  "run_id": "50530895335",
+  "started": 1797709179.427237,
+  "ended": 1797709284.9126925,
   "live": [
-   "sodapoppin"
+   "IShowSpeed",
+   "Lacy"
   ],
   "recorded": [],
   "clips": [],
@@ -405,21 +406,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50153226155",
-   "started": 1797540287.0436273,
-   "ended": 1797540708.6113605,
-   "kind": "session",
-   "live": [
-    "Agent00",
-    "HutchMF"
-   ],
-   "recorded": [
-    "Agent00",
-    "HutchMF"
-   ],
-   "clips": []
-  },
   {
    "run_id": "50164750443",
    "started": 1797543871.7900712,
@@ -832,6 +818,18 @@
    "kind": "session",
    "live": [
     "sodapoppin"
+   ],
+   "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "50530895335",
+   "started": 1797709179.427237,
+   "ended": 1797709284.9126925,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy"
    ],
    "recorded": [],
    "clips": []
