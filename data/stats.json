@@ -1,5 +1,5 @@
 {
- "generated": 1797640741.9994454,
+ "generated": 1797642604.522053,
  "counts": {
   "approved": 124,
   "rejected": 29
@@ -162,11 +162,11 @@
   {
    "name": "KaiCenat",
    "enabled": true,
-   "chunks": 6,
-   "highlight_chunks": 2,
+   "chunks": 7,
+   "highlight_chunks": 3,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 5,
+   "sessions_live": 6,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -388,20 +388,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50403309633",
-  "started": 1797633599.6319954,
-  "ended": 1797634020.050989,
+  "run_id": "50421961188",
+  "started": 1797641999.4970794,
+  "ended": 1797642423.7552083,
   "live": [
-   "Tfue",
-   "emiru",
-   "hasanabi",
-   "sodapoppin"
+   "KaiCenat"
   ],
   "recorded": [
-   "Tfue",
-   "emiru",
-   "hasanabi",
-   "sodapoppin"
+   "KaiCenat"
   ],
   "clips": [],
   "errors": [],
@@ -413,19 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49946468855",
-   "started": 1797469243.863185,
-   "ended": 1797469662.9990044,
-   "kind": "session",
-   "live": [
-    "Alanzoka"
-   ],
-   "recorded": [
-    "Alanzoka"
-   ],
-   "clips": []
-  },
   {
    "run_id": "49954837969",
    "started": 1797472590.848002,
@@ -852,6 +833,19 @@
     "emiru",
     "hasanabi",
     "sodapoppin"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "50421961188",
+   "started": 1797641999.4970794,
+   "ended": 1797642423.7552083,
+   "kind": "session",
+   "live": [
+    "KaiCenat"
+   ],
+   "recorded": [
+    "KaiCenat"
    ],
    "clips": []
   }
