@@ -1,5 +1,5 @@
 {
- "generated": 1797651054.3045878,
+ "generated": 1797652451.3128302,
  "counts": {
   "approved": 125,
   "rejected": 29
@@ -63,13 +63,13 @@
   {
    "name": "CaseOh",
    "enabled": true,
-   "chunks": 36,
+   "chunks": 37,
    "highlight_chunks": 14,
    "approved": 3,
    "rejected": 3,
-   "sessions_live": 13,
+   "sessions_live": 14,
    "weight": 1.0,
-   "hit_rate": 8.3
+   "hit_rate": 8.1
   },
   {
    "name": "Cinna",
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 126,
+   "chunks": 127,
    "highlight_chunks": 12,
    "approved": 0,
    "rejected": 2,
-   "sessions_live": 58,
+   "sessions_live": 59,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -272,11 +272,11 @@
   {
    "name": "TheBurntPeanut",
    "enabled": true,
-   "chunks": 9,
-   "highlight_chunks": 8,
+   "chunks": 10,
+   "highlight_chunks": 9,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 9,
+   "sessions_live": 10,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -388,21 +388,18 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50428353489",
-  "started": 1797645408.0204535,
-  "ended": 1797645849.8563874,
+  "run_id": "50439269287",
+  "started": 1797651921.4598029,
+  "ended": 1797652353.4284482,
   "live": [
-   "IShowSpeed",
-   "JasonTheWeen",
-   "Lacy",
-   "Marlon",
-   "StableRonaldo"
+   "CaseOh",
+   "NickEh30",
+   "TheBurntPeanut"
   ],
   "recorded": [
-   "JasonTheWeen",
-   "Lacy",
-   "Marlon",
-   "StableRonaldo"
+   "CaseOh",
+   "NickEh30",
+   "TheBurntPeanut"
   ],
   "clips": [],
   "errors": [],
@@ -414,25 +411,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "49970070641",
-   "started": 1797479131.0783854,
-   "ended": 1797479558.5996299,
-   "kind": "session",
-   "live": [
-    "CaseOh",
-    "NickEh30",
-    "TheBurntPeanut",
-    "xQc"
-   ],
-   "recorded": [
-    "CaseOh",
-    "NickEh30",
-    "TheBurntPeanut",
-    "xQc"
-   ],
-   "clips": []
-  },
   {
    "run_id": "49978803578",
    "started": 1797483084.61579,
@@ -855,14 +833,31 @@
     "StableRonaldo"
    ],
    "clips": []
+  },
+  {
+   "run_id": "50439269287",
+   "started": 1797651921.4598029,
+   "ended": 1797652353.4284482,
+   "kind": "session",
+   "live": [
+    "CaseOh",
+    "NickEh30",
+    "TheBurntPeanut"
+   ],
+   "recorded": [
+    "CaseOh",
+    "NickEh30",
+    "TheBurntPeanut"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
-   "pending": 72,
    "rejected": 26,
-   "accepted": 10,
-   "reedit": 4
+   "pending": 72,
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1541,19 +1536,24 @@
     "by_you": 6
    },
    {
-    "reason": "#Badstorywriting, #Badstyle",
-    "n": 4,
-    "by_you": 4
-   },
-   {
     "reason": "audio:mostly_muted",
     "n": 4,
     "by_gate": 4
    },
    {
+    "reason": "#Badstorywriting, #Badstyle",
+    "n": 4,
+    "by_you": 4
+   },
+   {
     "reason": "visual:extreme_gore",
     "n": 2,
     "by_gate": 2
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
    },
    {
     "reason": "visual:alcohol_intoxicants",
@@ -1566,17 +1566,12 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
     "n": 1,
     "by_you": 1
    }
