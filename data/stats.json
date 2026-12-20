@@ -1,5 +1,5 @@
 {
- "generated": 1797802586.7609787,
+ "generated": 1797803642.5582051,
  "counts": {
   "approved": 135,
   "rejected": 30
@@ -151,11 +151,11 @@
   {
    "name": "joebartolozzi",
    "enabled": true,
-   "chunks": 16,
+   "chunks": 17,
    "highlight_chunks": 11,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 9,
+   "sessions_live": 10,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 133,
+   "chunks": 134,
    "highlight_chunks": 12,
    "approved": 0,
    "rejected": 2,
-   "sessions_live": 65,
+   "sessions_live": 66,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -388,21 +388,18 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50679036782",
-  "started": 1797800361.0356314,
-  "ended": 1797800794.8018434,
+  "run_id": "50684652562",
+  "started": 1797803536.7554057,
+  "ended": 1797803642.1761694,
   "live": [
-   "Agent00",
-   "CohhCarnage",
-   "HutchMF"
+   "NickEh30",
+   "joebartolozzi"
   ],
   "recorded": [
-   "CohhCarnage",
-   "HutchMF"
+   "NickEh30",
+   "joebartolozzi"
   ],
-  "clips": [
-   621107611
-  ],
+  "clips": [],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.12",
@@ -412,19 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50421961188",
-   "started": 1797641999.4970794,
-   "ended": 1797642423.7552083,
-   "kind": "session",
-   "live": [
-    "KaiCenat"
-   ],
-   "recorded": [
-    "KaiCenat"
-   ],
-   "clips": []
-  },
   {
    "run_id": "50428353489",
    "started": 1797645408.0204535,
@@ -835,14 +819,29 @@
    "clips": [
     621107611
    ]
+  },
+  {
+   "run_id": "50684652562",
+   "started": 1797803536.7554057,
+   "ended": 1797803642.1761694,
+   "kind": "session",
+   "live": [
+    "NickEh30",
+    "joebartolozzi"
+   ],
+   "recorded": [
+    "NickEh30",
+    "joebartolozzi"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "pending": 82,
    "rejected": 26,
-   "accepted": 10,
-   "reedit": 4
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1534,19 +1533,24 @@
     "by_you": 6
    },
    {
-    "reason": "#Badstorywriting, #Badstyle",
-    "n": 4,
-    "by_you": 4
-   },
-   {
     "reason": "audio:mostly_muted",
     "n": 4,
     "by_gate": 4
    },
    {
+    "reason": "#Badstorywriting, #Badstyle",
+    "n": 4,
+    "by_you": 4
+   },
+   {
     "reason": "visual:extreme_gore",
     "n": 2,
     "by_gate": 2
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
    },
    {
     "reason": "visual:alcohol_intoxicants",
@@ -1559,17 +1563,12 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
     "n": 1,
     "by_you": 1
    }
