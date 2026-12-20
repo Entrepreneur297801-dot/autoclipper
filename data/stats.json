@@ -1,7 +1,7 @@
 {
- "generated": 1797732400.8063412,
+ "generated": 1797733046.6702209,
  "counts": {
-  "approved": 130,
+  "approved": 131,
   "rejected": 30
  },
  "rejections": [
@@ -382,7 +382,7 @@
   },
   {
    "day": "2026-12-20",
-   "approved": 1,
+   "approved": 2,
    "rejected": 0
   }
  ],
@@ -864,7 +864,7 @@
  ],
  "internal": {
   "triage": {
-   "pending": 77,
+   "pending": 78,
    "rejected": 26,
    "reedit": 4,
    "accepted": 10
@@ -1121,8 +1121,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 82,
-    "approved": 82,
+    "clips": 83,
+    "approved": 83,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1214,8 +1214,8 @@
    },
    {
     "sub_niche": "mm2-detective-fail",
-    "clips": 6,
-    "approved": 6,
+    "clips": 7,
+    "approved": 7,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1320,14 +1320,14 @@
    },
    {
     "hour": 2,
-    "clips": 9,
-    "approved": 9,
+    "clips": 10,
+    "approved": 10,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 0,
     "posted": 0,
-    "score": 0.1,
+    "score": 0.0,
     "accept_rate": 0.0,
     "approve_rate": 100.0
    },
@@ -1530,8 +1530,8 @@
    },
    {
     "kind": "studio",
-    "clips": 82,
-    "approved": 82,
+    "clips": 83,
+    "approved": 83,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
