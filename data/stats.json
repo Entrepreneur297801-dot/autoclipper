@@ -1,5 +1,5 @@
 {
- "generated": 1797790057.3109531,
+ "generated": 1797793222.9661188,
  "counts": {
   "approved": 133,
   "rejected": 30
@@ -228,11 +228,11 @@
   {
    "name": "Squeezie",
    "enabled": true,
-   "chunks": 2,
-   "highlight_chunks": 0,
+   "chunks": 3,
+   "highlight_chunks": 1,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 2,
+   "sessions_live": 3,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -388,15 +388,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50653587963",
-  "started": 1797785993.1976378,
-  "ended": 1797786416.9629574,
+  "run_id": "50665518956",
+  "started": 1797792669.57849,
+  "ended": 1797793083.2548542,
   "live": [
-   "Tfue",
-   "sodapoppin"
+   "Squeezie"
   ],
   "recorded": [
-   "Tfue"
+   "Squeezie"
   ],
   "clips": [],
   "errors": [],
@@ -408,23 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50384017855",
-   "started": 1797626515.4410052,
-   "ended": 1797626937.6437645,
-   "kind": "session",
-   "live": [
-    "Agent00",
-    "HutchMF"
-   ],
-   "recorded": [
-    "Agent00",
-    "HutchMF"
-   ],
-   "clips": [
-    619369155
-   ]
-  },
   {
    "run_id": "50393985878",
    "started": 1797630090.2535825,
@@ -836,6 +818,19 @@
    ],
    "recorded": [
     "Tfue"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "50665518956",
+   "started": 1797792669.57849,
+   "ended": 1797793083.2548542,
+   "kind": "session",
+   "live": [
+    "Squeezie"
+   ],
+   "recorded": [
+    "Squeezie"
    ],
    "clips": []
   }

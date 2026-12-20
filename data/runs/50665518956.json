@@ -1,0 +1,60 @@
+{
+ "run_id": "50665518956",
+ "kind": "session",
+ "started": 1797792669.57849,
+ "ended": 1797793083.2548542,
+ "live": [
+  "Squeezie"
+ ],
+ "recorded": [
+  "Squeezie"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Alanzoka": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "AuronPlay": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "ohnePixel": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "KaiCenat": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Squeezie": {
+   "live": true,
+   "platform": "twitch",
+   "title": "GENTLE MATES (1) vs (1) SGE : Grande Finale - Project Blender #M8WIN",
+   "viewers": 42901,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
