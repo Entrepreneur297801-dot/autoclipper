@@ -1,0 +1,234 @@
+{
+ "id": 621107611,
+ "parent_id": null,
+ "streamer": "HutchMF",
+ "platform": "twitch",
+ "session_id": "HutchMF-twitch-20261220205923",
+ "start_ts": 1797800364.0,
+ "end_ts": 1797800398.0,
+ "peak_ts": 1797800371.0,
+ "score": 12.883880646332452,
+ "audio_z": 0.5164627432823181,
+ "chat_z": 11.0,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 220.1,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "low_confidence": [],
+  "muted_fraction": 0.177,
+  "music_windows": 12,
+  "music_fraction": 0.174,
+  "muted_words": 0,
+  "elapsed_s": 251.4
+ },
+ "transcript": "Yeah, I don't think our friend might be the best, but that just means We might have a little bit of back up A lot of back up a little bit",
+ "mutes": [],
+ "traits": {
+  "streamer": "HutchMF",
+  "platform": "twitch",
+  "platform_label": "Twitch",
+  "score": 12.884,
+  "peak_type": "chat",
+  "hour_utc": 20,
+  "duration": 60.0,
+  "audio_z": 0.52,
+  "chat_z": 11.0,
+  "final_duration": 25.14,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 0,
+  "muted_fraction": 0.177
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0,
+  "punch_windows": [],
+  "punch_zoom": 1.28,
+  "focus": null
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1797800460.5796773,
+ "updated": 1797800767.4185913,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/621107611.mp4",
+ "source_start": 1797800364.0,
+ "source_end": 1797800428.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/621107611.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/621107611.jpg",
+ "run_id": "50679036782",
+ "kind": "stream",
+ "channel": "main",
+ "sub_niche": null,
+ "platform_label": "Twitch",
+ "source_channel": "hutchmf",
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/621107611_1.m4a",
+   "plan": [
+    {
+     "t": 6.2,
+     "sound": "boom"
+    },
+    {
+     "t": 9.3,
+     "sound": "boom"
+    },
+    {
+     "t": 13.3,
+     "sound": "boom"
+    },
+    {
+     "t": 19.0,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/621107611_2.m4a",
+   "plan": [
+    {
+     "t": 6.2,
+     "sound": "bonk"
+    },
+    {
+     "t": 9.3,
+     "sound": "bonk"
+    },
+    {
+     "t": 13.3,
+     "sound": "bonk"
+    },
+    {
+     "t": 19.0,
+     "sound": "bonk"
+    },
+    {
+     "t": 23.24,
+     "sound": "oof"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/621107611_3.m4a",
+   "plan": [
+    {
+     "t": 5.85,
+     "sound": "gasp"
+    },
+    {
+     "t": 8.95,
+     "sound": "gasp"
+    },
+    {
+     "t": 12.95,
+     "sound": "gasp"
+    },
+    {
+     "t": 18.65,
+     "sound": "gasp"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/621107611_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 13.3,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/621107611_5.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 6.2,
+     "sound": "bonk"
+    },
+    {
+     "t": 9.3,
+     "sound": "boom"
+    },
+    {
+     "t": 13.3,
+     "sound": "bonk"
+    },
+    {
+     "t": 19.0,
+     "sound": "boom"
+    },
+    {
+     "t": 23.24,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "proven",
+  "techniques": [
+   "jumpcut_soft"
+  ],
+  "pieces": 2,
+  "removed_seconds": 8.86,
+  "punch_ins": 0,
+  "freezes": 0,
+  "focus": null
+ },
+ "ml_score": 0.2597,
+ "queue": null,
+ "mute_terms": [],
+ "halal_review": null,
+ "studio": null
+}
