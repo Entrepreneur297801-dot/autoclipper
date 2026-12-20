@@ -1,0 +1,78 @@
+{
+ "run_id": "50566971113",
+ "kind": "session",
+ "started": 1797731498.4713135,
+ "ended": 1797731880.7061217,
+ "live": [
+  "IShowSpeed",
+  "JasonTheWeen",
+  "Lacy",
+  "Marlon",
+  "StableRonaldo"
+ ],
+ "recorded": [
+  "JasonTheWeen",
+  "Lacy",
+  "Marlon",
+  "StableRonaldo"
+ ],
+ "clips": [
+  620418987
+ ],
+ "skipped_candidates": 1,
+ "streamers": {
+  "IShowSpeed": {
+   "live": true,
+   "platform": "youtube",
+   "title": "irl stream in Japan 🇯🇵",
+   "viewers": 0,
+   "error": null
+  },
+  "JasonTheWeen": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🔴SICK AF🔴I SUCK AT BASKETBALL🔴LAST DAY OF COREMASS🔴EPICNESS🔴TIKTOK SHOP🔴WHITE ELEPHANT🔴YAY 🔴",
+   "viewers": 6708,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🎄 ITS CHRISTMAS 🎄 CORE WHITE ELEPHANT 🎄 SNOW DAY 🎄 COREMAS DAY 6 🎄 NYC TOMORROW 🎄VERY SICK 🎄 BUT STILL HERE 🎄 !CLIPPING !GIVEAWAY",
+   "viewers": 14837,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "StableRonaldo": {
+   "live": true,
+   "platform": "twitch",
+   "title": "☃️CORE WHITE ELEPHANT☃️SATURDAY ☃️ GOOD VIBES ☃️ IRL ☃️I MISS US ☃️HEY ☃️ WHITE ROOM 9 DAYS ☃️ [twitter/insta stableronaldo] !po !com !sub",
+   "viewers": 22942,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Marlon": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🎄 LAST DAY OF COREMAS 🎄 MVP MVP MVP 🎄 WHOLE HOUSE SICK 🎄 YOUNGLA CODE MARLON FOR 15% OFF!",
+   "viewers": 4364,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

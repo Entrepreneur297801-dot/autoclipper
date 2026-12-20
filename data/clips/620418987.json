@@ -1,0 +1,235 @@
+{
+ "id": 620418987,
+ "parent_id": null,
+ "streamer": "Marlon",
+ "platform": "twitch",
+ "session_id": "Marlon-twitch-20261220015139",
+ "start_ts": 1797731505.0,
+ "end_ts": 1797731533.0,
+ "peak_ts": 1797731506.0,
+ "score": 3.370171072098845,
+ "audio_z": 0.6156043757994969,
+ "chat_z": 2.5077633516262883,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 137.1,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "low_confidence": [],
+  "muted_fraction": 0.0,
+  "music_windows": 0,
+  "music_fraction": 0.0,
+  "muted_words": 0,
+  "elapsed_s": 158.4
+ },
+ "transcript": "Honestly, could you tell me this right now? No, no, no. Oh, actually, Lily's right there. Um, I mean, we can do one more try there, and that's it. That's not it. The whole thing's under your abs. Let's get inside first, and then wrap it around. And then finish wrapping. OK, we're going to see you right there. OK, so we do the bottom two. So we get some tape? This side. The two bottom two, OK?",
+ "mutes": [],
+ "traits": {
+  "streamer": "Marlon",
+  "platform": "twitch",
+  "platform_label": "Twitch",
+  "score": 3.37,
+  "peak_type": "chat",
+  "hour_utc": 1,
+  "duration": 60.0,
+  "audio_z": 0.62,
+  "chat_z": 2.51,
+  "final_duration": 22.47,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 0,
+  "muted_fraction": 0.0
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0,
+  "punch_windows": [],
+  "punch_zoom": 1.28,
+  "focus": null
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1797731598.9221745,
+ "updated": 1797731791.922407,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/620418987.mp4",
+ "source_start": 1797731505.0,
+ "source_end": 1797731563.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/620418987.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/620418987.jpg",
+ "run_id": "50566971113",
+ "kind": "stream",
+ "channel": "main",
+ "sub_niche": null,
+ "platform_label": "Twitch",
+ "source_channel": "marlon",
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/620418987_1.m4a",
+   "plan": [
+    {
+     "t": 3.9,
+     "sound": "boom"
+    },
+    {
+     "t": 8.5,
+     "sound": "boom"
+    },
+    {
+     "t": 11.12,
+     "sound": "boom"
+    },
+    {
+     "t": 15.12,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/620418987_2.m4a",
+   "plan": [
+    {
+     "t": 3.9,
+     "sound": "bonk"
+    },
+    {
+     "t": 8.5,
+     "sound": "bonk"
+    },
+    {
+     "t": 11.12,
+     "sound": "bonk"
+    },
+    {
+     "t": 15.12,
+     "sound": "bonk"
+    },
+    {
+     "t": 20.57,
+     "sound": "oof"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/620418987_3.m4a",
+   "plan": [
+    {
+     "t": 3.55,
+     "sound": "gasp"
+    },
+    {
+     "t": 8.15,
+     "sound": "gasp"
+    },
+    {
+     "t": 10.77,
+     "sound": "gasp"
+    },
+    {
+     "t": 14.77,
+     "sound": "gasp"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/620418987_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 3.9,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/620418987_5.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 3.9,
+     "sound": "bonk"
+    },
+    {
+     "t": 8.5,
+     "sound": "bonk"
+    },
+    {
+     "t": 11.12,
+     "sound": "bonk"
+    },
+    {
+     "t": 15.12,
+     "sound": "boom"
+    },
+    {
+     "t": 20.57,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "experiment",
+  "techniques": [
+   "freeze",
+   "jumpcut_fast"
+  ],
+  "pieces": 6,
+  "removed_seconds": 6.24,
+  "punch_ins": 0,
+  "freezes": 1,
+  "focus": null
+ },
+ "ml_score": 0.2816,
+ "queue": null,
+ "mute_terms": [],
+ "halal_review": null,
+ "studio": null
+}
