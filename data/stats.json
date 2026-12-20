@@ -1,5 +1,5 @@
 {
- "generated": 1797733105.8429997,
+ "generated": 1797735274.8885076,
  "counts": {
   "approved": 131,
   "rejected": 30
@@ -30,13 +30,13 @@
   {
    "name": "Agent00",
    "enabled": true,
-   "chunks": 7,
-   "highlight_chunks": 6,
+   "chunks": 8,
+   "highlight_chunks": 7,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 7,
+   "sessions_live": 8,
    "weight": 1.0,
-   "hit_rate": 14.3
+   "hit_rate": 12.5
   },
   {
    "name": "Alanzoka",
@@ -388,25 +388,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50566971113",
-  "started": 1797731498.4713135,
-  "ended": 1797731880.7061217,
+  "run_id": "50571845152",
+  "started": 1797734696.3782876,
+  "ended": 1797735126.1046073,
   "live": [
-   "IShowSpeed",
-   "JasonTheWeen",
-   "Lacy",
-   "Marlon",
-   "StableRonaldo"
+   "Agent00"
   ],
   "recorded": [
-   "JasonTheWeen",
-   "Lacy",
-   "Marlon",
-   "StableRonaldo"
+   "Agent00"
   ],
-  "clips": [
-   620418987
-  ],
+  "clips": [],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.12",
@@ -416,26 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50205204682",
-   "started": 1797559035.4502316,
-   "ended": 1797559455.9025505,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "JasonTheWeen",
-    "Lacy",
-    "Marlon",
-    "StableRonaldo"
-   ],
-   "recorded": [
-    "JasonTheWeen",
-    "Lacy",
-    "Marlon",
-    "StableRonaldo"
-   ],
-   "clips": []
-  },
   {
    "run_id": "50220052657",
    "started": 1797565858.887952,
@@ -860,6 +831,19 @@
    "clips": [
     620418987
    ]
+  },
+  {
+   "run_id": "50571845152",
+   "started": 1797734696.3782876,
+   "ended": 1797735126.1046073,
+   "kind": "session",
+   "live": [
+    "Agent00"
+   ],
+   "recorded": [
+    "Agent00"
+   ],
+   "clips": []
   }
  ],
  "internal": {
