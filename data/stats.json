@@ -1,7 +1,7 @@
 {
- "generated": 1797775222.5940213,
+ "generated": 1797777196.351683,
  "counts": {
-  "approved": 132,
+  "approved": 133,
   "rejected": 30
  },
  "rejections": [
@@ -382,7 +382,7 @@
   },
   {
    "day": "2026-12-20",
-   "approved": 3,
+   "approved": 4,
    "rejected": 0
   }
  ],
@@ -844,7 +844,7 @@
  ],
  "internal": {
   "triage": {
-   "pending": 79,
+   "pending": 80,
    "rejected": 26,
    "reedit": 4,
    "accepted": 10
@@ -1101,8 +1101,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 84,
-    "approved": 84,
+    "clips": 85,
+    "approved": 85,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1142,8 +1142,8 @@
    },
    {
     "sub_niche": "brookhaven-neighbor-feud",
-    "clips": 9,
-    "approved": 9,
+    "clips": 10,
+    "approved": 10,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1404,8 +1404,8 @@
    },
    {
     "hour": 14,
-    "clips": 14,
-    "approved": 13,
+    "clips": 15,
+    "approved": 14,
     "rejected": 1,
     "quarantined": 0,
     "accepted": 0,
@@ -1413,7 +1413,7 @@
     "posted": 0,
     "score": 0.1,
     "accept_rate": 0.0,
-    "approve_rate": 92.9
+    "approve_rate": 93.3
    },
    {
     "hour": 15,
@@ -1510,8 +1510,8 @@
    },
    {
     "kind": "studio",
-    "clips": 84,
-    "approved": 84,
+    "clips": 85,
+    "approved": 85,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
