@@ -1,0 +1,32 @@
+{
+ "run_id": "50696384262",
+ "kind": "session",
+ "started": 1797810329.2000415,
+ "ended": 1797810748.4501097,
+ "live": [
+  "Cinna"
+ ],
+ "recorded": [
+  "Cinna"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Cinna": {
+   "live": true,
+   "platform": "twitch",
+   "title": "757 - HOMETOWN STREAM 💛 SHOWING MY CANON EVENT SPOTS",
+   "viewers": 5004,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
