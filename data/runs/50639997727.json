@@ -1,0 +1,61 @@
+{
+ "run_id": "50639997727",
+ "kind": "session",
+ "started": 1797778392.9726362,
+ "ended": 1797778498.684979,
+ "live": [
+  "Agent00",
+  "CohhCarnage"
+ ],
+ "recorded": [
+  "CohhCarnage"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Zerkaa": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Syndicate": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "HutchMF": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Agent00": {
+   "live": true,
+   "platform": "youtube",
+   "title": "AMP 7 DAYS + CHRISTMAS COOKING",
+   "viewers": 0,
+   "error": null
+  },
+  "CohhCarnage": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[!Drops/!SubGift] FIRST TIME in ACT 5! Let's GO! POE2! - !Beanie is BACK! - !Emberville on Jan 7th!",
+   "viewers": 9513,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
