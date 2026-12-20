@@ -1,0 +1,62 @@
+{
+ "run_id": "50671122509",
+ "kind": "session",
+ "started": 1797795802.1288133,
+ "ended": 1797796217.732547,
+ "live": [
+  "IShowSpeed",
+  "Lacy",
+  "StableRonaldo"
+ ],
+ "recorded": [
+  "StableRonaldo"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "JasonTheWeen": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "IShowSpeed": {
+   "live": true,
+   "platform": "youtube",
+   "title": "irl stream in Japan 🇯🇵 TOKYO (English Subtitles)",
+   "viewers": 0,
+   "error": null
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "youtube",
+   "title": ".",
+   "viewers": 0,
+   "error": null
+  },
+  "StableRonaldo": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🎁COACHING IN TFUE $100,000 TOURNEY🎁DEAD FRESH🎁CARLTON🎁SNEAKERS O'TOOLE🎁HEY🎁JOIN UP🎁[twitter/insta stableronaldo] !po !com !sub",
+   "viewers": 26263,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

@@ -1,5 +1,5 @@
 {
- "generated": 1797794035.8483663,
+ "generated": 1797796358.1559882,
  "counts": {
   "approved": 133,
   "rejected": 30
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 40,
+   "sessions_live": 41,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -177,7 +177,7 @@
    "highlight_chunks": 36,
    "approved": 6,
    "rejected": 2,
-   "sessions_live": 55,
+   "sessions_live": 56,
    "weight": 1.0,
    "hit_rate": 9.5
   },
@@ -239,13 +239,13 @@
   {
    "name": "StableRonaldo",
    "enabled": true,
-   "chunks": 60,
-   "highlight_chunks": 32,
+   "chunks": 61,
+   "highlight_chunks": 33,
    "approved": 1,
    "rejected": 2,
-   "sessions_live": 13,
+   "sessions_live": 14,
    "weight": 1.0,
-   "hit_rate": 1.7
+   "hit_rate": 1.6
   },
   {
    "name": "Syndicate",
@@ -388,14 +388,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50665518956",
-  "started": 1797792669.57849,
-  "ended": 1797793083.2548542,
+  "run_id": "50671122509",
+  "started": 1797795802.1288133,
+  "ended": 1797796217.732547,
   "live": [
-   "Squeezie"
+   "IShowSpeed",
+   "Lacy",
+   "StableRonaldo"
   ],
   "recorded": [
-   "Squeezie"
+   "StableRonaldo"
   ],
   "clips": [],
   "errors": [],
@@ -407,23 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50393985878",
-   "started": 1797630090.2535825,
-   "ended": 1797630510.7218218,
-   "kind": "session",
-   "live": [
-    "NickEh30",
-    "TheBurntPeanut",
-    "joebartolozzi"
-   ],
-   "recorded": [
-    "NickEh30",
-    "TheBurntPeanut",
-    "joebartolozzi"
-   ],
-   "clips": []
-  },
   {
    "run_id": "50403309633",
    "started": 1797633599.6319954,
@@ -831,6 +816,21 @@
    ],
    "recorded": [
     "Squeezie"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "50671122509",
+   "started": 1797795802.1288133,
+   "ended": 1797796217.732547,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy",
+    "StableRonaldo"
+   ],
+   "recorded": [
+    "StableRonaldo"
    ],
    "clips": []
   }
