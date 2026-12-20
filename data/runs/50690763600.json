@@ -1,0 +1,80 @@
+{
+ "run_id": "50690763600",
+ "kind": "session",
+ "started": 1797807022.3343756,
+ "ended": 1797807440.9646826,
+ "live": [
+  "Tfue",
+  "emiru",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "recorded": [
+  "Tfue",
+  "emiru",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "clips": [],
+ "skipped_candidates": 2,
+ "streamers": {
+  "zackrawrr": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[DROPS ON] UNBANNED VIBECODING ROACH SOULS+FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP| @asmongold247",
+   "viewers": 40380,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "ISRL ON FIRE🗽SUNDAY FUNDAY🗽AMFEST-CHUDFEST🗽SNL SUNDAY🗽HBOMBER?!🗽FROGAN ETHAN KLEIN LEGAL FEES FUNDRAISER🗽TELL-ALL",
+   "viewers": 27058,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "twitch",
+   "title": "vow of never complaining ever again game is perfect | !merch !podcast !gamersupps !starforge !youtube",
+   "viewers": 16180,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "$100,000 Zero Build Tournament! (DROPS ON)",
+   "viewers": 9841,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "SUB SUNDAY!! :D ☃️❄️ SNOW MIKU COSPLAY ☃️❄️ TRUE VARIETY GAMING ☃️❄️ HANGING OUT HAVING A BALL!!! VERY HOLLY AND JOLLY ☃️❄️ @EMIRU247 !paint",
+   "viewers": 12607,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
