@@ -1,7 +1,7 @@
 {
- "generated": 1797796707.3939455,
+ "generated": 1797797832.948499,
  "counts": {
-  "approved": 133,
+  "approved": 134,
   "rejected": 30
  },
  "rejections": [
@@ -382,7 +382,7 @@
   },
   {
    "day": "2026-12-20",
-   "approved": 4,
+   "approved": 5,
    "rejected": 0
   }
  ],
@@ -837,7 +837,7 @@
  ],
  "internal": {
   "triage": {
-   "pending": 80,
+   "pending": 81,
    "rejected": 26,
    "reedit": 4,
    "accepted": 10
@@ -1094,8 +1094,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 85,
-    "approved": 85,
+    "clips": 86,
+    "approved": 86,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1200,8 +1200,8 @@
    },
    {
     "sub_niche": "noob-vs-pro-twist",
-    "clips": 9,
-    "approved": 9,
+    "clips": 10,
+    "approved": 10,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1436,8 +1436,8 @@
    },
    {
     "hour": 20,
-    "clips": 17,
-    "approved": 17,
+    "clips": 18,
+    "approved": 18,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1503,8 +1503,8 @@
    },
    {
     "kind": "studio",
-    "clips": 85,
-    "approved": 85,
+    "clips": 86,
+    "approved": 86,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
