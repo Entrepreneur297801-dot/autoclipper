@@ -1,5 +1,5 @@
 {
- "generated": 1797884998.9694152,
+ "generated": 1797886517.5086699,
  "counts": {
   "approved": 139,
   "rejected": 30
@@ -30,13 +30,13 @@
   {
    "name": "Agent00",
    "enabled": true,
-   "chunks": 8,
-   "highlight_chunks": 7,
+   "chunks": 9,
+   "highlight_chunks": 8,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 13,
+   "sessions_live": 14,
    "weight": 1.0,
-   "hit_rate": 12.5
+   "hit_rate": 11.1
   },
   {
    "name": "Alanzoka",
@@ -118,13 +118,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 39,
-   "highlight_chunks": 27,
+   "chunks": 40,
+   "highlight_chunks": 28,
    "approved": 8,
    "rejected": 2,
-   "sessions_live": 23,
+   "sessions_live": 24,
    "weight": 1.0,
-   "hit_rate": 20.5
+   "hit_rate": 20.0
   },
   {
    "name": "IShowSpeed",
@@ -388,14 +388,17 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50884474314",
-  "started": 1797882603.6977596,
-  "ended": 1797882709.0979495,
+  "run_id": "50895034346",
+  "started": 1797885981.233352,
+  "ended": 1797886404.8105335,
   "live": [
-   "IShowSpeed",
-   "Lacy"
+   "Agent00",
+   "HutchMF"
   ],
-  "recorded": [],
+  "recorded": [
+   "Agent00",
+   "HutchMF"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -406,23 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50542696169",
-   "started": 1797716222.3994322,
-   "ended": 1797716645.5491264,
-   "kind": "session",
-   "live": [
-    "NickEh30",
-    "joebartolozzi",
-    "xQc"
-   ],
-   "recorded": [
-    "NickEh30",
-    "joebartolozzi",
-    "xQc"
-   ],
-   "clips": []
-  },
   {
    "run_id": "50548713922",
    "started": 1797719843.3178344,
@@ -829,6 +815,21 @@
     "Lacy"
    ],
    "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "50895034346",
+   "started": 1797885981.233352,
+   "ended": 1797886404.8105335,
+   "kind": "session",
+   "live": [
+    "Agent00",
+    "HutchMF"
+   ],
+   "recorded": [
+    "Agent00",
+    "HutchMF"
+   ],
    "clips": []
   }
  ],
