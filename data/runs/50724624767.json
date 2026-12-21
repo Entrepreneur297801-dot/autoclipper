@@ -1,0 +1,65 @@
+{
+ "run_id": "50724624767",
+ "kind": "session",
+ "started": 1797825645.1137347,
+ "ended": 1797825930.9448225,
+ "live": [
+  "Tfue",
+  "emiru"
+ ],
+ "recorded": [
+  "Tfue",
+  "emiru"
+ ],
+ "clips": [],
+ "skipped_candidates": 1,
+ "streamers": {
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "hasanabi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "sodapoppin": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "$100,000 Zero Build Tournament! (DROPS ON)",
+   "viewers": 9642,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "SUB SUNDAY!! :D ☃️❄️ SNOW MIKU COSPLAY ☃️❄️ TRUE VARIETY GAMING ☃️❄️ HANGING OUT HAVING A BALL!!! VERY HOLLY AND JOLLY ☃️❄️ @EMIRU247 !paint",
+   "viewers": 12268,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
