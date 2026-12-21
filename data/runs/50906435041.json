@@ -1,0 +1,65 @@
+{
+ "run_id": "50906435041",
+ "kind": "session",
+ "started": 1797889551.3893616,
+ "ended": 1797889989.0618732,
+ "live": [
+  "NickEh30",
+  "joebartolozzi"
+ ],
+ "recorded": [
+  "NickEh30",
+  "joebartolozzi"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "TheBurntPeanut": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "xQc": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CaseOh": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "joebartolozzi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "WIZARD STAFF AND GAMING W CHRIS FRANKIE AND DOZER",
+   "viewers": 14298,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "NickEh30": {
+   "live": true,
+   "platform": "twitch",
+   "title": "If my team loses...CHAT picks my punishment! (Air Force vs Eastern Kentucky) | #ad @NavyFederal @CreatorSportsNetwork",
+   "viewers": 528,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
