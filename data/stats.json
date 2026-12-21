@@ -1,5 +1,5 @@
 {
- "generated": 1797861161.3157852,
+ "generated": 1797862152.5307412,
  "counts": {
   "approved": 137,
   "rejected": 30
@@ -34,7 +34,7 @@
    "highlight_chunks": 7,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 11,
+   "sessions_live": 12,
    "weight": 1.0,
    "hit_rate": 12.5
   },
@@ -388,12 +388,11 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50806286359",
-  "started": 1797858142.44182,
-  "ended": 1797858247.9322548,
+  "run_id": "50817999410",
+  "started": 1797862046.542713,
+  "ended": 1797862152.137418,
   "live": [
-   "IShowSpeed",
-   "Lacy"
+   "Agent00"
   ],
   "recorded": [],
   "clips": [],
@@ -406,19 +405,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50499913963",
-   "started": 1797691138.9601119,
-   "ended": 1797691577.5254173,
-   "kind": "session",
-   "live": [
-    "CohhCarnage"
-   ],
-   "recorded": [
-    "CohhCarnage"
-   ],
-   "clips": []
-  },
   {
    "run_id": "50505886924",
    "started": 1797694721.7695289,
@@ -828,6 +814,17 @@
    "live": [
     "IShowSpeed",
     "Lacy"
+   ],
+   "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "50817999410",
+   "started": 1797862046.542713,
+   "ended": 1797862152.137418,
+   "kind": "session",
+   "live": [
+    "Agent00"
    ],
    "recorded": [],
    "clips": []
