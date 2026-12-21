@@ -1,5 +1,5 @@
 {
- "generated": 1797812259.9637792,
+ "generated": 1797817163.9159386,
  "counts": {
   "approved": 135,
   "rejected": 30
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 41,
+   "sessions_live": 42,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -173,13 +173,13 @@
   {
    "name": "Lacy",
    "enabled": true,
-   "chunks": 63,
-   "highlight_chunks": 36,
+   "chunks": 64,
+   "highlight_chunks": 37,
    "approved": 6,
    "rejected": 2,
-   "sessions_live": 56,
+   "sessions_live": 57,
    "weight": 1.0,
-   "hit_rate": 9.5
+   "hit_rate": 9.4
   },
   {
    "name": "Marlon",
@@ -388,14 +388,15 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50696384262",
-  "started": 1797810329.2000415,
-  "ended": 1797810748.4501097,
+  "run_id": "50707984381",
+  "started": 1797816722.1147995,
+  "ended": 1797817160.7571871,
   "live": [
-   "Cinna"
+   "IShowSpeed",
+   "Lacy"
   ],
   "recorded": [
-   "Cinna"
+   "Lacy"
   ],
   "clips": [],
   "errors": [],
@@ -407,21 +408,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50444865675",
-   "started": 1797655520.3882072,
-   "ended": 1797655938.5135565,
-   "kind": "session",
-   "live": [
-    "Tfue",
-    "emiru"
-   ],
-   "recorded": [
-    "Tfue",
-    "emiru"
-   ],
-   "clips": []
-  },
   {
    "run_id": "50461858332",
    "started": 1797666671.8815715,
@@ -827,6 +813,20 @@
    ],
    "recorded": [
     "Cinna"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "50707984381",
+   "started": 1797816722.1147995,
+   "ended": 1797817160.7571871,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy"
+   ],
+   "recorded": [
+    "Lacy"
    ],
    "clips": []
   }

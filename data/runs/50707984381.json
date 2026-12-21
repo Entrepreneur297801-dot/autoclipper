@@ -1,0 +1,61 @@
+{
+ "run_id": "50707984381",
+ "kind": "session",
+ "started": 1797816722.1147995,
+ "ended": 1797817160.7571871,
+ "live": [
+  "IShowSpeed",
+  "Lacy"
+ ],
+ "recorded": [
+  "Lacy"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "JasonTheWeen": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "StableRonaldo": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "IShowSpeed": {
+   "live": true,
+   "platform": "youtube",
+   "title": "irl stream in Asia",
+   "viewers": 0,
+   "error": null
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🎁 ITS CHRISTMAS TIME 🎁 TRYING CHRISTMAS PRODUCTS 🎁 LACY x CLIX TOMORROW 🎁 NYC SOON 🎁 WHO WANTS A GIFT? 🎁 !CLIPPING",
+   "viewers": 18862,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
