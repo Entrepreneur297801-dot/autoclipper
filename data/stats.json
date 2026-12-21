@@ -1,7 +1,7 @@
 {
- "generated": 1797818153.9475076,
+ "generated": 1797820934.904797,
  "counts": {
-  "approved": 135,
+  "approved": 136,
   "rejected": 30
  },
  "rejections": [
@@ -316,11 +316,6 @@
  ],
  "daily": [
   {
-   "day": "2026-12-07",
-   "approved": 3,
-   "rejected": 0
-  },
-  {
    "day": "2026-12-08",
    "approved": 4,
    "rejected": 0
@@ -383,6 +378,11 @@
   {
    "day": "2026-12-20",
    "approved": 6,
+   "rejected": 0
+  },
+  {
+   "day": "2026-12-21",
+   "approved": 1,
    "rejected": 0
   }
  ],
@@ -833,7 +833,7 @@
  ],
  "internal": {
   "triage": {
-   "pending": 82,
+   "pending": 83,
    "rejected": 26,
    "reedit": 4,
    "accepted": 10
@@ -1090,15 +1090,15 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 86,
-    "approved": 86,
+    "clips": 87,
+    "approved": 87,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 1.2,
+    "accept_rate": 1.1,
     "approve_rate": 100.0
    },
    {
@@ -1235,8 +1235,8 @@
    },
    {
     "sub_niche": "strict-detention-chaos",
-    "clips": 9,
-    "approved": 9,
+    "clips": 10,
+    "approved": 10,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1289,14 +1289,14 @@
    },
    {
     "hour": 2,
-    "clips": 10,
-    "approved": 10,
+    "clips": 11,
+    "approved": 11,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 0,
     "posted": 0,
-    "score": 0.0,
+    "score": 0.1,
     "accept_rate": 0.0,
     "approve_rate": 100.0
    },
@@ -1499,15 +1499,15 @@
    },
    {
     "kind": "studio",
-    "clips": 86,
-    "approved": 86,
+    "clips": 87,
+    "approved": 87,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 1.2,
+    "accept_rate": 1.1,
     "approve_rate": 100.0
    }
   ],
