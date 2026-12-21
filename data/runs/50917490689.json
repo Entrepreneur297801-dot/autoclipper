@@ -1,0 +1,80 @@
+{
+ "run_id": "50917490689",
+ "kind": "session",
+ "started": 1797893129.6061862,
+ "ended": 1797893556.7060096,
+ "live": [
+  "Tfue",
+  "emiru",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "recorded": [
+  "Tfue",
+  "emiru",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "clips": [],
+ "skipped_candidates": 3,
+ "streamers": {
+  "zackrawrr": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[DROPS ON] UNBANNED VIBECODING ROACH SOULS+FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP| @asmongold247",
+   "viewers": 43145,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🗽MONDAY NEWSDAY🗽ISRL PROTESTS🗽AMFEST-CHUDFEST DRAMA🗽JD VANCE GOT BOOED🗽NEW HBOMBER?!🗽HOLIDAY HASSY🗽",
+   "viewers": 30072,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "twitch",
+   "title": "live a bit early, we killed secret boss. Lvling paladin, maybe some DMN runs as feral | !merch !podcast !gamersupps !starforge !youtube",
+   "viewers": 16281,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "Jail Time 539 Years",
+   "viewers": 11632,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "HELLO :3 🎄❤️ REACTS + VARIETY GAMING!!!!!! 🎄❤️ SWITCH 2 GIVEAWAY 🎄❤️ CHRISTMAS COSPLAY 🎄❤️ LAST STREAM BEFORE CRIMAS :) @EMIRU247 !paint",
+   "viewers": 10965,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
