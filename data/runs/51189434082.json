@@ -1,0 +1,60 @@
+{
+ "run_id": "51189434082",
+ "kind": "session",
+ "started": 1797979483.5792887,
+ "ended": 1797979589.1445725,
+ "live": [
+  "hasanabi"
+ ],
+ "recorded": [
+  "hasanabi"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "sodapoppin": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Tfue": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "emiru": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🗽GADI EISENKOT IN US🗽ISRL PROTESTS🗽CHUDWATCH🗽AI🗽NEW HBOMBER?!🗽HOLIDAY HASSY🗽",
+   "viewers": 28843,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

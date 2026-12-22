@@ -1,5 +1,5 @@
 {
- "generated": 1797977205.4013355,
+ "generated": 1797979589.6491466,
  "counts": {
   "approved": 143,
   "rejected": 31
@@ -107,13 +107,13 @@
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 50,
+   "chunks": 51,
    "highlight_chunks": 31,
    "approved": 2,
    "rejected": 1,
-   "sessions_live": 22,
+   "sessions_live": 23,
    "weight": 1.0,
-   "hit_rate": 4.0
+   "hit_rate": 3.9
   },
   {
    "name": "HutchMF",
@@ -388,18 +388,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "51177119114",
-  "started": 1797975750.6959543,
-  "ended": 1797976189.72851,
+  "run_id": "51189434082",
+  "started": 1797979483.5792887,
+  "ended": 1797979589.1445725,
   "live": [
-   "NickEh30",
-   "joebartolozzi",
-   "xQc"
+   "hasanabi"
   ],
   "recorded": [
-   "NickEh30",
-   "joebartolozzi",
-   "xQc"
+   "hasanabi"
   ],
   "clips": [],
   "errors": [],
@@ -411,27 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50690763600",
-   "started": 1797807022.3343756,
-   "ended": 1797807440.9646826,
-   "kind": "session",
-   "live": [
-    "Tfue",
-    "emiru",
-    "hasanabi",
-    "sodapoppin",
-    "zackrawrr"
-   ],
-   "recorded": [
-    "Tfue",
-    "emiru",
-    "hasanabi",
-    "sodapoppin",
-    "zackrawrr"
-   ],
-   "clips": []
-  },
   {
    "run_id": "50696384262",
    "started": 1797810329.2000415,
@@ -825,6 +800,19 @@
     "NickEh30",
     "joebartolozzi",
     "xQc"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "51189434082",
+   "started": 1797979483.5792887,
+   "ended": 1797979589.1445725,
+   "kind": "session",
+   "live": [
+    "hasanabi"
+   ],
+   "recorded": [
+    "hasanabi"
    ],
    "clips": []
   }
