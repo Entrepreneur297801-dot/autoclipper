@@ -1,5 +1,5 @@
 {
- "generated": 1797972009.508953,
+ "generated": 1797973120.3493688,
  "counts": {
   "approved": 143,
   "rejected": 31
@@ -30,13 +30,13 @@
   {
    "name": "Agent00",
    "enabled": true,
-   "chunks": 9,
-   "highlight_chunks": 8,
+   "chunks": 10,
+   "highlight_chunks": 9,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 19,
+   "sessions_live": 20,
    "weight": 1.0,
-   "hit_rate": 11.1
+   "hit_rate": 10.0
   },
   {
    "name": "Alanzoka",
@@ -118,13 +118,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 41,
-   "highlight_chunks": 29,
+   "chunks": 42,
+   "highlight_chunks": 30,
    "approved": 8,
    "rejected": 3,
-   "sessions_live": 25,
+   "sessions_live": 26,
    "weight": 1.0,
-   "hit_rate": 19.5
+   "hit_rate": 19.0
   },
   {
    "name": "IShowSpeed",
@@ -388,14 +388,17 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "51154449797",
-  "started": 1797969286.6887872,
-  "ended": 1797969392.0787446,
+  "run_id": "51166053614",
+  "started": 1797972577.3332736,
+  "ended": 1797972993.7960565,
   "live": [
-   "IShowSpeed",
-   "Lacy"
+   "Agent00",
+   "HutchMF"
   ],
-  "recorded": [],
+  "recorded": [
+   "Agent00",
+   "HutchMF"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -406,24 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50679036782",
-   "started": 1797800361.0356314,
-   "ended": 1797800794.8018434,
-   "kind": "session",
-   "live": [
-    "Agent00",
-    "CohhCarnage",
-    "HutchMF"
-   ],
-   "recorded": [
-    "CohhCarnage",
-    "HutchMF"
-   ],
-   "clips": [
-    621107611
-   ]
-  },
   {
    "run_id": "50684652562",
    "started": 1797803536.7554057,
@@ -822,6 +807,21 @@
     "Lacy"
    ],
    "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "51166053614",
+   "started": 1797972577.3332736,
+   "ended": 1797972993.7960565,
+   "kind": "session",
+   "live": [
+    "Agent00",
+    "HutchMF"
+   ],
+   "recorded": [
+    "Agent00",
+    "HutchMF"
+   ],
    "clips": []
   }
  ],
