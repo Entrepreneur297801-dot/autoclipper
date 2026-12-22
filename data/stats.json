@@ -1,5 +1,5 @@
 {
- "generated": 1797974804.0343351,
+ "generated": 1797976328.8188028,
  "counts": {
   "approved": 143,
   "rejected": 31
@@ -151,11 +151,11 @@
   {
    "name": "joebartolozzi",
    "enabled": true,
-   "chunks": 18,
+   "chunks": 19,
    "highlight_chunks": 12,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 11,
+   "sessions_live": 12,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 142,
+   "chunks": 143,
    "highlight_chunks": 12,
    "approved": 0,
    "rejected": 2,
-   "sessions_live": 72,
+   "sessions_live": 73,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -283,13 +283,13 @@
   {
    "name": "xQc",
    "enabled": true,
-   "chunks": 16,
-   "highlight_chunks": 13,
+   "chunks": 17,
+   "highlight_chunks": 14,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 16,
+   "sessions_live": 17,
    "weight": 1.0,
-   "hit_rate": 6.2
+   "hit_rate": 5.9
   },
   {
    "name": "zackrawrr",
@@ -388,16 +388,18 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "51166053614",
-  "started": 1797972577.3332736,
-  "ended": 1797972993.7960565,
+  "run_id": "51177119114",
+  "started": 1797975750.6959543,
+  "ended": 1797976189.72851,
   "live": [
-   "Agent00",
-   "HutchMF"
+   "NickEh30",
+   "joebartolozzi",
+   "xQc"
   ],
   "recorded": [
-   "Agent00",
-   "HutchMF"
+   "NickEh30",
+   "joebartolozzi",
+   "xQc"
   ],
   "clips": [],
   "errors": [],
@@ -409,21 +411,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50684652562",
-   "started": 1797803536.7554057,
-   "ended": 1797803642.1761694,
-   "kind": "session",
-   "live": [
-    "NickEh30",
-    "joebartolozzi"
-   ],
-   "recorded": [
-    "NickEh30",
-    "joebartolozzi"
-   ],
-   "clips": []
-  },
   {
    "run_id": "50690763600",
    "started": 1797807022.3343756,
@@ -821,6 +808,23 @@
    "recorded": [
     "Agent00",
     "HutchMF"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "51177119114",
+   "started": 1797975750.6959543,
+   "ended": 1797976189.72851,
+   "kind": "session",
+   "live": [
+    "NickEh30",
+    "joebartolozzi",
+    "xQc"
+   ],
+   "recorded": [
+    "NickEh30",
+    "joebartolozzi",
+    "xQc"
    ],
    "clips": []
   }
