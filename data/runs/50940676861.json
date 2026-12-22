@@ -1,0 +1,66 @@
+{
+ "run_id": "50940676861",
+ "kind": "session",
+ "started": 1797901429.902022,
+ "ended": 1797901816.7061117,
+ "live": [
+  "IShowSpeed",
+  "Lacy",
+  "StableRonaldo"
+ ],
+ "recorded": [
+  "Lacy",
+  "StableRonaldo"
+ ],
+ "clips": [],
+ "skipped_candidates": 1,
+ "streamers": {
+  "JasonTheWeen": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "IShowSpeed": {
+   "live": true,
+   "platform": "youtube",
+   "title": "irl stream in Asia",
+   "viewers": 0,
+   "error": null
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "twitch",
+   "title": "❄️ LACY x CLIX ❄️ THE DUO IS BACK ❄️ IN NEW YORK ❄️ AT CLIXS NEW HOUSE ❄️ DECORATING FOR CHRISTMAS ❄️ EGGNOG & COOKIES ❄️ JARVIS LATER? ❄️",
+   "viewers": 23215,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "StableRonaldo": {
+   "live": true,
+   "platform": "twitch",
+   "title": "The end of the world starts now 🤖  [twitter/insta stableronaldo] !po !com !sub",
+   "viewers": 30048,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
