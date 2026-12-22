@@ -1,5 +1,5 @@
 {
- "generated": 1797914542.8671722,
+ "generated": 1797915881.5961905,
  "counts": {
   "approved": 141,
   "rejected": 30
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 31,
-   "highlight_chunks": 11,
+   "chunks": 32,
+   "highlight_chunks": 12,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 29,
+   "sessions_live": 30,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -388,24 +388,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "50967042258",
-  "started": 1797911724.5797038,
-  "ended": 1797912101.8002894,
+  "run_id": "50976135263",
+  "started": 1797915390.6435227,
+  "ended": 1797915786.9980762,
   "live": [
-   "CaseOh",
-   "NickEh30",
-   "TheBurntPeanut",
-   "xQc"
+   "Tfue"
   ],
   "recorded": [
-   "CaseOh",
-   "NickEh30",
-   "TheBurntPeanut",
-   "xQc"
+   "Tfue"
   ],
-  "clips": [
-   622221246
-  ],
+  "clips": [],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.12",
@@ -415,17 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50603643110",
-   "started": 1797756471.2444527,
-   "ended": 1797756576.6394124,
-   "kind": "session",
-   "live": [
-    "Agent00"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "50608710628",
    "started": 1797759647.8913474,
@@ -834,14 +815,27 @@
    "clips": [
     622221246
    ]
+  },
+  {
+   "run_id": "50976135263",
+   "started": 1797915390.6435227,
+   "ended": 1797915786.9980762,
+   "kind": "session",
+   "live": [
+    "Tfue"
+   ],
+   "recorded": [
+    "Tfue"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "pending": 88,
    "rejected": 26,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1546,24 +1540,19 @@
     "by_you": 6
    },
    {
-    "reason": "audio:mostly_muted",
-    "n": 4,
-    "by_gate": 4
-   },
-   {
     "reason": "#Badstorywriting, #Badstyle",
     "n": 4,
     "by_you": 4
    },
    {
+    "reason": "audio:mostly_muted",
+    "n": 4,
+    "by_gate": 4
+   },
+   {
     "reason": "visual:extreme_gore",
     "n": 2,
     "by_gate": 2
-   },
-   {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
    },
    {
     "reason": "visual:alcohol_intoxicants",
@@ -1576,12 +1565,17 @@
     "by_you": 1
    },
    {
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    }
