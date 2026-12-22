@@ -1,8 +1,8 @@
 {
- "generated": 1797950462.0801523,
+ "generated": 1797951831.2645104,
  "counts": {
   "approved": 142,
-  "rejected": 30
+  "rejected": 31
  },
  "rejections": [
   {
@@ -11,7 +11,7 @@
   },
   {
    "reason": "audio:mostly_muted",
-   "n": 4
+   "n": 5
   },
   {
    "reason": "visual:extreme_gore",
@@ -34,7 +34,7 @@
    "highlight_chunks": 8,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 18,
+   "sessions_live": 19,
    "weight": 1.0,
    "hit_rate": 11.1
   },
@@ -118,13 +118,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 40,
-   "highlight_chunks": 28,
+   "chunks": 41,
+   "highlight_chunks": 29,
    "approved": 8,
-   "rejected": 2,
-   "sessions_live": 24,
+   "rejected": 3,
+   "sessions_live": 25,
    "weight": 1.0,
-   "hit_rate": 20.0
+   "hit_rate": 19.5
   },
   {
    "name": "IShowSpeed",
@@ -383,19 +383,24 @@
   {
    "day": "2026-12-22",
    "approved": 3,
-   "rejected": 0
+   "rejected": 1
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "51077193672",
-  "started": 1797948382.7325835,
-  "ended": 1797948488.1039047,
+  "run_id": "51088637225",
+  "started": 1797951460.8414102,
+  "ended": 1797951829.3649783,
   "live": [
-   "Agent00"
+   "Agent00",
+   "HutchMF"
   ],
-  "recorded": [],
-  "clips": [],
+  "recorded": [
+   "HutchMF"
+  ],
+  "clips": [
+   622618609
+  ],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.12",
@@ -405,20 +410,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50653587963",
-   "started": 1797785993.1976378,
-   "ended": 1797786416.9629574,
-   "kind": "session",
-   "live": [
-    "Tfue",
-    "sodapoppin"
-   ],
-   "recorded": [
-    "Tfue"
-   ],
-   "clips": []
-  },
   {
    "run_id": "50665518956",
    "started": 1797792669.57849,
@@ -823,6 +814,22 @@
    ],
    "recorded": [],
    "clips": []
+  },
+  {
+   "run_id": "51088637225",
+   "started": 1797951460.8414102,
+   "ended": 1797951829.3649783,
+   "kind": "session",
+   "live": [
+    "Agent00",
+    "HutchMF"
+   ],
+   "recorded": [
+    "HutchMF"
+   ],
+   "clips": [
+    622618609
+   ]
   }
  ],
  "internal": {
@@ -926,16 +933,16 @@
    },
    {
     "streamer": "HutchMF",
-    "clips": 10,
+    "clips": 11,
     "approved": 8,
-    "rejected": 2,
+    "rejected": 3,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 3,
     "posted": 0,
     "score": 0.3,
     "accept_rate": 25.0,
-    "approve_rate": 80.0
+    "approve_rate": 72.7
    },
    {
     "streamer": "JasonTheWeen",
@@ -1110,16 +1117,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 67,
+    "clips": 68,
     "approved": 37,
-    "rejected": 30,
+    "rejected": 31,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.3,
     "accept_rate": 24.3,
-    "approve_rate": 55.2
+    "approve_rate": 54.4
    }
   ],
   "by_sub_niche": [
@@ -1229,16 +1236,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 67,
+    "clips": 68,
     "approved": 37,
-    "rejected": 30,
+    "rejected": 31,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.3,
     "accept_rate": 24.3,
-    "approve_rate": 55.2
+    "approve_rate": 54.4
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1400,16 +1407,16 @@
    },
    {
     "hour": 14,
-    "clips": 16,
+    "clips": 17,
     "approved": 15,
-    "rejected": 1,
+    "rejected": 2,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 0,
     "posted": 0,
     "score": 0.1,
     "accept_rate": 0.0,
-    "approve_rate": 93.8
+    "approve_rate": 88.2
    },
    {
     "hour": 15,
@@ -1493,16 +1500,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 67,
+    "clips": 68,
     "approved": 37,
-    "rejected": 30,
+    "rejected": 31,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.3,
     "accept_rate": 24.3,
-    "approve_rate": 55.2
+    "approve_rate": 54.4
    },
    {
     "kind": "studio",
@@ -1536,8 +1543,8 @@
    },
    {
     "reason": "audio:mostly_muted",
-    "n": 4,
-    "by_gate": 4
+    "n": 5,
+    "by_gate": 5
    },
    {
     "reason": "#Badstorywriting, #Badstyle",
