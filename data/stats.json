@@ -1,5 +1,5 @@
 {
- "generated": 1798054807.4064791,
+ "generated": 1798055620.6448576,
  "counts": {
   "approved": 146,
   "rejected": 31
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 50,
+   "sessions_live": 51,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -177,7 +177,7 @@
    "highlight_chunks": 38,
    "approved": 6,
    "rejected": 2,
-   "sessions_live": 65,
+   "sessions_live": 66,
    "weight": 1.0,
    "hit_rate": 9.2
   },
@@ -388,10 +388,13 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "51398891879",
-  "started": 1798048730.217275,
-  "ended": 1798048741.5701325,
-  "live": [],
+  "run_id": "51423344033",
+  "started": 1798055514.8354993,
+  "ended": 1798055620.2617185,
+  "live": [
+   "IShowSpeed",
+   "Lacy"
+  ],
   "recorded": [],
   "clips": [],
   "errors": [],
@@ -403,21 +406,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50895034346",
-   "started": 1797885981.233352,
-   "ended": 1797886404.8105335,
-   "kind": "session",
-   "live": [
-    "Agent00",
-    "HutchMF"
-   ],
-   "recorded": [
-    "Agent00",
-    "HutchMF"
-   ],
-   "clips": []
-  },
   {
    "run_id": "50906435041",
    "started": 1797889551.3893616,
@@ -817,6 +805,18 @@
    "ended": 1798048741.5701325,
    "kind": "session",
    "live": [],
+   "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "51423344033",
+   "started": 1798055514.8354993,
+   "ended": 1798055620.2617185,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy"
+   ],
    "recorded": [],
    "clips": []
   }
