@@ -1,0 +1,75 @@
+{
+ "run_id": "51241864161",
+ "kind": "session",
+ "started": 1797998145.494719,
+ "ended": 1797998538.7555387,
+ "live": [
+  "CaseOh",
+  "NickEh30",
+  "TheBurntPeanut",
+  "xQc"
+ ],
+ "recorded": [
+  "CaseOh",
+  "NickEh30",
+  "TheBurntPeanut",
+  "xQc"
+ ],
+ "clips": [],
+ "skipped_candidates": 2,
+ "streamers": {
+  "joebartolozzi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "TheBurntPeanut": {
+   "live": true,
+   "platform": "twitch",
+   "title": "TESTICULAR-TASTIC PARTY GAMES | GOOSE GOOSE DUCK | John x Kona x Panda x Winnie x Pheetus x Drac x Delirious | #BUNGULATE",
+   "viewers": 45991,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "xQc": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🌫️LIVE🌫️CLICK🌫️AI DRAMA🌫️NEWS🌫️VIDEOS🌫️CLIPS🌫️REACTS🌫️GAMES🌫️MAKING GOTY🌫️LIVE ON AIR🌫️COOL🌫️PULL UP QUICK🌫️BEFORE PC GOES OUT",
+   "viewers": 51047,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "CaseOh": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🟨LOSING MY MIND🟨",
+   "viewers": 46803,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "NickEh30": {
+   "live": true,
+   "platform": "kick",
+   "title": "Official NickEh30 Fortnite Stream (24/7)",
+   "viewers": 0,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
