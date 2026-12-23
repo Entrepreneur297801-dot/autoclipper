@@ -1,5 +1,5 @@
 {
- "generated": 1798033859.2451794,
+ "generated": 1798034704.714262,
  "counts": {
   "approved": 145,
   "rejected": 31
@@ -85,13 +85,13 @@
   {
    "name": "CohhCarnage",
    "enabled": true,
-   "chunks": 15,
+   "chunks": 16,
    "highlight_chunks": 13,
    "approved": 1,
    "rejected": 1,
-   "sessions_live": 15,
+   "sessions_live": 16,
    "weight": 1.0,
-   "hit_rate": 6.7
+   "hit_rate": 6.2
   },
   {
    "name": "emiru",
@@ -388,14 +388,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "51313863650",
-  "started": 1798023150.2103484,
-  "ended": 1798023566.673724,
+  "run_id": "51350633542",
+  "started": 1798034598.8479266,
+  "ended": 1798034704.3838573,
   "live": [
-   "Tfue"
+   "CohhCarnage"
   ],
   "recorded": [
-   "Tfue"
+   "CohhCarnage"
   ],
   "clips": [],
   "errors": [],
@@ -407,17 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50817999410",
-   "started": 1797862046.542713,
-   "ended": 1797862152.137418,
-   "kind": "session",
-   "live": [
-    "Agent00"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "50828244269",
    "started": 1797865197.7234974,
@@ -821,6 +810,19 @@
    ],
    "recorded": [
     "Tfue"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "51350633542",
+   "started": 1798034598.8479266,
+   "ended": 1798034704.3838573,
+   "kind": "session",
+   "live": [
+    "CohhCarnage"
+   ],
+   "recorded": [
+    "CohhCarnage"
    ],
    "clips": []
   }

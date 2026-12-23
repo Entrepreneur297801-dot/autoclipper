@@ -1,0 +1,60 @@
+{
+ "run_id": "51350633542",
+ "kind": "session",
+ "started": 1798034598.8479266,
+ "ended": 1798034704.3838573,
+ "live": [
+  "CohhCarnage"
+ ],
+ "recorded": [
+  "CohhCarnage"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Agent00": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Zerkaa": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Syndicate": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "HutchMF": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CohhCarnage": {
+   "live": true,
+   "platform": "twitch",
+   "title": "MERRY CHRISTMAS! - !Drops/!SubGift - FIRST TIME in ACT 5! Let's GO! POE2! - !Beanie is BACK! - !Emberville on Jan 7th",
+   "viewers": 6538,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
