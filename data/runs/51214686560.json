@@ -1,0 +1,67 @@
+{
+ "run_id": "51214686560",
+ "kind": "session",
+ "started": 1797988009.589342,
+ "ended": 1797988385.1032362,
+ "live": [
+  "IShowSpeed",
+  "JasonTheWeen",
+  "Lacy",
+  "StableRonaldo"
+ ],
+ "recorded": [
+  "JasonTheWeen",
+  "StableRonaldo"
+ ],
+ "clips": [],
+ "skipped_candidates": 1,
+ "streamers": {
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "IShowSpeed": {
+   "live": true,
+   "platform": "youtube",
+   "title": "irl stream in Singapore 🇸🇬",
+   "viewers": 0,
+   "error": null
+  },
+  "JasonTheWeen": {
+   "live": true,
+   "platform": "twitch",
+   "title": "⛄JASON X DUB X TBANKS⛄CHRISTMAS VIBES⛄BACK TO ARLINGTON TMR⛄NYC SOON⛄",
+   "viewers": 11010,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "youtube",
+   "title": ".",
+   "viewers": 0,
+   "error": null
+  },
+  "StableRonaldo": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🐲NOT LEAVING THE CARD SHOP UNTIL I PULL A MAXWIN🐲WHITE ROOM S00N🐲PO BOX 24TH🐲JOIN NOW🐲[twitter/insta stableronaldo] !po !com !subs",
+   "viewers": 30729,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
