@@ -1,0 +1,17 @@
+{
+ "run_id": "51398891879",
+ "kind": "session",
+ "started": 1798048730.217275,
+ "ended": 1798048741.5701325,
+ "live": [],
+ "recorded": [],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {},
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
