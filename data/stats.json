@@ -1,7 +1,7 @@
 {
- "generated": 1798055706.5430467,
+ "generated": 1798057133.7952662,
  "counts": {
-  "approved": 146,
+  "approved": 147,
   "rejected": 31
  },
  "rejections": [
@@ -382,7 +382,7 @@
   },
   {
    "day": "2026-12-23",
-   "approved": 3,
+   "approved": 4,
    "rejected": 0
   }
  ],
@@ -823,10 +823,10 @@
  ],
  "internal": {
   "triage": {
-   "pending": 93,
+   "pending": 94,
    "rejected": 26,
-   "accepted": 10,
-   "reedit": 4
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1093,8 +1093,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 96,
-    "approved": 96,
+    "clips": 97,
+    "approved": 97,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1251,8 +1251,8 @@
    },
    {
     "sub_niche": "undercover-admin-trolling",
-    "clips": 10,
-    "approved": 10,
+    "clips": 11,
+    "approved": 11,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1435,8 +1435,8 @@
    },
    {
     "hour": 20,
-    "clips": 21,
-    "approved": 21,
+    "clips": 22,
+    "approved": 22,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1502,8 +1502,8 @@
    },
    {
     "kind": "studio",
-    "clips": 96,
-    "approved": 96,
+    "clips": 97,
+    "approved": 97,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1546,6 +1546,11 @@
     "by_gate": 2
    },
    {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
@@ -1556,17 +1561,12 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
     "n": 1,
     "by_you": 1
    }
