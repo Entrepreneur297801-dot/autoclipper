@@ -1,0 +1,65 @@
+{
+ "run_id": "51456121219",
+ "kind": "session",
+ "started": 1798065946.0691934,
+ "ended": 1798066347.9141383,
+ "live": [
+  "hasanabi",
+  "sodapoppin"
+ ],
+ "recorded": [
+  "hasanabi",
+  "sodapoppin"
+ ],
+ "clips": [],
+ "skipped_candidates": 1,
+ "streamers": {
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Tfue": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "emiru": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "2026 BESTS AND WORSTS🗽US ISRAEL RELATIONS🗽ANTHROPIC IS RUN BY AI? (HYPE)🗽CHUDWATCH🗽NEW HBOMBER?!🗽HOLIDAY HASSY🗽",
+   "viewers": 26996,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "twitch",
+   "title": "Merry chrystmas DMT SOLO runs balance druid tryna make money anything but ZF please  | !merch !podcast !gamersupps !starforge !youtube",
+   "viewers": 15682,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
