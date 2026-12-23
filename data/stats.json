@@ -1,5 +1,5 @@
 {
- "generated": 1798043981.2552118,
+ "generated": 1798045028.6818826,
  "counts": {
   "approved": 146,
   "rejected": 31
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 35,
+   "chunks": 36,
    "highlight_chunks": 14,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 33,
+   "sessions_live": 34,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -388,14 +388,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "51374146845",
-  "started": 1798041203.1180847,
-  "ended": 1798041308.6895757,
+  "run_id": "51387181600",
+  "started": 1798044922.5748475,
+  "ended": 1798045028.0930004,
   "live": [
-   "NickEh30"
+   "Tfue"
   ],
   "recorded": [
-   "NickEh30"
+   "Tfue"
   ],
   "clips": [],
   "errors": [],
@@ -407,17 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50850878178",
-   "started": 1797871993.6139405,
-   "ended": 1797872099.385834,
-   "kind": "session",
-   "live": [
-    "sodapoppin"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "50884474314",
    "started": 1797882603.6977596,
@@ -824,14 +813,27 @@
     "NickEh30"
    ],
    "clips": []
+  },
+  {
+   "run_id": "51387181600",
+   "started": 1798044922.5748475,
+   "ended": 1798045028.0930004,
+   "kind": "session",
+   "live": [
+    "Tfue"
+   ],
+   "recorded": [
+    "Tfue"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "pending": 93,
    "rejected": 26,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1551,11 +1553,6 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
@@ -1566,12 +1563,17 @@
     "by_you": 1
    },
    {
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    }
