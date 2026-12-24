@@ -1,5 +1,5 @@
 {
- "generated": 1798083705.6159496,
+ "generated": 1798085059.6479478,
  "counts": {
   "approved": 148,
   "rejected": 32
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 147,
+   "chunks": 148,
    "highlight_chunks": 12,
    "approved": 0,
    "rejected": 2,
-   "sessions_live": 77,
+   "sessions_live": 78,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -272,13 +272,13 @@
   {
    "name": "TheBurntPeanut",
    "enabled": true,
-   "chunks": 13,
-   "highlight_chunks": 12,
+   "chunks": 14,
+   "highlight_chunks": 13,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 13,
+   "sessions_live": 14,
    "weight": 1.0,
-   "hit_rate": 7.7
+   "hit_rate": 7.1
   },
   {
    "name": "xQc",
@@ -388,14 +388,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "51495867376",
-  "started": 1798081062.6473277,
-  "ended": 1798081485.1355164,
+  "run_id": "51504348962",
+  "started": 1798084529.6933112,
+  "ended": 1798084944.9902477,
   "live": [
-   "Agent00"
+   "NickEh30",
+   "TheBurntPeanut"
   ],
   "recorded": [
-   "Agent00"
+   "NickEh30",
+   "TheBurntPeanut"
   ],
   "clips": [],
   "errors": [],
@@ -407,19 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50976135263",
-   "started": 1797915390.6435227,
-   "ended": 1797915786.9980762,
-   "kind": "session",
-   "live": [
-    "Tfue"
-   ],
-   "recorded": [
-    "Tfue"
-   ],
-   "clips": []
-  },
   {
    "run_id": "50996619652",
    "started": 1797923267.127414,
@@ -810,6 +799,21 @@
    ],
    "recorded": [
     "Agent00"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "51504348962",
+   "started": 1798084529.6933112,
+   "ended": 1798084944.9902477,
+   "kind": "session",
+   "live": [
+    "NickEh30",
+    "TheBurntPeanut"
+   ],
+   "recorded": [
+    "NickEh30",
+    "TheBurntPeanut"
    ],
    "clips": []
   }
