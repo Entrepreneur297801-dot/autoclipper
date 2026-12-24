@@ -1,5 +1,5 @@
 {
- "generated": 1798080161.3277774,
+ "generated": 1798081600.0216422,
  "counts": {
   "approved": 148,
   "rejected": 32
@@ -30,13 +30,13 @@
   {
    "name": "Agent00",
    "enabled": true,
-   "chunks": 11,
-   "highlight_chunks": 10,
+   "chunks": 12,
+   "highlight_chunks": 11,
    "approved": 1,
    "rejected": 1,
-   "sessions_live": 22,
+   "sessions_live": 23,
    "weight": 1.0,
-   "hit_rate": 9.1
+   "hit_rate": 8.3
   },
   {
    "name": "Alanzoka",
@@ -388,18 +388,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "51488207498",
-  "started": 1798078043.7399442,
-  "ended": 1798078365.8537412,
+  "run_id": "51495867376",
+  "started": 1798081062.6473277,
+  "ended": 1798081485.1355164,
   "live": [
    "Agent00"
   ],
   "recorded": [
    "Agent00"
   ],
-  "clips": [
-   623884438
-  ],
+  "clips": [],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.12",
@@ -409,27 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50967042258",
-   "started": 1797911724.5797038,
-   "ended": 1797912101.8002894,
-   "kind": "session",
-   "live": [
-    "CaseOh",
-    "NickEh30",
-    "TheBurntPeanut",
-    "xQc"
-   ],
-   "recorded": [
-    "CaseOh",
-    "NickEh30",
-    "TheBurntPeanut",
-    "xQc"
-   ],
-   "clips": [
-    622221246
-   ]
-  },
   {
    "run_id": "50976135263",
    "started": 1797915390.6435227,
@@ -822,6 +799,19 @@
    "clips": [
     623884438
    ]
+  },
+  {
+   "run_id": "51495867376",
+   "started": 1798081062.6473277,
+   "ended": 1798081485.1355164,
+   "kind": "session",
+   "live": [
+    "Agent00"
+   ],
+   "recorded": [
+    "Agent00"
+   ],
+   "clips": []
   }
  ],
  "internal": {
