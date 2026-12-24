@@ -1,5 +1,5 @@
 {
- "generated": 1798073638.2125013,
+ "generated": 1798074281.695844,
  "counts": {
   "approved": 147,
   "rejected": 31
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 51,
+   "sessions_live": 52,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -177,7 +177,7 @@
    "highlight_chunks": 38,
    "approved": 6,
    "rejected": 2,
-   "sessions_live": 66,
+   "sessions_live": 67,
    "weight": 1.0,
    "hit_rate": 9.2
   },
@@ -239,11 +239,11 @@
   {
    "name": "StableRonaldo",
    "enabled": true,
-   "chunks": 63,
+   "chunks": 64,
    "highlight_chunks": 35,
    "approved": 1,
    "rejected": 2,
-   "sessions_live": 16,
+   "sessions_live": 17,
    "weight": 1.0,
    "hit_rate": 1.6
   },
@@ -388,16 +388,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "51456121219",
-  "started": 1798065946.0691934,
-  "ended": 1798066347.9141383,
+  "run_id": "51478501777",
+  "started": 1798074175.7828927,
+  "ended": 1798074281.2557373,
   "live": [
-   "hasanabi",
-   "sodapoppin"
+   "IShowSpeed",
+   "Lacy",
+   "StableRonaldo"
   ],
   "recorded": [
-   "hasanabi",
-   "sodapoppin"
+   "StableRonaldo"
   ],
   "clips": [],
   "errors": [],
@@ -409,17 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "50950533918",
-   "started": 1797905181.1062002,
-   "ended": 1797905286.5063965,
-   "kind": "session",
-   "live": [
-    "Agent00"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "50958544713",
    "started": 1797908277.54527,
@@ -812,6 +801,21 @@
    "recorded": [
     "hasanabi",
     "sodapoppin"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "51478501777",
+   "started": 1798074175.7828927,
+   "ended": 1798074281.2557373,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy",
+    "StableRonaldo"
+   ],
+   "recorded": [
+    "StableRonaldo"
    ],
    "clips": []
   }
