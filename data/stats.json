@@ -1,8 +1,8 @@
 {
- "generated": 1798120269.3068619,
+ "generated": 1798121484.7121017,
  "counts": {
-  "approved": 149,
-  "rejected": 32
+  "rejected": 32,
+  "approved": 149
  },
  "rejections": [
   {
@@ -85,13 +85,13 @@
   {
    "name": "CohhCarnage",
    "enabled": true,
-   "chunks": 17,
-   "highlight_chunks": 14,
+   "chunks": 18,
+   "highlight_chunks": 15,
    "approved": 1,
    "rejected": 1,
-   "sessions_live": 17,
+   "sessions_live": 18,
    "weight": 1.0,
-   "hit_rate": 5.9
+   "hit_rate": 5.6
   },
   {
    "name": "emiru",
@@ -388,13 +388,15 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "51570078538",
-  "started": 1798109805.6778734,
-  "ended": 1798109911.1916995,
+  "run_id": "51600400959",
+  "started": 1798121082.423491,
+  "ended": 1798121482.5961103,
   "live": [
-   "sodapoppin"
+   "CohhCarnage"
   ],
-  "recorded": [],
+  "recorded": [
+   "CohhCarnage"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -405,17 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "51077193672",
-   "started": 1797948382.7325835,
-   "ended": 1797948488.1039047,
-   "kind": "session",
-   "live": [
-    "Agent00"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "51088637225",
    "started": 1797951460.8414102,
@@ -810,14 +801,27 @@
    ],
    "recorded": [],
    "clips": []
+  },
+  {
+   "run_id": "51600400959",
+   "started": 1798121082.423491,
+   "ended": 1798121482.5961103,
+   "kind": "session",
+   "live": [
+    "CohhCarnage"
+   ],
+   "recorded": [
+    "CohhCarnage"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "pending": 96,
    "rejected": 26,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1537,11 +1541,6 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
@@ -1552,12 +1551,17 @@
     "by_you": 1
    },
    {
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    }
