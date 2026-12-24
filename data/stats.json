@@ -1,5 +1,5 @@
 {
- "generated": 1798153701.9320674,
+ "generated": 1798156348.3995848,
  "counts": {
   "approved": 151,
   "rejected": 32
@@ -74,11 +74,11 @@
   {
    "name": "Cinna",
    "enabled": true,
-   "chunks": 6,
-   "highlight_chunks": 6,
+   "chunks": 7,
+   "highlight_chunks": 7,
    "approved": 0,
    "rejected": 2,
-   "sessions_live": 6,
+   "sessions_live": 7,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -388,15 +388,14 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "51680871482",
-  "started": 1798152492.3538332,
-  "ended": 1798152914.74266,
+  "run_id": "51688115673",
+  "started": 1798155813.1807544,
+  "ended": 1798156212.039702,
   "live": [
-   "hasanabi",
-   "sodapoppin"
+   "Cinna"
   ],
   "recorded": [
-   "hasanabi"
+   "Cinna"
   ],
   "clips": [],
   "errors": [],
@@ -408,25 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "51241864161",
-   "started": 1797998145.494719,
-   "ended": 1797998538.7555387,
-   "kind": "session",
-   "live": [
-    "CaseOh",
-    "NickEh30",
-    "TheBurntPeanut",
-    "xQc"
-   ],
-   "recorded": [
-    "CaseOh",
-    "NickEh30",
-    "TheBurntPeanut",
-    "xQc"
-   ],
-   "clips": []
-  },
   {
    "run_id": "51251433267",
    "started": 1798001847.1315033,
@@ -805,6 +785,19 @@
    ],
    "recorded": [
     "hasanabi"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "51688115673",
+   "started": 1798155813.1807544,
+   "ended": 1798156212.039702,
+   "kind": "session",
+   "live": [
+    "Cinna"
+   ],
+   "recorded": [
+    "Cinna"
    ],
    "clips": []
   }
