@@ -1,5 +1,5 @@
 {
- "generated": 1798123253.2593083,
+ "generated": 1798124695.652177,
  "counts": {
   "approved": 150,
   "rejected": 32
@@ -85,13 +85,13 @@
   {
    "name": "CohhCarnage",
    "enabled": true,
-   "chunks": 18,
-   "highlight_chunks": 15,
+   "chunks": 19,
+   "highlight_chunks": 16,
    "approved": 1,
    "rejected": 1,
-   "sessions_live": 18,
+   "sessions_live": 19,
    "weight": 1.0,
-   "hit_rate": 5.6
+   "hit_rate": 5.3
   },
   {
    "name": "emiru",
@@ -118,13 +118,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 43,
-   "highlight_chunks": 30,
+   "chunks": 44,
+   "highlight_chunks": 31,
    "approved": 8,
    "rejected": 3,
-   "sessions_live": 27,
+   "sessions_live": 28,
    "weight": 1.0,
-   "hit_rate": 18.6
+   "hit_rate": 18.2
   },
   {
    "name": "IShowSpeed",
@@ -388,14 +388,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "51600400959",
-  "started": 1798121082.423491,
-  "ended": 1798121482.5961103,
+  "run_id": "51609096395",
+  "started": 1798124144.917739,
+  "ended": 1798124565.8490539,
   "live": [
-   "CohhCarnage"
+   "CohhCarnage",
+   "HutchMF"
   ],
   "recorded": [
-   "CohhCarnage"
+   "CohhCarnage",
+   "HutchMF"
   ],
   "clips": [],
   "errors": [],
@@ -407,22 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "51088637225",
-   "started": 1797951460.8414102,
-   "ended": 1797951829.3649783,
-   "kind": "session",
-   "live": [
-    "Agent00",
-    "HutchMF"
-   ],
-   "recorded": [
-    "HutchMF"
-   ],
-   "clips": [
-    622618609
-   ]
-  },
   {
    "run_id": "51101503905",
    "started": 1797954838.8843296,
@@ -812,6 +798,21 @@
    ],
    "recorded": [
     "CohhCarnage"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "51609096395",
+   "started": 1798124144.917739,
+   "ended": 1798124565.8490539,
+   "kind": "session",
+   "live": [
+    "CohhCarnage",
+    "HutchMF"
+   ],
+   "recorded": [
+    "CohhCarnage",
+    "HutchMF"
    ],
    "clips": []
   }
