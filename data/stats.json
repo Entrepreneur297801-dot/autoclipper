@@ -1,8 +1,8 @@
 {
- "generated": 1798228810.911131,
+ "generated": 1798229923.1096313,
  "counts": {
-  "approved": 154,
-  "rejected": 32
+  "rejected": 32,
+  "approved": 155
  },
  "rejections": [
   {
@@ -382,7 +382,7 @@
   },
   {
    "day": "2026-12-25",
-   "approved": 3,
+   "approved": 4,
    "rejected": 0
   }
  ],
@@ -806,10 +806,10 @@
  ],
  "internal": {
   "triage": {
-   "pending": 101,
+   "pending": 102,
    "rejected": 26,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1076,8 +1076,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 104,
-    "approved": 104,
+    "clips": 105,
+    "approved": 105,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1182,8 +1182,8 @@
    },
    {
     "sub_niche": "noob-vs-pro-twist",
-    "clips": 11,
-    "approved": 11,
+    "clips": 12,
+    "approved": 12,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1418,8 +1418,8 @@
    },
    {
     "hour": 20,
-    "clips": 23,
-    "approved": 23,
+    "clips": 24,
+    "approved": 24,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1485,8 +1485,8 @@
    },
    {
     "kind": "studio",
-    "clips": 104,
-    "approved": 104,
+    "clips": 105,
+    "approved": 105,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1529,11 +1529,6 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
@@ -1544,12 +1539,17 @@
     "by_you": 1
    },
    {
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    }
