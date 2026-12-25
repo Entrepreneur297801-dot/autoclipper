@@ -1,5 +1,5 @@
 {
- "generated": 1798159923.4717705,
+ "generated": 1798161206.4800813,
  "counts": {
   "approved": 151,
   "rejected": 32
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 54,
+   "sessions_live": 55,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -177,7 +177,7 @@
    "highlight_chunks": 38,
    "approved": 6,
    "rejected": 2,
-   "sessions_live": 69,
+   "sessions_live": 70,
    "weight": 1.0,
    "hit_rate": 9.2
   },
@@ -239,13 +239,13 @@
   {
    "name": "StableRonaldo",
    "enabled": true,
-   "chunks": 64,
-   "highlight_chunks": 35,
+   "chunks": 65,
+   "highlight_chunks": 36,
    "approved": 1,
    "rejected": 2,
-   "sessions_live": 17,
+   "sessions_live": 18,
    "weight": 1.0,
-   "hit_rate": 1.6
+   "hit_rate": 1.5
   },
   {
    "name": "Syndicate",
@@ -388,14 +388,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "51688115673",
-  "started": 1798155813.1807544,
-  "ended": 1798156212.039702,
+  "run_id": "51698595445",
+  "started": 1798160667.8168006,
+  "ended": 1798161097.7110333,
   "live": [
-   "Cinna"
+   "IShowSpeed",
+   "Lacy",
+   "StableRonaldo"
   ],
   "recorded": [
-   "Cinna"
+   "StableRonaldo"
   ],
   "clips": [],
   "errors": [],
@@ -407,19 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "51251433267",
-   "started": 1798001847.1315033,
-   "ended": 1798002273.5421767,
-   "kind": "session",
-   "live": [
-    "Tfue"
-   ],
-   "recorded": [
-    "Tfue"
-   ],
-   "clips": []
-  },
   {
    "run_id": "51272247541",
    "started": 1798009657.983752,
@@ -798,6 +787,21 @@
    ],
    "recorded": [
     "Cinna"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "51698595445",
+   "started": 1798160667.8168006,
+   "ended": 1798161097.7110333,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy",
+    "StableRonaldo"
+   ],
+   "recorded": [
+    "StableRonaldo"
    ],
    "clips": []
   }
