@@ -1,7 +1,7 @@
 {
- "generated": 1798207177.110716,
+ "generated": 1798208907.223236,
  "counts": {
-  "approved": 153,
+  "approved": 154,
   "rejected": 32
  },
  "rejections": [
@@ -382,7 +382,7 @@
   },
   {
    "day": "2026-12-25",
-   "approved": 2,
+   "approved": 3,
    "rejected": 0
   }
  ],
@@ -804,7 +804,7 @@
  ],
  "internal": {
   "triage": {
-   "pending": 100,
+   "pending": 101,
    "rejected": 26,
    "reedit": 4,
    "accepted": 10
@@ -1074,8 +1074,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 103,
-    "approved": 103,
+    "clips": 104,
+    "approved": 104,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1102,8 +1102,8 @@
   "by_sub_niche": [
    {
     "sub_niche": "adopt-me-scammer-karma",
-    "clips": 8,
-    "approved": 8,
+    "clips": 9,
+    "approved": 9,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1377,8 +1377,8 @@
    },
    {
     "hour": 14,
-    "clips": 19,
-    "approved": 17,
+    "clips": 20,
+    "approved": 18,
     "rejected": 2,
     "quarantined": 0,
     "accepted": 0,
@@ -1386,7 +1386,7 @@
     "posted": 0,
     "score": 0.1,
     "accept_rate": 0.0,
-    "approve_rate": 89.5
+    "approve_rate": 90.0
    },
    {
     "hour": 15,
@@ -1483,8 +1483,8 @@
    },
    {
     "kind": "studio",
-    "clips": 103,
-    "approved": 103,
+    "clips": 104,
+    "approved": 104,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
