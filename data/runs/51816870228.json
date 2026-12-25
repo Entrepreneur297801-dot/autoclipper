@@ -1,0 +1,55 @@
+{
+ "run_id": "51816870228",
+ "kind": "session",
+ "started": 1798217289.985832,
+ "ended": 1798217395.5101228,
+ "live": [
+  "sodapoppin"
+ ],
+ "recorded": [],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "hasanabi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Tfue": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "emiru": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "youtube",
+   "title": "Not streaming on the 24th and 25th - Sodapoppin Live",
+   "viewers": 0,
+   "error": null
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
