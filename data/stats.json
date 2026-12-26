@@ -1,8 +1,8 @@
 {
- "generated": 1798317093.219683,
+ "generated": 1798317795.3175077,
  "counts": {
-  "approved": 159,
-  "rejected": 32
+  "rejected": 32,
+  "approved": 159
  },
  "rejections": [
   {
@@ -118,13 +118,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 46,
+   "chunks": 47,
    "highlight_chunks": 33,
    "approved": 8,
    "rejected": 3,
-   "sessions_live": 30,
+   "sessions_live": 31,
    "weight": 1.0,
-   "hit_rate": 17.4
+   "hit_rate": 17.0
   },
   {
    "name": "IShowSpeed",
@@ -388,14 +388,15 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "51998439122",
-  "started": 1798314050.1995203,
-  "ended": 1798314155.5721664,
+  "run_id": "52005564134",
+  "started": 1798317689.4506524,
+  "ended": 1798317794.9173977,
   "live": [
-   "IShowSpeed",
-   "Lacy"
+   "HutchMF"
   ],
-  "recorded": [],
+  "recorded": [
+   "HutchMF"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -406,18 +407,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "51655731334",
-   "started": 1798141743.526957,
-   "ended": 1798141848.9814222,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "51663994809",
    "started": 1798145180.0562546,
@@ -796,14 +785,27 @@
    ],
    "recorded": [],
    "clips": []
+  },
+  {
+   "run_id": "52005564134",
+   "started": 1798317689.4506524,
+   "ended": 1798317794.9173977,
+   "kind": "session",
+   "live": [
+    "HutchMF"
+   ],
+   "recorded": [
+    "HutchMF"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "pending": 106,
    "rejected": 26,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1523,11 +1525,6 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
@@ -1538,12 +1535,17 @@
     "by_you": 1
    },
    {
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    }
