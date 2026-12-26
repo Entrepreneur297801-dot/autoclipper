@@ -1,5 +1,5 @@
 {
- "generated": 1798249701.8662279,
+ "generated": 1798250967.998465,
  "counts": {
   "approved": 155,
   "rejected": 32
@@ -133,20 +133,20 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 59,
+   "sessions_live": 60,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "JasonTheWeen",
    "enabled": true,
-   "chunks": 63,
-   "highlight_chunks": 45,
+   "chunks": 64,
+   "highlight_chunks": 46,
    "approved": 6,
    "rejected": 3,
-   "sessions_live": 16,
+   "sessions_live": 17,
    "weight": 1.0,
-   "hit_rate": 9.5
+   "hit_rate": 9.4
   },
   {
    "name": "joebartolozzi",
@@ -177,7 +177,7 @@
    "highlight_chunks": 38,
    "approved": 6,
    "rejected": 2,
-   "sessions_live": 74,
+   "sessions_live": 75,
    "weight": 1.0,
    "hit_rate": 9.2
   },
@@ -388,14 +388,17 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "51874452697",
-  "started": 1798246924.6729743,
-  "ended": 1798247030.1846302,
+  "run_id": "51880778165",
+  "started": 1798250406.9980857,
+  "ended": 1798250818.1045175,
   "live": [
    "IShowSpeed",
+   "JasonTheWeen",
    "Lacy"
   ],
-  "recorded": [],
+  "recorded": [
+   "JasonTheWeen"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -406,21 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "51478501777",
-   "started": 1798074175.7828927,
-   "ended": 1798074281.2557373,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy",
-    "StableRonaldo"
-   ],
-   "recorded": [
-    "StableRonaldo"
-   ],
-   "clips": []
-  },
   {
    "run_id": "51488207498",
    "started": 1798078043.7399442,
@@ -796,6 +784,21 @@
     "Lacy"
    ],
    "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "51880778165",
+   "started": 1798250406.9980857,
+   "ended": 1798250818.1045175,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "JasonTheWeen",
+    "Lacy"
+   ],
+   "recorded": [
+    "JasonTheWeen"
+   ],
    "clips": []
   }
  ],
