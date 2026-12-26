@@ -1,8 +1,8 @@
 {
- "generated": 1798259930.6851864,
+ "generated": 1798260788.7055235,
  "counts": {
-  "rejected": 32,
-  "approved": 156
+  "approved": 156,
+  "rejected": 32
  },
  "rejections": [
   {
@@ -221,7 +221,7 @@
    "highlight_chunks": 12,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 54,
+   "sessions_live": 55,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -388,15 +388,13 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "51892612049",
-  "started": 1798256995.4956007,
-  "ended": 1798257101.1206996,
+  "run_id": "51898998718",
+  "started": 1798260682.6641178,
+  "ended": 1798260788.133489,
   "live": [
-   "NickEh30"
+   "sodapoppin"
   ],
-  "recorded": [
-   "NickEh30"
-  ],
+  "recorded": [],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -407,21 +405,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "51504348962",
-   "started": 1798084529.6933112,
-   "ended": 1798084944.9902477,
-   "kind": "session",
-   "live": [
-    "NickEh30",
-    "TheBurntPeanut"
-   ],
-   "recorded": [
-    "NickEh30",
-    "TheBurntPeanut"
-   ],
-   "clips": []
-  },
   {
    "run_id": "51513361893",
    "started": 1798088305.2342858,
@@ -796,14 +779,25 @@
     "NickEh30"
    ],
    "clips": []
+  },
+  {
+   "run_id": "51898998718",
+   "started": 1798260682.6641178,
+   "ended": 1798260788.133489,
+   "kind": "session",
+   "live": [
+    "sodapoppin"
+   ],
+   "recorded": [],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "pending": 103,
    "rejected": 26,
-   "accepted": 10,
-   "reedit": 4
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1523,6 +1517,11 @@
     "by_gate": 2
    },
    {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
@@ -1533,17 +1532,12 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
     "n": 1,
     "by_you": 1
    }
