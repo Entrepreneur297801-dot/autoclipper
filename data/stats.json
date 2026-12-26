@@ -1,8 +1,8 @@
 {
- "generated": 1798293060.4399083,
+ "generated": 1798294564.3099473,
  "counts": {
-  "approved": 157,
-  "rejected": 32
+  "rejected": 32,
+  "approved": 158
  },
  "rejections": [
   {
@@ -382,7 +382,7 @@
   },
   {
    "day": "2026-12-26",
-   "approved": 2,
+   "approved": 3,
    "rejected": 0
   }
  ],
@@ -798,10 +798,10 @@
  ],
  "internal": {
   "triage": {
-   "pending": 104,
+   "pending": 105,
    "rejected": 26,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1068,8 +1068,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 107,
-    "approved": 107,
+    "clips": 108,
+    "approved": 108,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1122,8 +1122,8 @@
    },
    {
     "sub_niche": "fake-bacon-hair-millionaire",
-    "clips": 11,
-    "approved": 11,
+    "clips": 12,
+    "approved": 12,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1371,8 +1371,8 @@
    },
    {
     "hour": 14,
-    "clips": 20,
-    "approved": 18,
+    "clips": 21,
+    "approved": 19,
     "rejected": 2,
     "quarantined": 0,
     "accepted": 0,
@@ -1380,7 +1380,7 @@
     "posted": 0,
     "score": 0.1,
     "accept_rate": 0.0,
-    "approve_rate": 90.0
+    "approve_rate": 90.5
    },
    {
     "hour": 15,
@@ -1477,8 +1477,8 @@
    },
    {
     "kind": "studio",
-    "clips": 107,
-    "approved": 107,
+    "clips": 108,
+    "approved": 108,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1521,11 +1521,6 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
@@ -1536,12 +1531,17 @@
     "by_you": 1
    },
    {
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    }
