@@ -1,0 +1,61 @@
+{
+ "run_id": "51918514705",
+ "kind": "session",
+ "started": 1798271902.4987113,
+ "ended": 1798272326.7916825,
+ "live": [
+  "JasonTheWeen",
+  "Lacy"
+ ],
+ "recorded": [
+  "JasonTheWeen"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "IShowSpeed": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "StableRonaldo": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "JasonTheWeen": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🎄MERRY🎄CHRISTMAS🎄BACK IN THE AGG🎄WHO WANNA GET BLESSED🎄ARLINGTON🎄SOB🎄",
+   "viewers": 12747,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "youtube",
+   "title": ".",
+   "viewers": 0,
+   "error": null
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
