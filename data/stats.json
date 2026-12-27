@@ -1,5 +1,5 @@
 {
- "generated": 1798399791.4827952,
+ "generated": 1798400651.5899937,
  "counts": {
   "approved": 164,
   "rejected": 32
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 66,
+   "sessions_live": 67,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -173,13 +173,13 @@
   {
    "name": "Lacy",
    "enabled": true,
-   "chunks": 67,
+   "chunks": 68,
    "highlight_chunks": 39,
    "approved": 7,
    "rejected": 2,
-   "sessions_live": 82,
+   "sessions_live": 83,
    "weight": 1.0,
-   "hit_rate": 10.4
+   "hit_rate": 10.3
   },
   {
    "name": "Marlon",
@@ -388,13 +388,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "52139209887",
-  "started": 1798389723.1887956,
-  "ended": 1798389828.792646,
+  "run_id": "52161285092",
+  "started": 1798400545.7036035,
+  "ended": 1798400651.258734,
   "live": [
-   "sodapoppin"
+   "IShowSpeed",
+   "Lacy"
   ],
-  "recorded": [],
+  "recorded": [
+   "Lacy"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -405,18 +408,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "51838467465",
-   "started": 1798227988.6120057,
-   "ended": 1798228094.2102659,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "51852081515",
    "started": 1798235000.7109995,
@@ -804,6 +795,20 @@
     "sodapoppin"
    ],
    "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "52161285092",
+   "started": 1798400545.7036035,
+   "ended": 1798400651.258734,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy"
+   ],
+   "recorded": [
+    "Lacy"
+   ],
    "clips": []
   }
  ],
