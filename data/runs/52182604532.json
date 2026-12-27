@@ -1,0 +1,75 @@
+{
+ "run_id": "52182604532",
+ "kind": "session",
+ "started": 1798411290.4865825,
+ "ended": 1798411711.7698386,
+ "live": [
+  "Tfue",
+  "emiru",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "recorded": [
+  "Tfue",
+  "emiru",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "hasanabi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "zackrawrr": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[DROPS ON] IM BACK--ALL NEWS+VIBECODING +FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP| @asmongold247",
+   "viewers": 40035,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "twitch",
+   "title": "whoooo im back. Gold farm/rank12/stealing others dopamine | !merch !podcast !gamersupps !starforge !youtube",
+   "viewers": 14745,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "Hunting Cheaters all day (579 Years)",
+   "viewers": 8405,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "emiru": {
+   "live": true,
+   "platform": "twitch",
+   "title": "SUB SUNDAY KANSAS EDITION :D ⭐🌻 VARIETY GAMING ⭐🌻 HOME FOR THE HOLIDAYS ⭐🌻 MAYBE LETTING U GUYS MEET MY DAD :D ⭐🌻 @EMIRU247 !paint",
+   "viewers": 14490,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.7.0",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

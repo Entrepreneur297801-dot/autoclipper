@@ -1,5 +1,5 @@
 {
- "generated": 1798410395.1548362,
+ "generated": 1798411823.687625,
  "counts": {
   "approved": 165,
   "rejected": 32
@@ -96,11 +96,11 @@
   {
    "name": "emiru",
    "enabled": true,
-   "chunks": 24,
-   "highlight_chunks": 17,
+   "chunks": 25,
+   "highlight_chunks": 18,
    "approved": 0,
    "rejected": 3,
-   "sessions_live": 21,
+   "sessions_live": 22,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -217,11 +217,11 @@
   {
    "name": "sodapoppin",
    "enabled": true,
-   "chunks": 17,
+   "chunks": 18,
    "highlight_chunks": 12,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 61,
+   "sessions_live": 62,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 39,
+   "chunks": 40,
    "highlight_chunks": 17,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 37,
+   "sessions_live": 38,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -294,13 +294,13 @@
   {
    "name": "zackrawrr",
    "enabled": true,
-   "chunks": 42,
+   "chunks": 43,
    "highlight_chunks": 26,
    "approved": 4,
    "rejected": 2,
-   "sessions_live": 17,
+   "sessions_live": 18,
    "weight": 1.0,
-   "hit_rate": 9.5
+   "hit_rate": 9.3
   },
   {
    "name": "Zerkaa",
@@ -388,16 +388,20 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "52175226634",
-  "started": 1798407512.5484514,
-  "ended": 1798407948.1110713,
+  "run_id": "52182604532",
+  "started": 1798411290.4865825,
+  "ended": 1798411711.7698386,
   "live": [
-   "NickEh30",
-   "xQc"
+   "Tfue",
+   "emiru",
+   "sodapoppin",
+   "zackrawrr"
   ],
   "recorded": [
-   "NickEh30",
-   "xQc"
+   "Tfue",
+   "emiru",
+   "sodapoppin",
+   "zackrawrr"
   ],
   "clips": [],
   "errors": [],
@@ -409,18 +413,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "51874452697",
-   "started": 1798246924.6729743,
-   "ended": 1798247030.1846302,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "51880778165",
    "started": 1798250406.9980857,
@@ -810,6 +802,25 @@
    "recorded": [
     "NickEh30",
     "xQc"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "52182604532",
+   "started": 1798411290.4865825,
+   "ended": 1798411711.7698386,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "emiru",
+    "sodapoppin",
+    "zackrawrr"
+   ],
+   "recorded": [
+    "Tfue",
+    "emiru",
+    "sodapoppin",
+    "zackrawrr"
    ],
    "clips": []
   }
