@@ -1,5 +1,5 @@
 {
- "generated": 1798407110.5072908,
+ "generated": 1798408058.8463836,
  "counts": {
   "approved": 165,
   "rejected": 32
@@ -195,11 +195,11 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 162,
+   "chunks": 163,
    "highlight_chunks": 13,
    "approved": 1,
    "rejected": 2,
-   "sessions_live": 92,
+   "sessions_live": 93,
    "weight": 1.0,
    "hit_rate": 0.6
   },
@@ -283,13 +283,13 @@
   {
    "name": "xQc",
    "enabled": true,
-   "chunks": 21,
-   "highlight_chunks": 16,
+   "chunks": 22,
+   "highlight_chunks": 17,
    "approved": 1,
    "rejected": 0,
-   "sessions_live": 21,
+   "sessions_live": 22,
    "weight": 1.0,
-   "hit_rate": 4.8
+   "hit_rate": 4.5
   },
   {
    "name": "zackrawrr",
@@ -388,14 +388,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "52168313757",
-  "started": 1798404066.623279,
-  "ended": 1798404490.7997732,
+  "run_id": "52175226634",
+  "started": 1798407512.5484514,
+  "ended": 1798407948.1110713,
   "live": [
-   "HutchMF"
+   "NickEh30",
+   "xQc"
   ],
   "recorded": [
-   "HutchMF"
+   "NickEh30",
+   "xQc"
   ],
   "clips": [],
   "errors": [],
@@ -407,20 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "51859109014",
-   "started": 1798238634.3170483,
-   "ended": 1798239054.993611,
-   "kind": "session",
-   "live": [
-    "hasanabi",
-    "sodapoppin"
-   ],
-   "recorded": [
-    "hasanabi"
-   ],
-   "clips": []
-  },
   {
    "run_id": "51874452697",
    "started": 1798246924.6729743,
@@ -807,6 +795,21 @@
    ],
    "recorded": [
     "HutchMF"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "52175226634",
+   "started": 1798407512.5484514,
+   "ended": 1798407948.1110713,
+   "kind": "session",
+   "live": [
+    "NickEh30",
+    "xQc"
+   ],
+   "recorded": [
+    "NickEh30",
+    "xQc"
    ],
    "clips": []
   }
