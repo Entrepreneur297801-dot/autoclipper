@@ -1,0 +1,230 @@
+{
+ "id": 626436850,
+ "parent_id": null,
+ "streamer": "Lacy",
+ "platform": "twitch",
+ "session_id": "Lacy-twitch-20261227010126",
+ "start_ts": 1798333292.0,
+ "end_ts": 1798333319.0,
+ "peak_ts": 1798333292.0,
+ "score": 4.915682939620705,
+ "audio_z": 0.4854119122028351,
+ "chat_z": 3.975094975662289,
+ "peak_type": "chat",
+ "status": "approved",
+ "reject_reason": null,
+ "reject_details": {
+  "visual": {
+   "counts": {
+    "awrah_immodesty": 0,
+    "gambling": 0,
+    "alcohol_intoxicants": 0,
+    "extreme_gore": 0,
+    "shirk_occult": 0
+   },
+   "model": "Qwen/Qwen3-VL-2B-Instruct",
+   "device": "github-runner-cpu",
+   "elapsed_s": 190.8,
+   "hits": {}
+  },
+  "separation_device": "oracle-cpu",
+  "low_confidence": [],
+  "muted_fraction": 0.297,
+  "music_windows": 16,
+  "music_fraction": 0.291,
+  "muted_words": 0,
+  "elapsed_s": 213.4
+ },
+ "transcript": "What? Wait, how did you get that cream? What do you mean, your cream is there? Yeah, mine comes with a little stylus to - What? That's racism. This is discrimination. This is discrimination.",
+ "mutes": [],
+ "traits": {
+  "streamer": "Lacy",
+  "platform": "twitch",
+  "platform_label": "Twitch",
+  "score": 4.916,
+  "peak_type": "chat",
+  "hour_utc": 1,
+  "duration": 60.0,
+  "audio_z": 0.49,
+  "chat_z": 3.98,
+  "final_duration": 18.52,
+  "layout": "vertical_blur",
+  "captions": true,
+  "language": "en",
+  "muted_words": 0,
+  "muted_fraction": 0.297
+ },
+ "render_spec": {
+  "layout": "vertical_blur",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": true,
+  "zoom": 1.0,
+  "speed": 1.0,
+  "crop_x": 0.0,
+  "text_overlay": "",
+  "watermark_text": "",
+  "trim_start": 0.0,
+  "trim_end": 0.0,
+  "max_duration": 60.0,
+  "punch_windows": [],
+  "punch_zoom": 1.28,
+  "focus": null
+ },
+ "language": "en",
+ "retries": 0,
+ "created": 1798333380.634997,
+ "updated": 1798333620.6733007,
+ "posted": 0,
+ "source_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sources/626436850.mp4",
+ "source_start": 1798333292.0,
+ "source_end": 1798333349.0,
+ "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/626436850.mp4",
+ "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/626436850.jpg",
+ "run_id": "52035033053",
+ "kind": "stream",
+ "channel": "main",
+ "sub_niche": null,
+ "platform_label": "Twitch",
+ "source_channel": "lacy",
+ "triage": "pending",
+ "triage_ts": null,
+ "triage_reason": null,
+ "triage_source": null,
+ "tags": null,
+ "sound_variant": 1,
+ "sfx_variants": [
+  {
+   "n": 1,
+   "name": "Vine Boom",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/626436850_1.m4a",
+   "plan": [
+    {
+     "t": 0.3,
+     "sound": "boom"
+    },
+    {
+     "t": 8.02,
+     "sound": "boom"
+    },
+    {
+     "t": 12.32,
+     "sound": "boom"
+    },
+    {
+     "t": 16.72,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Cartoon",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/626436850_2.m4a",
+   "plan": [
+    {
+     "t": 0.3,
+     "sound": "bonk"
+    },
+    {
+     "t": 2.9,
+     "sound": "bonk"
+    },
+    {
+     "t": 8.02,
+     "sound": "bonk"
+    },
+    {
+     "t": 12.32,
+     "sound": "bonk"
+    },
+    {
+     "t": 16.62,
+     "sound": "oof"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Reaction",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/626436850_3.m4a",
+   "plan": [
+    {
+     "t": 0.0,
+     "sound": "gasp"
+    },
+    {
+     "t": 7.67,
+     "sound": "gasp"
+    },
+    {
+     "t": 11.97,
+     "sound": "gasp"
+    },
+    {
+     "t": 16.62,
+     "sound": "applause"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Minimal",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/626436850_4.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 12.32,
+     "sound": "boom"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Chaos",
+   "url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/sfx/626436850_5.m4a",
+   "plan": [
+    {
+     "t": 0.05,
+     "sound": "whoosh"
+    },
+    {
+     "t": 1.76,
+     "sound": "bonk"
+    },
+    {
+     "t": 8.02,
+     "sound": "bonk"
+    },
+    {
+     "t": 12.32,
+     "sound": "boom"
+    },
+    {
+     "t": 16.62,
+     "sound": "applause"
+    }
+   ]
+  }
+ ],
+ "edit_style": {
+  "mode": "proven",
+  "techniques": [
+   "jumpcut_soft"
+  ],
+  "pieces": 4,
+  "removed_seconds": 8.48,
+  "punch_ins": 0,
+  "freezes": 0,
+  "focus": null
+ },
+ "ml_score": 0.2952,
+ "queue": null,
+ "mute_terms": [],
+ "halal_review": null,
+ "studio": null
+}
