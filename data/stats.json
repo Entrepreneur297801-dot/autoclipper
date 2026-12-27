@@ -1,7 +1,7 @@
 {
- "generated": 1798385469.6705394,
+ "generated": 1798386335.0775986,
  "counts": {
-  "approved": 163,
+  "approved": 164,
   "rejected": 32
  },
  "rejections": [
@@ -195,13 +195,13 @@
   {
    "name": "NickEh30",
    "enabled": true,
-   "chunks": 161,
-   "highlight_chunks": 12,
-   "approved": 0,
+   "chunks": 162,
+   "highlight_chunks": 13,
+   "approved": 1,
    "rejected": 2,
-   "sessions_live": 91,
+   "sessions_live": 92,
    "weight": 1.0,
-   "hit_rate": 0.0
+   "hit_rate": 0.6
   },
   {
    "name": "ohnePixel",
@@ -382,24 +382,24 @@
   },
   {
    "day": "2026-12-27",
-   "approved": 4,
+   "approved": 5,
    "rejected": 0
   }
  ],
  "social": [],
  "last_run": {
-  "run_id": "52124206636",
-  "started": 1798382467.5921118,
-  "ended": 1798382882.0605516,
+  "run_id": "52131429275",
+  "started": 1798385949.268744,
+  "ended": 1798386333.5783083,
   "live": [
-   "CohhCarnage",
-   "HutchMF"
+   "NickEh30"
   ],
   "recorded": [
-   "CohhCarnage",
-   "HutchMF"
+   "NickEh30"
   ],
-  "clips": [],
+  "clips": [
+   626963493
+  ],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.12",
@@ -409,19 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "51809286229",
-   "started": 1798213600.4546263,
-   "ended": 1798213705.974045,
-   "kind": "session",
-   "live": [
-    "NickEh30"
-   ],
-   "recorded": [
-    "NickEh30"
-   ],
-   "clips": []
-  },
   {
    "run_id": "51816870228",
    "started": 1798217289.985832,
@@ -807,11 +794,26 @@
     "HutchMF"
    ],
    "clips": []
+  },
+  {
+   "run_id": "52131429275",
+   "started": 1798385949.268744,
+   "ended": 1798386333.5783083,
+   "kind": "session",
+   "live": [
+    "NickEh30"
+   ],
+   "recorded": [
+    "NickEh30"
+   ],
+   "clips": [
+    626963493
+   ]
   }
  ],
  "internal": {
   "triage": {
-   "pending": 110,
+   "pending": 111,
    "rejected": 26,
    "reedit": 4,
    "accepted": 10
@@ -988,16 +990,16 @@
    },
    {
     "streamer": "NickEh30",
-    "clips": 2,
-    "approved": 0,
+    "clips": 3,
+    "approved": 1,
     "rejected": 2,
     "quarantined": 0,
     "accepted": 0,
     "swiped_left": 0,
     "posted": 0,
-    "score": null,
-    "accept_rate": null,
-    "approve_rate": 0.0
+    "score": 0.3,
+    "accept_rate": 0.0,
+    "approve_rate": 33.3
    },
    {
     "streamer": "ohnePixel",
@@ -1094,16 +1096,16 @@
    },
    {
     "source_platform": "Twitch",
-    "clips": 70,
-    "approved": 38,
+    "clips": 71,
+    "approved": 39,
     "rejected": 32,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.3,
-    "accept_rate": 23.7,
-    "approve_rate": 54.3
+    "accept_rate": 23.1,
+    "approve_rate": 54.9
    }
   ],
   "by_sub_niche": [
@@ -1213,16 +1215,16 @@
    },
    {
     "sub_niche": "stream_clips",
-    "clips": 70,
-    "approved": 38,
+    "clips": 71,
+    "approved": 39,
     "rejected": 32,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.3,
-    "accept_rate": 23.7,
-    "approve_rate": 54.3
+    "accept_rate": 23.1,
+    "approve_rate": 54.9
    },
    {
     "sub_niche": "strict-detention-chaos",
@@ -1397,8 +1399,8 @@
    },
    {
     "hour": 15,
-    "clips": 6,
-    "approved": 5,
+    "clips": 7,
+    "approved": 6,
     "rejected": 1,
     "quarantined": 0,
     "accepted": 0,
@@ -1406,7 +1408,7 @@
     "posted": 0,
     "score": 0.1,
     "accept_rate": 0.0,
-    "approve_rate": 83.3
+    "approve_rate": 85.7
    },
    {
     "hour": 16,
@@ -1477,16 +1479,16 @@
   "by_kind": [
    {
     "kind": "stream",
-    "clips": 70,
-    "approved": 38,
+    "clips": 71,
+    "approved": 39,
     "rejected": 32,
     "quarantined": 0,
     "accepted": 9,
     "swiped_left": 17,
     "posted": 0,
     "score": 0.3,
-    "accept_rate": 23.7,
-    "approve_rate": 54.3
+    "accept_rate": 23.1,
+    "approve_rate": 54.9
    },
    {
     "kind": "studio",

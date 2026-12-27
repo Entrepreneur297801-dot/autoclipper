@@ -1,0 +1,62 @@
+{
+ "run_id": "52131429275",
+ "kind": "session",
+ "started": 1798385949.268744,
+ "ended": 1798386333.5783083,
+ "live": [
+  "NickEh30"
+ ],
+ "recorded": [
+  "NickEh30"
+ ],
+ "clips": [
+  626963493
+ ],
+ "skipped_candidates": 0,
+ "streamers": {
+  "TheBurntPeanut": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "xQc": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CaseOh": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "joebartolozzi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "NickEh30": {
+   "live": true,
+   "platform": "twitch",
+   "title": "Drops On - New Sprites Grind | Code NickEh30 #EpicPartner",
+   "viewers": 1535,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.6.3",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
