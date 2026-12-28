@@ -1,0 +1,65 @@
+{
+ "run_id": "52312224811",
+ "kind": "session",
+ "started": 1798467189.0449326,
+ "ended": 1798467571.7753687,
+ "live": [
+  "CohhCarnage",
+  "HutchMF"
+ ],
+ "recorded": [
+  "CohhCarnage",
+  "HutchMF"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Agent00": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Zerkaa": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Syndicate": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CohhCarnage": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[!Drops] Path of Exile 2! - Warframe & Queen's Domain later! - !Beanie is BACK! - !Emberville on Jan 7th",
+   "viewers": 6751,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "HutchMF": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[NEW FREE DROPS X PAID DROPS DAY 2] TARKIE SEASON 2 | LOCKED IN DOMINATING ALL WHO STAND BEFORE THE GUT",
+   "viewers": 6998,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.7.0",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
