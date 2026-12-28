@@ -1,0 +1,60 @@
+{
+ "run_id": "52341817651",
+ "kind": "session",
+ "started": 1798477010.5348053,
+ "ended": 1798477443.1640208,
+ "live": [
+  "sodapoppin"
+ ],
+ "recorded": [
+  "sodapoppin"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "zackrawrr": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "hasanabi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Tfue": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "emiru": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "twitch",
+   "title": "Rank 12 finally. Maybe alts, maybe Poe2?  | !merch !podcast !gamersupps !starforge !youtube",
+   "viewers": 2940,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.7.0",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
