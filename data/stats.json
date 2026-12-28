@@ -1,5 +1,5 @@
 {
- "generated": 1798495543.2743556,
+ "generated": 1798498557.8657708,
  "counts": {
   "approved": 169,
   "rejected": 33
@@ -107,11 +107,11 @@
   {
    "name": "hasanabi",
    "enabled": true,
-   "chunks": 55,
+   "chunks": 56,
    "highlight_chunks": 34,
    "approved": 2,
    "rejected": 1,
-   "sessions_live": 27,
+   "sessions_live": 28,
    "weight": 1.0,
    "hit_rate": 3.6
   },
@@ -217,11 +217,11 @@
   {
    "name": "sodapoppin",
    "enabled": true,
-   "chunks": 19,
-   "highlight_chunks": 13,
+   "chunks": 20,
+   "highlight_chunks": 14,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 63,
+   "sessions_live": 64,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 40,
+   "chunks": 41,
    "highlight_chunks": 17,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 38,
+   "sessions_live": 39,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -294,13 +294,13 @@
   {
    "name": "zackrawrr",
    "enabled": true,
-   "chunks": 43,
+   "chunks": 44,
    "highlight_chunks": 26,
    "approved": 4,
    "rejected": 2,
-   "sessions_live": 18,
+   "sessions_live": 19,
    "weight": 1.0,
-   "hit_rate": 9.3
+   "hit_rate": 9.1
   },
   {
    "name": "Zerkaa",
@@ -388,20 +388,22 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "52391697389",
-  "started": 1798494222.264623,
-  "ended": 1798494617.9672477,
+  "run_id": "52401942001",
+  "started": 1798498021.3479345,
+  "ended": 1798498450.7045379,
   "live": [
-   "NickEh30",
-   "joebartolozzi"
+   "Tfue",
+   "hasanabi",
+   "sodapoppin",
+   "zackrawrr"
   ],
   "recorded": [
-   "NickEh30",
-   "joebartolozzi"
+   "Tfue",
+   "hasanabi",
+   "sodapoppin",
+   "zackrawrr"
   ],
-  "clips": [
-   628046223
-  ],
+  "clips": [],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.12",
@@ -411,18 +413,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "51998439122",
-   "started": 1798314050.1995203,
-   "ended": 1798314155.5721664,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "52005564134",
    "started": 1798317689.4506524,
@@ -828,6 +818,25 @@
    "clips": [
     628046223
    ]
+  },
+  {
+   "run_id": "52401942001",
+   "started": 1798498021.3479345,
+   "ended": 1798498450.7045379,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "hasanabi",
+    "sodapoppin",
+    "zackrawrr"
+   ],
+   "recorded": [
+    "Tfue",
+    "hasanabi",
+    "sodapoppin",
+    "zackrawrr"
+   ],
+   "clips": []
   }
  ],
  "internal": {
