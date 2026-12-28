@@ -1,7 +1,7 @@
 {
- "generated": 1798467680.6873324,
+ "generated": 1798468391.066256,
  "counts": {
-  "approved": 167,
+  "approved": 168,
   "rejected": 32
  },
  "rejections": [
@@ -382,7 +382,7 @@
   },
   {
    "day": "2026-12-28",
-   "approved": 2,
+   "approved": 3,
    "rejected": 0
   }
  ],
@@ -825,10 +825,10 @@
  ],
  "internal": {
   "triage": {
-   "pending": 114,
+   "pending": 115,
    "rejected": 26,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1095,8 +1095,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 115,
-    "approved": 115,
+    "clips": 116,
+    "approved": 116,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1253,8 +1253,8 @@
    },
    {
     "sub_niche": "undercover-admin-trolling",
-    "clips": 12,
-    "approved": 12,
+    "clips": 13,
+    "approved": 13,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1398,8 +1398,8 @@
    },
    {
     "hour": 14,
-    "clips": 22,
-    "approved": 20,
+    "clips": 23,
+    "approved": 21,
     "rejected": 2,
     "quarantined": 0,
     "accepted": 0,
@@ -1407,7 +1407,7 @@
     "posted": 0,
     "score": 0.1,
     "accept_rate": 0.0,
-    "approve_rate": 90.9
+    "approve_rate": 91.3
    },
    {
     "hour": 15,
@@ -1504,8 +1504,8 @@
    },
    {
     "kind": "studio",
-    "clips": 115,
-    "approved": 115,
+    "clips": 116,
+    "approved": 116,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1548,11 +1548,6 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
@@ -1563,12 +1558,17 @@
     "by_you": 1
    },
    {
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "reason": "#Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    }
