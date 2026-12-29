@@ -1,7 +1,7 @@
 {
- "generated": 1798511353.5823097,
+ "generated": 1798514981.3729656,
  "counts": {
-  "approved": 169,
+  "approved": 170,
   "rejected": 33
  },
  "rejections": [
@@ -316,11 +316,6 @@
  ],
  "daily": [
   {
-   "day": "2026-12-15",
-   "approved": 4,
-   "rejected": 0
-  },
-  {
    "day": "2026-12-16",
    "approved": 4,
    "rejected": 0
@@ -384,6 +379,11 @@
    "day": "2026-12-28",
    "approved": 4,
    "rejected": 1
+  },
+  {
+   "day": "2026-12-29",
+   "approved": 1,
+   "rejected": 0
   }
  ],
  "social": [],
@@ -835,7 +835,7 @@
  ],
  "internal": {
   "triage": {
-   "pending": 116,
+   "pending": 117,
    "rejected": 26,
    "reedit": 4,
    "accepted": 10
@@ -1105,15 +1105,15 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 117,
-    "approved": 117,
+    "clips": 118,
+    "approved": 118,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 0.9,
+    "accept_rate": 0.8,
     "approve_rate": 100.0
    },
    {
@@ -1224,8 +1224,8 @@
    },
    {
     "sub_niche": "pacifist-in-chaos-server",
-    "clips": 11,
-    "approved": 11,
+    "clips": 12,
+    "approved": 12,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1317,16 +1317,16 @@
    },
    {
     "hour": 3,
-    "clips": 16,
-    "approved": 15,
+    "clips": 17,
+    "approved": 16,
     "rejected": 1,
     "quarantined": 0,
     "accepted": 2,
     "swiped_left": 2,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 13.3,
-    "approve_rate": 93.8
+    "accept_rate": 12.5,
+    "approve_rate": 94.1
    },
    {
     "hour": 4,
@@ -1514,15 +1514,15 @@
    },
    {
     "kind": "studio",
-    "clips": 117,
-    "approved": 117,
+    "clips": 118,
+    "approved": 118,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
     "swiped_left": 9,
     "posted": 0,
     "score": 0.1,
-    "accept_rate": 0.9,
+    "accept_rate": 0.8,
     "approve_rate": 100.0
    }
   ],
