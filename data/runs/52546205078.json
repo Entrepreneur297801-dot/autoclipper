@@ -1,0 +1,67 @@
+{
+ "run_id": "52546205078",
+ "kind": "session",
+ "started": 1798556152.2288377,
+ "ended": 1798556573.089654,
+ "live": [
+  "CohhCarnage",
+  "HutchMF"
+ ],
+ "recorded": [
+  "CohhCarnage",
+  "HutchMF"
+ ],
+ "clips": [
+  628665523
+ ],
+ "skipped_candidates": 0,
+ "streamers": {
+  "Agent00": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Zerkaa": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Syndicate": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "CohhCarnage": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[!Plushie is HERE (Until Jan 19th!)] Path Of Exile 2! - Queen's Domain this afternoon! Stalker 2 DLC SOON™ - - !Emberville on Jan 7th",
+   "viewers": 7481,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "HutchMF": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[NEW FREE DROPS X PAID DROPS DAY 3] TARKY SEASON 2 | CLASS IS BACK IN SESSION WITH @nickmercs  @nicoinfinite   !tarkovcodes",
+   "viewers": 9710,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.7.0",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
