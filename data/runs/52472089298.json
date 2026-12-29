@@ -1,0 +1,65 @@
+{
+ "run_id": "52472089298",
+ "kind": "session",
+ "started": 1798528974.8514802,
+ "ended": 1798529409.0139444,
+ "live": [
+  "Lacy",
+  "StableRonaldo"
+ ],
+ "recorded": [
+  "Lacy",
+  "StableRonaldo"
+ ],
+ "clips": [],
+ "skipped_candidates": 1,
+ "streamers": {
+  "IShowSpeed": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "JasonTheWeen": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[18+] 🤑 LATE NIGHT GAMBA W/ LAIYS 🤑 TIPPING VIEWERS 🤑 JOIN UP 🤑 2027 SOON 🤑 !rainbet",
+   "viewers": 15266,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "StableRonaldo": {
+   "live": true,
+   "platform": "twitch",
+   "title": "72 Hours in a white room, Door opens 2027. Big Announcement once door opens. ( Exclusive sub badge ! ) [twitter/insta stableronaldo]  !rules",
+   "viewers": 30962,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.7.0",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}

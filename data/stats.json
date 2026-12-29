@@ -1,5 +1,5 @@
 {
- "generated": 1798525093.5263355,
+ "generated": 1798529514.7520616,
  "counts": {
   "approved": 170,
   "rejected": 33
@@ -173,13 +173,13 @@
   {
    "name": "Lacy",
    "enabled": true,
-   "chunks": 69,
-   "highlight_chunks": 40,
+   "chunks": 70,
+   "highlight_chunks": 41,
    "approved": 7,
    "rejected": 2,
-   "sessions_live": 88,
+   "sessions_live": 89,
    "weight": 1.0,
-   "hit_rate": 10.1
+   "hit_rate": 10.0
   },
   {
    "name": "Marlon",
@@ -239,11 +239,11 @@
   {
    "name": "StableRonaldo",
    "enabled": true,
-   "chunks": 65,
-   "highlight_chunks": 36,
+   "chunks": 66,
+   "highlight_chunks": 37,
    "approved": 1,
    "rejected": 2,
-   "sessions_live": 18,
+   "sessions_live": 19,
    "weight": 1.0,
    "hit_rate": 1.5
   },
@@ -388,16 +388,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "52445858005",
-  "started": 1798517131.4983118,
-  "ended": 1798517237.0325663,
+  "run_id": "52472089298",
+  "started": 1798528974.8514802,
+  "ended": 1798529409.0139444,
   "live": [
-   "Tfue",
-   "zackrawrr"
+   "Lacy",
+   "StableRonaldo"
   ],
   "recorded": [
-   "Tfue",
-   "zackrawrr"
+   "Lacy",
+   "StableRonaldo"
   ],
   "clips": [],
   "errors": [],
@@ -409,22 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "52035033053",
-   "started": 1798333284.917392,
-   "ended": 1798333624.5865734,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy"
-   ],
-   "recorded": [
-    "Lacy"
-   ],
-   "clips": [
-    626436850
-   ]
-  },
   {
    "run_id": "52041265794",
    "started": 1798336805.4290454,
@@ -829,6 +813,21 @@
    "recorded": [
     "Tfue",
     "zackrawrr"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "52472089298",
+   "started": 1798528974.8514802,
+   "ended": 1798529409.0139444,
+   "kind": "session",
+   "live": [
+    "Lacy",
+    "StableRonaldo"
+   ],
+   "recorded": [
+    "Lacy",
+    "StableRonaldo"
    ],
    "clips": []
   }
