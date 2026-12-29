@@ -1,5 +1,5 @@
 {
- "generated": 1798552339.7806861,
+ "generated": 1798553527.1728425,
  "counts": {
   "approved": 171,
   "rejected": 33
@@ -85,13 +85,13 @@
   {
    "name": "CohhCarnage",
    "enabled": true,
-   "chunks": 22,
-   "highlight_chunks": 17,
+   "chunks": 23,
+   "highlight_chunks": 18,
    "approved": 1,
    "rejected": 1,
-   "sessions_live": 22,
+   "sessions_live": 23,
    "weight": 1.0,
-   "hit_rate": 4.5
+   "hit_rate": 4.3
   },
   {
    "name": "emiru",
@@ -118,13 +118,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 51,
-   "highlight_chunks": 37,
+   "chunks": 52,
+   "highlight_chunks": 38,
    "approved": 8,
    "rejected": 3,
-   "sessions_live": 35,
+   "sessions_live": 36,
    "weight": 1.0,
-   "hit_rate": 15.7
+   "hit_rate": 15.4
   },
   {
    "name": "IShowSpeed",
@@ -388,13 +388,17 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "52505369786",
-  "started": 1798541820.237546,
-  "ended": 1798541925.8514466,
+  "run_id": "52536525170",
+  "started": 1798552974.4238467,
+  "ended": 1798553385.6497355,
   "live": [
-   "sodapoppin"
+   "CohhCarnage",
+   "HutchMF"
   ],
-  "recorded": [],
+  "recorded": [
+   "CohhCarnage",
+   "HutchMF"
+  ],
   "clips": [],
   "errors": [],
   "tool_versions": {
@@ -405,20 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "52059301874",
-   "started": 1798347605.3720968,
-   "ended": 1798347648.4357698,
-   "kind": "session",
-   "live": [
-    "Tfue",
-    "sodapoppin"
-   ],
-   "recorded": [
-    "Tfue"
-   ],
-   "clips": []
-  },
   {
    "run_id": "52077983500",
    "started": 1798358242.1088858,
@@ -818,6 +808,21 @@
     "sodapoppin"
    ],
    "recorded": [],
+   "clips": []
+  },
+  {
+   "run_id": "52536525170",
+   "started": 1798552974.4238467,
+   "ended": 1798553385.6497355,
+   "kind": "session",
+   "live": [
+    "CohhCarnage",
+    "HutchMF"
+   ],
+   "recorded": [
+    "CohhCarnage",
+    "HutchMF"
+   ],
    "clips": []
   }
  ],
