@@ -1,5 +1,5 @@
 {
- "generated": 1798515052.9422033,
+ "generated": 1798517237.3632553,
  "counts": {
   "approved": 170,
   "rejected": 33
@@ -261,11 +261,11 @@
   {
    "name": "Tfue",
    "enabled": true,
-   "chunks": 41,
+   "chunks": 42,
    "highlight_chunks": 17,
    "approved": 0,
    "rejected": 1,
-   "sessions_live": 39,
+   "sessions_live": 40,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -294,13 +294,13 @@
   {
    "name": "zackrawrr",
    "enabled": true,
-   "chunks": 44,
+   "chunks": 45,
    "highlight_chunks": 26,
    "approved": 4,
    "rejected": 2,
-   "sessions_live": 19,
+   "sessions_live": 20,
    "weight": 1.0,
-   "hit_rate": 9.1
+   "hit_rate": 8.9
   },
   {
    "name": "Zerkaa",
@@ -388,15 +388,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "52428378999",
-  "started": 1798509138.9610431,
-  "ended": 1798509566.8036413,
+  "run_id": "52445858005",
+  "started": 1798517131.4983118,
+  "ended": 1798517237.0325663,
   "live": [
-   "IShowSpeed",
-   "Lacy"
+   "Tfue",
+   "zackrawrr"
   ],
   "recorded": [
-   "Lacy"
+   "Tfue",
+   "zackrawrr"
   ],
   "clips": [],
   "errors": [],
@@ -408,22 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "52019264843",
-   "started": 1798324735.970444,
-   "ended": 1798325177.4151845,
-   "kind": "session",
-   "live": [
-    "Tfue",
-    "hasanabi",
-    "sodapoppin"
-   ],
-   "recorded": [
-    "Tfue",
-    "hasanabi"
-   ],
-   "clips": []
-  },
   {
    "run_id": "52035033053",
    "started": 1798333284.917392,
@@ -831,14 +816,29 @@
     "Lacy"
    ],
    "clips": []
+  },
+  {
+   "run_id": "52445858005",
+   "started": 1798517131.4983118,
+   "ended": 1798517237.0325663,
+   "kind": "session",
+   "live": [
+    "Tfue",
+    "zackrawrr"
+   ],
+   "recorded": [
+    "Tfue",
+    "zackrawrr"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "pending": 117,
    "rejected": 26,
-   "accepted": 10,
-   "reedit": 4
+   "reedit": 4,
+   "accepted": 10
   },
   "by_streamer": [
    {
@@ -1558,6 +1558,11 @@
     "by_gate": 2
    },
    {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
+   },
+   {
     "reason": "visual:alcohol_intoxicants",
     "n": 1,
     "by_gate": 1
@@ -1568,17 +1573,12 @@
     "by_you": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
-    "n": 1,
-    "by_you": 1
-   },
-   {
     "reason": "visual:gambling",
     "n": 1,
     "by_gate": 1
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
     "n": 1,
     "by_you": 1
    }

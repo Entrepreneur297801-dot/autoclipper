@@ -1,0 +1,65 @@
+{
+ "run_id": "52445858005",
+ "kind": "session",
+ "started": 1798517131.4983118,
+ "ended": 1798517237.0325663,
+ "live": [
+  "Tfue",
+  "zackrawrr"
+ ],
+ "recorded": [
+  "Tfue",
+  "zackrawrr"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "hasanabi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "sodapoppin": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "emiru": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "zackrawrr": {
+   "live": true,
+   "platform": "kick",
+   "title": "[DROPS ON] BIG DAY HUGE DRAMA NEWS+MAYBE GAMES MULTISTREAMING BIG NEWS+GAMES+REACTS #Ad | Follow @asmongold247",
+   "viewers": 0,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "WIPE HYPE!!! (620 Years)",
+   "viewers": 11163,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.7.0",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
