@@ -1,0 +1,71 @@
+{
+ "run_id": "52629528293",
+ "kind": "session",
+ "started": 1798584114.9380424,
+ "ended": 1798584549.9163113,
+ "live": [
+  "Tfue",
+  "hasanabi",
+  "sodapoppin",
+  "zackrawrr"
+ ],
+ "recorded": [
+  "Tfue",
+  "hasanabi",
+  "zackrawrr"
+ ],
+ "clips": [],
+ "skipped_candidates": 1,
+ "streamers": {
+  "emiru": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "zackrawrr": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[DROPS ON] IM BACK--CUBA RIPBOZO ALL NEWS+VIBECODING +FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP| @asmongold247",
+   "viewers": 43106,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "hasanabi": {
+   "live": true,
+   "platform": "twitch",
+   "title": "SENATE COMMITEE POSITION🗽HAVANA BOMBING BACKLASH🗽 CRINGE CLAV MCENTEE COLLAB 🗽HANDS OFF CUBA 🗽 CHIP-FOR-TAT! CHINESE TRADE WAR BACK ON🗽",
+   "viewers": 33408,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "sodapoppin": {
+   "live": true,
+   "platform": "youtube",
+   "title": "WoW Forever, Raiding today - Sodapoppin Live",
+   "viewers": 0,
+   "error": null
+  },
+  "Tfue": {
+   "live": true,
+   "platform": "twitch",
+   "title": "Day 51 of looking for a Jammer",
+   "viewers": 10542,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.7.0",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
