@@ -1,0 +1,77 @@
+{
+ "run_id": "52671166025",
+ "kind": "session",
+ "started": 1798601380.1158943,
+ "ended": 1798601799.461053,
+ "live": [
+  "CaseOh",
+  "NickEh30",
+  "TheBurntPeanut",
+  "xQc"
+ ],
+ "recorded": [
+  "CaseOh",
+  "NickEh30",
+  "TheBurntPeanut",
+  "xQc"
+ ],
+ "clips": [
+  629117802
+ ],
+ "skipped_candidates": 1,
+ "streamers": {
+  "joebartolozzi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "TheBurntPeanut": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[NEW DROPS] [FREE + 5 Sub Loading Screen] Questing For The NEW Boss | w/ John | I've Got The Flu | Half Stream | #Bungulate",
+   "viewers": 54787,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "xQc": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🦾LIVE🦾CLICK🦾QUICK🦾DRAMA🦾NEWS🦾VIDEOS🦾LOCK IN🦾QUICKLYYY🦾ALERT🦾BEST VIBE DEV 20202020202026🦾FAST🦾",
+   "viewers": 37743,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "CaseOh": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🟨LOSING MY MIND🟨",
+   "viewers": 42595,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  },
+  "NickEh30": {
+   "live": true,
+   "platform": "kick",
+   "title": "Official NickEh30 Fortnite Stream (24/7)",
+   "viewers": 0,
+   "error": null,
+   "chunks": 2,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.7.0",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
