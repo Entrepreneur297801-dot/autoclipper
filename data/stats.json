@@ -1,5 +1,5 @@
 {
- "generated": 1798655944.9078484,
+ "generated": 1798659451.2160077,
  "counts": {
   "approved": 174,
   "rejected": 35
@@ -133,20 +133,20 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 72,
+   "sessions_live": 73,
    "weight": 1.0,
    "hit_rate": 0.0
   },
   {
    "name": "JasonTheWeen",
    "enabled": true,
-   "chunks": 65,
-   "highlight_chunks": 47,
+   "chunks": 66,
+   "highlight_chunks": 48,
    "approved": 6,
    "rejected": 3,
-   "sessions_live": 18,
+   "sessions_live": 19,
    "weight": 1.0,
-   "hit_rate": 9.2
+   "hit_rate": 9.1
   },
   {
    "name": "joebartolozzi",
@@ -177,7 +177,7 @@
    "highlight_chunks": 41,
    "approved": 7,
    "rejected": 2,
-   "sessions_live": 89,
+   "sessions_live": 90,
    "weight": 1.0,
    "hit_rate": 10.0
   },
@@ -239,11 +239,11 @@
   {
    "name": "StableRonaldo",
    "enabled": true,
-   "chunks": 66,
+   "chunks": 67,
    "highlight_chunks": 37,
    "approved": 1,
    "rejected": 2,
-   "sessions_live": 19,
+   "sessions_live": 20,
    "weight": 1.0,
    "hit_rate": 1.5
   },
@@ -388,24 +388,20 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "52671166025",
-  "started": 1798601380.1158943,
-  "ended": 1798601799.461053,
+  "run_id": "52823269658",
+  "started": 1798658878.6178665,
+  "ended": 1798659297.0078893,
   "live": [
-   "CaseOh",
-   "NickEh30",
-   "TheBurntPeanut",
-   "xQc"
+   "IShowSpeed",
+   "JasonTheWeen",
+   "Lacy",
+   "StableRonaldo"
   ],
   "recorded": [
-   "CaseOh",
-   "NickEh30",
-   "TheBurntPeanut",
-   "xQc"
+   "JasonTheWeen",
+   "StableRonaldo"
   ],
-  "clips": [
-   629117802
-  ],
+  "clips": [],
   "errors": [],
   "tool_versions": {
    "yt-dlp": "2026.12.12",
@@ -415,21 +411,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "52131429275",
-   "started": 1798385949.268744,
-   "ended": 1798386333.5783083,
-   "kind": "session",
-   "live": [
-    "NickEh30"
-   ],
-   "recorded": [
-    "NickEh30"
-   ],
-   "clips": [
-    626963493
-   ]
-  },
   {
    "run_id": "52139209887",
    "started": 1798389723.1887956,
@@ -847,6 +828,23 @@
    "clips": [
     629117802
    ]
+  },
+  {
+   "run_id": "52823269658",
+   "started": 1798658878.6178665,
+   "ended": 1798659297.0078893,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "JasonTheWeen",
+    "Lacy",
+    "StableRonaldo"
+   ],
+   "recorded": [
+    "JasonTheWeen",
+    "StableRonaldo"
+   ],
+   "clips": []
   }
  ],
  "internal": {
