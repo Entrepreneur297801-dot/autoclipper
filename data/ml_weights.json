@@ -1,31 +1,31 @@
 {
  "version": 2,
  "created": 1796032832.525271,
- "updated": 1796852167.710736,
- "n_updates": 127,
- "bias": -0.109656,
+ "updated": 1798749885.7789667,
+ "n_updates": 130,
+ "bias": -0.072187,
  "weights": {
-  "layout:vertical_blur": -0.115604,
-  "captions:on": -0.252617,
-  "kind:stream": -0.016339,
+  "layout:vertical_blur": -0.051246,
+  "captions:on": -0.196974,
+  "kind:stream": 0.048167,
   "streamer:CaseOh": 0.023392,
   "src:twitch": 0.066112,
-  "peak:both": 0.038349,
-  "score:mid": 0.030489,
+  "peak:both": 0.081669,
+  "score:mid": 0.101482,
   "hour:04-07": 0.008742,
-  "muted:none": 0.0404,
+  "muted:none": 0.113901,
   "len:>50s": 0.05004,
-  "lang:en": -0.130655,
-  "peak:chat": -0.039669,
+  "lang:en": -0.074426,
+  "peak:chat": 0.003638,
   "score:very_high": -0.05733,
   "streamer:JasonTheWeen": 0.093073,
   "muted:few": -0.09886,
-  "streamer:Lacy": -0.098051,
+  "streamer:Lacy": -0.063449,
   "streamer:hasanabi": 0.025098,
   "streamer:zackrawrr": -0.02541,
-  "hour:00-03": 0.054715,
-  "channel:main": -0.106575,
-  "src:Twitch": -0.106575,
+  "hour:00-03": 0.087885,
+  "channel:main": -0.029027,
+  "src:Twitch": -0.029027,
   "kind:studio": -0.231086,
   "channel:roblox-stories": -0.231086,
   "niche:fast-food-shift-wrong": 0.032976,
@@ -58,7 +58,7 @@
   "var:archetype=pro": -0.071692,
   "var:twist_timing=early": -0.071692,
   "var:ending=cliffhanger": -0.071692,
-  "len:21-30s": -0.09204,
+  "len:21-30s": -0.01311,
   "niche:adopt-me-scammer-karma": -0.043739,
   "var:archetype=scammer": -0.043739,
   "var:ending=instant_karma": -0.043739,
@@ -75,9 +75,9 @@
   "niche:noob-vs-pro-twist": -0.00847,
   "var:archetype=noob": -0.00847,
   "len:41-50s": -0.003369,
-  "style:proven": 0.021374,
-  "tech:jumpcut_soft": 0.021374,
-  "streamer:HutchMF": 6.3e-05,
+  "style:proven": 0.148113,
+  "tech:jumpcut_soft": 0.148113,
+  "streamer:HutchMF": 0.046394,
   "hour:20-23": -0.103859,
   "streamer:StableRonaldo": -0.03605,
   "streamer:ohnePixel": -0.023152,
@@ -90,32 +90,34 @@
   "streamer:Alanzoka": -0.043764,
   "lang:pt": -0.043764,
   "streamer:xQc": -0.016235,
-  "score:high": -0.016235,
-  "len:<=20s": -0.016235,
-  "tech:jumpcut_fast": -0.016235
+  "score:high": 0.027973,
+  "len:<=20s": 0.027973,
+  "tech:jumpcut_fast": -0.016235,
+  "hour:12-15": 0.099906,
+  "streamer:NickEh30": 0.047526
  },
  "counts": {
-  "layout:vertical_blur": 87,
-  "captions:on": 125,
-  "kind:stream": 86,
+  "layout:vertical_blur": 90,
+  "captions:on": 128,
+  "kind:stream": 89,
   "streamer:CaseOh": 30,
   "src:twitch": 33,
-  "peak:both": 11,
-  "score:mid": 21,
+  "peak:both": 12,
+  "score:mid": 23,
   "hour:04-07": 51,
-  "muted:none": 61,
+  "muted:none": 64,
   "len:>50s": 60,
-  "lang:en": 121,
-  "peak:chat": 75,
+  "lang:en": 124,
+  "peak:chat": 77,
   "score:very_high": 64,
   "streamer:JasonTheWeen": 19,
   "muted:few": 25,
-  "streamer:Lacy": 15,
+  "streamer:Lacy": 16,
   "streamer:hasanabi": 3,
   "streamer:zackrawrr": 7,
-  "hour:00-03": 18,
-  "channel:main": 53,
-  "src:Twitch": 53,
+  "hour:00-03": 19,
+  "channel:main": 56,
+  "src:Twitch": 56,
   "kind:studio": 38,
   "channel:roblox-stories": 38,
   "niche:fast-food-shift-wrong": 6,
@@ -148,7 +150,7 @@
   "var:archetype=pro": 4,
   "var:twist_timing=early": 4,
   "var:ending=cliffhanger": 4,
-  "len:21-30s": 13,
+  "len:21-30s": 15,
   "niche:adopt-me-scammer-karma": 4,
   "var:archetype=scammer": 4,
   "var:ending=instant_karma": 4,
@@ -165,9 +167,9 @@
   "niche:noob-vs-pro-twist": 2,
   "var:archetype=noob": 2,
   "len:41-50s": 5,
-  "style:proven": 6,
-  "tech:jumpcut_soft": 6,
-  "streamer:HutchMF": 7,
+  "style:proven": 9,
+  "tech:jumpcut_soft": 9,
+  "streamer:HutchMF": 8,
   "hour:20-23": 17,
   "streamer:StableRonaldo": 1,
   "streamer:ohnePixel": 1,
@@ -180,14 +182,16 @@
   "streamer:Alanzoka": 2,
   "lang:pt": 2,
   "streamer:xQc": 1,
-  "score:high": 1,
-  "len:<=20s": 1,
-  "tech:jumpcut_fast": 1
+  "score:high": 2,
+  "len:<=20s": 2,
+  "tech:jumpcut_fast": 1,
+  "hour:12-15": 2,
+  "streamer:NickEh30": 1
  },
  "sound": {
   "kind:stream": {
-   "1": 17.0665,
-   "4": 0.453
+   "1": 18.8193,
+   "4": 0.366
   },
   "streamer:CaseOh": {
    "1": 7.0486,
@@ -216,13 +220,19 @@
    "5": 1.0
   },
   "streamer:Lacy": {
-   "1": 2.8531
+   "1": 4.1545
   },
   "streamer:HutchMF": {
-   "1": 4.1545
+   "1": 5.379
   },
   "streamer:zackrawrr": {
    "1": 2.8531
+  },
+  "streamer:NickEh30": {
+   "1": 1.47
+  },
+  "streamer:Marlon": {
+   "1": 1.0
   }
  },
  "duration": {
@@ -1131,6 +1141,27 @@
    "w": 1.0,
    "p": 0.184,
    "note": "accept #609167403"
+  },
+  {
+   "ts": 1798749886,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.315,
+   "note": "accept #616570366"
+  },
+  {
+   "ts": 1798749886,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.391,
+   "note": "accept #626963493"
+  },
+  {
+   "ts": 1798749886,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.421,
+   "note": "accept #626436850"
   }
  ],
  "custom_tags": {

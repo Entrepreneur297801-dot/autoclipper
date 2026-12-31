@@ -1,12 +1,47 @@
 {
- "updated": 1796852167.710736,
- "n_updates": 127,
- "bias": -0.109656,
+ "updated": 1798749885.7789667,
+ "n_updates": 130,
+ "bias": -0.072187,
  "likes": [
+  {
+   "feature": "tech:jumpcut_soft",
+   "weight": 0.148,
+   "n": 9
+  },
+  {
+   "feature": "style:proven",
+   "weight": 0.148,
+   "n": 9
+  },
+  {
+   "feature": "muted:none",
+   "weight": 0.114,
+   "n": 64
+  },
+  {
+   "feature": "score:mid",
+   "weight": 0.101,
+   "n": 23
+  },
+  {
+   "feature": "hour:12-15",
+   "weight": 0.1,
+   "n": 2
+  },
   {
    "feature": "streamer:JasonTheWeen",
    "weight": 0.093,
    "n": 19
+  },
+  {
+   "feature": "hour:00-03",
+   "weight": 0.088,
+   "n": 19
+  },
+  {
+   "feature": "peak:both",
+   "weight": 0.082,
+   "n": 12
   },
   {
    "feature": "src:twitch",
@@ -14,54 +49,19 @@
    "n": 33
   },
   {
-   "feature": "hour:00-03",
-   "weight": 0.055,
-   "n": 18
-  },
-  {
    "feature": "len:>50s",
    "weight": 0.05,
    "n": 60
   },
   {
-   "feature": "muted:none",
-   "weight": 0.04,
-   "n": 61
+   "feature": "kind:stream",
+   "weight": 0.048,
+   "n": 89
   },
   {
-   "feature": "peak:both",
-   "weight": 0.038,
-   "n": 11
-  },
-  {
-   "feature": "var:ending=everyone_wins",
-   "weight": 0.036,
-   "n": 8
-  },
-  {
-   "feature": "var:hook_style=mid_action",
-   "weight": 0.036,
-   "n": 8
-  },
-  {
-   "feature": "var:archetype=worker",
-   "weight": 0.033,
-   "n": 6
-  },
-  {
-   "feature": "niche:fast-food-shift-wrong",
-   "weight": 0.033,
-   "n": 6
-  },
-  {
-   "feature": "score:mid",
-   "weight": 0.03,
-   "n": 21
-  },
-  {
-   "feature": "streamer:hasanabi",
-   "weight": 0.025,
-   "n": 3
+   "feature": "streamer:NickEh30",
+   "weight": 0.048,
+   "n": 1
   }
  ],
  "dislikes": [
@@ -74,11 +74,6 @@
    "feature": "tech:pan",
    "weight": -0.282,
    "n": 32
-  },
-  {
-   "feature": "captions:on",
-   "weight": -0.253,
-   "n": 125
   },
   {
    "feature": "kind:studio",
@@ -111,6 +106,11 @@
    "n": 38
   },
   {
+   "feature": "captions:on",
+   "weight": -0.197,
+   "n": 128
+  },
+  {
    "feature": "tech:shake",
    "weight": -0.177,
    "n": 26
@@ -128,8 +128,8 @@
  ],
  "sound": {
   "kind:stream": {
-   "1": 17.0665,
-   "4": 0.453
+   "1": 18.8193,
+   "4": 0.366
   },
   "streamer:CaseOh": {
    "1": 7.0486,
@@ -158,13 +158,19 @@
    "5": 1.0
   },
   "streamer:Lacy": {
-   "1": 2.8531
+   "1": 4.1545
   },
   "streamer:HutchMF": {
-   "1": 4.1545
+   "1": 5.379
   },
   "streamer:zackrawrr": {
    "1": 2.8531
+  },
+  "streamer:NickEh30": {
+   "1": 1.47
+  },
+  "streamer:Marlon": {
+   "1": 1.0
   }
  },
  "duration": {
@@ -189,27 +195,6 @@
   "#Badstyle": 8
  },
  "recent": [
-  {
-   "ts": 1796084282,
-   "y": 0.35,
-   "w": 0.5,
-   "p": 0.11,
-   "note": "re-edit #603607021"
-  },
-  {
-   "ts": 1796084282,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.08,
-   "note": "#Badstorywriting #603806905"
-  },
-  {
-   "ts": 1796084282,
-   "y": 0.0,
-   "w": 1.0,
-   "p": 0.074,
-   "note": "#Badstyle #603806905"
-  },
   {
    "ts": 1796084282,
    "y": 0.0,
@@ -363,6 +348,27 @@
    "w": 1.0,
    "p": 0.184,
    "note": "accept #609167403"
+  },
+  {
+   "ts": 1798749886,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.315,
+   "note": "accept #616570366"
+  },
+  {
+   "ts": 1798749886,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.391,
+   "note": "accept #626963493"
+  },
+  {
+   "ts": 1798749886,
+   "y": 1.0,
+   "w": 1.0,
+   "p": 0.421,
+   "note": "accept #626436850"
   }
  ]
 }
