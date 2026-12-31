@@ -1,7 +1,7 @@
 {
- "generated": 1798734192.6834562,
+ "generated": 1798749844.741388,
  "counts": {
-  "approved": 176,
+  "approved": 177,
   "rejected": 35
  },
  "rejections": [
@@ -18,11 +18,11 @@
    "n": 2
   },
   {
-   "reason": "visual:alcohol_intoxicants",
+   "reason": "visual:gambling",
    "n": 1
   },
   {
-   "reason": "visual:gambling",
+   "reason": "visual:alcohol_intoxicants",
    "n": 1
   }
  ],
@@ -382,7 +382,7 @@
   },
   {
    "day": "2026-12-31",
-   "approved": 1,
+   "approved": 2,
    "rejected": 0
   }
  ],
@@ -848,10 +848,10 @@
  ],
  "internal": {
   "triage": {
-   "pending": 123,
+   "pending": 124,
    "rejected": 26,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1118,8 +1118,8 @@
   "by_source_platform": [
    {
     "source_platform": "AI Studio",
-    "clips": 124,
-    "approved": 124,
+    "clips": 125,
+    "approved": 125,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1211,8 +1211,8 @@
    },
    {
     "sub_niche": "mm2-detective-fail",
-    "clips": 9,
-    "approved": 9,
+    "clips": 10,
+    "approved": 10,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1460,8 +1460,8 @@
    },
    {
     "hour": 20,
-    "clips": 28,
-    "approved": 28,
+    "clips": 29,
+    "approved": 29,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 0,
@@ -1527,8 +1527,8 @@
    },
    {
     "kind": "studio",
-    "clips": 124,
-    "approved": 124,
+    "clips": 125,
+    "approved": 125,
     "rejected": 0,
     "quarantined": 0,
     "accepted": 1,
@@ -1571,17 +1571,7 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
-    "reason": "visual:alcohol_intoxicants",
-    "n": 1,
-    "by_gate": 1
-   },
-   {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
     "n": 1,
     "by_you": 1
    },
@@ -1591,7 +1581,17 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "reason": "visual:alcohol_intoxicants",
+    "n": 1,
+    "by_gate": 1
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
+   },
+   {
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    }
