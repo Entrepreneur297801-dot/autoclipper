@@ -1,5 +1,5 @@
 {
- "generated": 1798700556.6488585,
+ "generated": 1798703845.7958384,
  "counts": {
   "approved": 175,
   "rejected": 35
@@ -18,11 +18,11 @@
    "n": 2
   },
   {
-   "reason": "visual:alcohol_intoxicants",
+   "reason": "visual:gambling",
    "n": 1
   },
   {
-   "reason": "visual:gambling",
+   "reason": "visual:alcohol_intoxicants",
    "n": 1
   }
  ],
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 73,
+   "sessions_live": 74,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -177,7 +177,7 @@
    "highlight_chunks": 41,
    "approved": 7,
    "rejected": 2,
-   "sessions_live": 90,
+   "sessions_live": 91,
    "weight": 1.0,
    "hit_rate": 10.0
   },
@@ -239,11 +239,11 @@
   {
    "name": "StableRonaldo",
    "enabled": true,
-   "chunks": 67,
+   "chunks": 68,
    "highlight_chunks": 37,
    "approved": 1,
    "rejected": 2,
-   "sessions_live": 20,
+   "sessions_live": 21,
    "weight": 1.0,
    "hit_rate": 1.5
   },
@@ -388,17 +388,15 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "52823269658",
-  "started": 1798658878.6178665,
-  "ended": 1798659297.0078893,
+  "run_id": "52926918777",
+  "started": 1798703739.8041728,
+  "ended": 1798703845.4273143,
   "live": [
    "IShowSpeed",
-   "JasonTheWeen",
    "Lacy",
    "StableRonaldo"
   ],
   "recorded": [
-   "JasonTheWeen",
    "StableRonaldo"
   ],
   "clips": [],
@@ -411,17 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "52139209887",
-   "started": 1798389723.1887956,
-   "ended": 1798389828.792646,
-   "kind": "session",
-   "live": [
-    "sodapoppin"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "52161285092",
    "started": 1798400545.7036035,
@@ -845,14 +832,29 @@
     "StableRonaldo"
    ],
    "clips": []
+  },
+  {
+   "run_id": "52926918777",
+   "started": 1798703739.8041728,
+   "ended": 1798703845.4273143,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy",
+    "StableRonaldo"
+   ],
+   "recorded": [
+    "StableRonaldo"
+   ],
+   "clips": []
   }
  ],
  "internal": {
   "triage": {
    "pending": 122,
    "rejected": 26,
-   "reedit": 4,
-   "accepted": 10
+   "accepted": 10,
+   "reedit": 4
   },
   "by_streamer": [
    {
@@ -1572,17 +1574,7 @@
     "by_gate": 2
    },
    {
-    "reason": "#Badstyle, #Notentertaining",
-    "n": 1,
-    "by_you": 1
-   },
-   {
-    "reason": "visual:alcohol_intoxicants",
-    "n": 1,
-    "by_gate": 1
-   },
-   {
-    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
+    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
     "n": 1,
     "by_you": 1
    },
@@ -1592,7 +1584,17 @@
     "by_gate": 1
    },
    {
-    "reason": "#Badstorywriting, #Notentertaining, #Badstyle",
+    "reason": "visual:alcohol_intoxicants",
+    "n": 1,
+    "by_gate": 1
+   },
+   {
+    "reason": "#Badstyle, #Notentertaining",
+    "n": 1,
+    "by_you": 1
+   },
+   {
+    "reason": "#Badstorywriting, #Badstyle, #Notentertaining",
     "n": 1,
     "by_you": 1
    }

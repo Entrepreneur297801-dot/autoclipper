@@ -1,0 +1,62 @@
+{
+ "run_id": "52926918777",
+ "kind": "session",
+ "started": 1798703739.8041728,
+ "ended": 1798703845.4273143,
+ "live": [
+  "IShowSpeed",
+  "Lacy",
+  "StableRonaldo"
+ ],
+ "recorded": [
+  "StableRonaldo"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "JasonTheWeen": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "IShowSpeed": {
+   "live": true,
+   "platform": "youtube",
+   "title": "irl stream in Dubai 🇦🇪 New Year&#39;s stream",
+   "viewers": 0,
+   "error": null
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "youtube",
+   "title": ".",
+   "viewers": 0,
+   "error": null
+  },
+  "StableRonaldo": {
+   "live": true,
+   "platform": "twitch",
+   "title": "FINAL 24 HOURS OF THE WHITE ROOM | DOOR OPENS IN 2027 | BIG ANNOUNCEMENT AFTER | EXCLUSIVE BADGE [twitter/insta stableronaldo] !rules",
+   "viewers": 14255,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.7.0",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
