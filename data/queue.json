@@ -1,5 +1,5 @@
 {
- "generated": 1798749887.519891,
+ "generated": 1798749890.7341957,
  "mode": "manual",
  "poster_enabled": false,
  "items": [
@@ -20,9 +20,9 @@
    "queued_at": 1796063137.034,
    "sound_variant": 1,
    "next": {
-    "youtube": 1798736400.0,
-    "tiktok": 1798736400.0,
-    "instagram": 1798736400.0
+    "youtube": 1798756200.0,
+    "tiktok": 1798756200.0,
+    "instagram": 1798756200.0
    },
    "targets": {
     "youtube": {
@@ -500,133 +500,6 @@
    }
   },
   {
-   "clip_id": 609167403,
-   "kind": "stream",
-   "channel": "main",
-   "streamer": "JasonTheWeen",
-   "platform_label": "Twitch",
-   "sub_niche": null,
-   "title": null,
-   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/609167403.jpg",
-   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/609167403.mp4",
-   "ml_score": 0.4767,
-   "rank": 12,
-   "pin": null,
-   "auto": false,
-   "queued_at": 1796852048.485,
-   "sound_variant": 1,
-   "next": null,
-   "targets": {
-    "youtube": {
-     "status": "pending",
-     "at": null,
-     "url": null,
-     "error": null,
-     "privacy": null
-    },
-    "tiktok": {
-     "status": "pending",
-     "at": null,
-     "url": null,
-     "error": null,
-     "privacy": null
-    },
-    "instagram": {
-     "status": "pending",
-     "at": null,
-     "url": null,
-     "error": null,
-     "privacy": null
-    }
-   }
-  },
-  {
-   "clip_id": 603435791,
-   "kind": "studio",
-   "channel": "roblox-stories",
-   "streamer": null,
-   "platform_label": "AI Studio",
-   "sub_niche": "fast-food-shift-wrong",
-   "title": "First Day At Roblox Burger Job 😂",
-   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603435791.jpg",
-   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603435791.mp4",
-   "ml_score": 0.0848,
-   "rank": 13,
-   "pin": null,
-   "auto": false,
-   "queued_at": 1796034501.183,
-   "sound_variant": 1,
-   "next": {
-    "youtube": 1798736400.0,
-    "tiktok": 1798736400.0,
-    "instagram": 1798736400.0
-   },
-   "targets": {
-    "youtube": {
-     "status": "pending",
-     "at": null,
-     "url": null,
-     "error": null,
-     "privacy": null
-    },
-    "tiktok": {
-     "status": "pending",
-     "at": null,
-     "url": null,
-     "error": null,
-     "privacy": null
-    },
-    "instagram": {
-     "status": "pending",
-     "at": null,
-     "url": null,
-     "error": null,
-     "privacy": null
-    }
-   }
-  },
-  {
-   "clip_id": 616570366,
-   "kind": "stream",
-   "channel": "main",
-   "streamer": "HutchMF",
-   "platform_label": "Twitch",
-   "sub_niche": null,
-   "title": null,
-   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/616570366.jpg",
-   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/616570366.mp4",
-   "ml_score": 0.5798,
-   "rank": null,
-   "pin": null,
-   "auto": false,
-   "queued_at": 1798735321.582,
-   "sound_variant": 1,
-   "next": null,
-   "targets": {
-    "youtube": {
-     "status": "pending",
-     "at": null,
-     "url": null,
-     "error": null,
-     "privacy": null
-    },
-    "tiktok": {
-     "status": "pending",
-     "at": null,
-     "url": null,
-     "error": null,
-     "privacy": null
-    },
-    "instagram": {
-     "status": "pending",
-     "at": null,
-     "url": null,
-     "error": null,
-     "privacy": null
-    }
-   }
-  },
-  {
    "clip_id": 626963493,
    "kind": "stream",
    "channel": "main",
@@ -637,7 +510,7 @@
    "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/626963493.jpg",
    "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/626963493.mp4",
    "ml_score": 0.5609,
-   "rank": null,
+   "rank": 12,
    "pin": null,
    "auto": false,
    "queued_at": 1798735326.795,
@@ -678,12 +551,139 @@
    "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/626436850.jpg",
    "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/626436850.mp4",
    "ml_score": 0.5223,
-   "rank": null,
+   "rank": 13,
    "pin": null,
    "auto": false,
    "queued_at": 1798735331.997,
    "sound_variant": 1,
    "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 616570366,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "HutchMF",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/616570366.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/616570366.mp4",
+   "ml_score": 0.5798,
+   "rank": 14,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1798735321.582,
+   "sound_variant": 1,
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 609167403,
+   "kind": "stream",
+   "channel": "main",
+   "streamer": "JasonTheWeen",
+   "platform_label": "Twitch",
+   "sub_niche": null,
+   "title": null,
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/609167403.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/609167403.mp4",
+   "ml_score": 0.4767,
+   "rank": 15,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796852048.485,
+   "sound_variant": 1,
+   "next": null,
+   "targets": {
+    "youtube": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "tiktok": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    },
+    "instagram": {
+     "status": "pending",
+     "at": null,
+     "url": null,
+     "error": null,
+     "privacy": null
+    }
+   }
+  },
+  {
+   "clip_id": 603435791,
+   "kind": "studio",
+   "channel": "roblox-stories",
+   "streamer": null,
+   "platform_label": "AI Studio",
+   "sub_niche": "fast-food-shift-wrong",
+   "title": "First Day At Roblox Burger Job 😂",
+   "thumb_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/thumbs/603435791.jpg",
+   "final_url": "https://huggingface.co/datasets/Outofpocket/autoclipper-data/resolve/main/clips/603435791.mp4",
+   "ml_score": 0.0848,
+   "rank": 16,
+   "pin": null,
+   "auto": false,
+   "queued_at": 1796034501.183,
+   "sound_variant": 1,
+   "next": {
+    "youtube": 1798756200.0,
+    "tiktok": 1798756200.0,
+    "instagram": 1798756200.0
+   },
    "targets": {
     "youtube": {
      "status": "pending",
