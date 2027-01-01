@@ -1,0 +1,70 @@
+{
+ "run_id": "53084007975",
+ "kind": "session",
+ "started": 1798775225.7929192,
+ "ended": 1798775605.767662,
+ "live": [
+  "NickEh30",
+  "TheBurntPeanut",
+  "xQc"
+ ],
+ "recorded": [
+  "NickEh30",
+  "TheBurntPeanut",
+  "xQc"
+ ],
+ "clips": [],
+ "skipped_candidates": 2,
+ "streamers": {
+  "CaseOh": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "joebartolozzi": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "TheBurntPeanut": {
+   "live": true,
+   "platform": "twitch",
+   "title": "[NEW DROPS] [FREE + 5 Sub Loading Screen] NEW YEARS SPECIAL STREAM | HUTCHMF X NICKMERCS | 6 PEANUT x STARFORGE PC GIVEAWAY | #BUNGULATE",
+   "viewers": 74423,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "xQc": {
+   "live": true,
+   "platform": "twitch",
+   "title": "👪LIVE👪DRAMA👪LOCK IN👪PLAYTEST TODAY👪TRY THE SLOP TODAY👪I THINK?👪PULL UP👪BIG DAY TODAY👪ALSO, 202027? ALREAD👪WOW👪",
+   "viewers": 698448,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  },
+  "NickEh30": {
+   "live": true,
+   "platform": "kick",
+   "title": "Official NickEh30 Fortnite Stream (24/7)",
+   "viewers": 0,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 0,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.7.0",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
