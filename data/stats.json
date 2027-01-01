@@ -1,5 +1,5 @@
 {
- "generated": 1798827871.404886,
+ "generated": 1798836758.066707,
  "counts": {
   "approved": 178,
   "rejected": 35
@@ -30,13 +30,13 @@
   {
    "name": "Agent00",
    "enabled": true,
-   "chunks": 15,
+   "chunks": 16,
    "highlight_chunks": 13,
    "approved": 1,
    "rejected": 1,
-   "sessions_live": 26,
+   "sessions_live": 27,
    "weight": 1.0,
-   "hit_rate": 6.7
+   "hit_rate": 6.2
   },
   {
    "name": "Alanzoka",
@@ -118,13 +118,13 @@
   {
    "name": "HutchMF",
    "enabled": true,
-   "chunks": 53,
+   "chunks": 54,
    "highlight_chunks": 39,
    "approved": 8,
    "rejected": 3,
-   "sessions_live": 37,
+   "sessions_live": 38,
    "weight": 1.0,
-   "hit_rate": 15.1
+   "hit_rate": 14.8
   },
   {
    "name": "IShowSpeed",
@@ -388,18 +388,16 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "53084007975",
-  "started": 1798775225.7929192,
-  "ended": 1798775605.767662,
+  "run_id": "53197671818",
+  "started": 1798836652.3966875,
+  "ended": 1798836757.763338,
   "live": [
-   "NickEh30",
-   "TheBurntPeanut",
-   "xQc"
+   "Agent00",
+   "HutchMF"
   ],
   "recorded": [
-   "NickEh30",
-   "TheBurntPeanut",
-   "xQc"
+   "Agent00",
+   "HutchMF"
   ],
   "clips": [],
   "errors": [],
@@ -411,25 +409,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "52182604532",
-   "started": 1798411290.4865825,
-   "ended": 1798411711.7698386,
-   "kind": "session",
-   "live": [
-    "Tfue",
-    "emiru",
-    "sodapoppin",
-    "zackrawrr"
-   ],
-   "recorded": [
-    "Tfue",
-    "emiru",
-    "sodapoppin",
-    "zackrawrr"
-   ],
-   "clips": []
-  },
   {
    "run_id": "52200110981",
    "started": 1798420228.7091088,
@@ -854,6 +833,21 @@
     "NickEh30",
     "TheBurntPeanut",
     "xQc"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "53197671818",
+   "started": 1798836652.3966875,
+   "ended": 1798836757.763338,
+   "kind": "session",
+   "live": [
+    "Agent00",
+    "HutchMF"
+   ],
+   "recorded": [
+    "Agent00",
+    "HutchMF"
    ],
    "clips": []
   }
