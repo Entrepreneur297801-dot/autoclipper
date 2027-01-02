@@ -1,5 +1,5 @@
 {
- "generated": 1798847830.9950528,
+ "generated": 1798855607.3130867,
  "counts": {
   "approved": 179,
   "rejected": 35
@@ -133,7 +133,7 @@
    "highlight_chunks": 0,
    "approved": 0,
    "rejected": 0,
-   "sessions_live": 74,
+   "sessions_live": 75,
    "weight": 1.0,
    "hit_rate": 0.0
   },
@@ -173,13 +173,13 @@
   {
    "name": "Lacy",
    "enabled": true,
-   "chunks": 70,
-   "highlight_chunks": 41,
+   "chunks": 71,
+   "highlight_chunks": 42,
    "approved": 7,
    "rejected": 2,
-   "sessions_live": 91,
+   "sessions_live": 92,
    "weight": 1.0,
-   "hit_rate": 10.0
+   "hit_rate": 9.9
   },
   {
    "name": "Marlon",
@@ -388,16 +388,15 @@
  ],
  "social": [],
  "last_run": {
-  "run_id": "53197671818",
-  "started": 1798836652.3966875,
-  "ended": 1798836757.763338,
+  "run_id": "53232521777",
+  "started": 1798855072.2156496,
+  "ended": 1798855494.6274,
   "live": [
-   "Agent00",
-   "HutchMF"
+   "IShowSpeed",
+   "Lacy"
   ],
   "recorded": [
-   "Agent00",
-   "HutchMF"
+   "Lacy"
   ],
   "clips": [],
   "errors": [],
@@ -409,18 +408,6 @@
   "kind": "session"
  },
  "runs": [
-  {
-   "run_id": "52200110981",
-   "started": 1798420228.7091088,
-   "ended": 1798420334.2214856,
-   "kind": "session",
-   "live": [
-    "IShowSpeed",
-    "Lacy"
-   ],
-   "recorded": [],
-   "clips": []
-  },
   {
    "run_id": "52220750468",
    "started": 1798430411.7840867,
@@ -848,6 +835,20 @@
    "recorded": [
     "Agent00",
     "HutchMF"
+   ],
+   "clips": []
+  },
+  {
+   "run_id": "53232521777",
+   "started": 1798855072.2156496,
+   "ended": 1798855494.6274,
+   "kind": "session",
+   "live": [
+    "IShowSpeed",
+    "Lacy"
+   ],
+   "recorded": [
+    "Lacy"
    ],
    "clips": []
   }

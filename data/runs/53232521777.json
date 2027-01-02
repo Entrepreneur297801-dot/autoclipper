@@ -1,0 +1,61 @@
+{
+ "run_id": "53232521777",
+ "kind": "session",
+ "started": 1798855072.2156496,
+ "ended": 1798855494.6274,
+ "live": [
+  "IShowSpeed",
+  "Lacy"
+ ],
+ "recorded": [
+  "Lacy"
+ ],
+ "clips": [],
+ "skipped_candidates": 0,
+ "streamers": {
+  "JasonTheWeen": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "StableRonaldo": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "Marlon": {
+   "live": false,
+   "platform": null,
+   "title": null,
+   "viewers": null,
+   "error": null
+  },
+  "IShowSpeed": {
+   "live": true,
+   "platform": "youtube",
+   "title": "irl stream in Indonesia 🇮🇩",
+   "viewers": 0,
+   "error": null
+  },
+  "Lacy": {
+   "live": true,
+   "platform": "twitch",
+   "title": "🏆 PRO SCRIMS W/ RISE & RAPID 🏆 ROAD TO PRO 🏆 MAKING NEW OUTRO WITH CHAT 🏆 2027 IS HERE 🏆 RAINY DAY 🏆 HIGH FORTNITE? 🏆 !clipping",
+   "viewers": 20625,
+   "error": null,
+   "chunks": 1,
+   "highlight_chunks": 1,
+   "recorded": true
+  }
+ },
+ "tool_versions": {
+  "yt-dlp": "2026.12.12",
+  "streamlink": "streamlink 8.7.0",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF"
+ },
+ "errors": []
+}
